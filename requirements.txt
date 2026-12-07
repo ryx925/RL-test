@@ -1,0 +1,6 @@
+transformers==5.17.0
+peft==0.21.0
+accelerate==1.15.0
+safetensors==0.8.0
+filelock==3.32.3
+huggingface_hub==1.32.0

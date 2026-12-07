@@ -1,0 +1,18 @@
+{
+  "train": 319,
+  "test": 52,
+  "hard_test_ids": [
+    "H092",
+    "H091"
+  ],
+  "median_gold": 274,
+  "p95_gold": 845,
+  "max_gold": 1101,
+  "max_new_tokens": 1536,
+  "sha256": {
+    "train.jsonl": "e487316b1fb5a3f8603a2d35f686e7c7f7046a2e999b45a68ff1351ddb8d4fa0",
+    "test.jsonl": "ab48664601d1ddefa02bfd9404704c6e99458d8d3c753b280a305a03446fc958",
+    "system_prompt.txt": "58c90a836adad6d57f0a3080b90f5463dde4a0d0c298e6fd542caf90e0b181ad"
+  },
+  "adapter_sha256": "0d927e528f20f4829b74a4578dafdbb876e2b7659587865efb809d59b7d8ea8a"
+}

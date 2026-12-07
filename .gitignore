@@ -1,0 +1,9 @@
+models/
+offline/
+archive/
+__pycache__/
+*.pyc
+.venv/
+grpo_v2/run*/
+grpo_v2/eval*/
+.env
