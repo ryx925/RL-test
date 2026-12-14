@@ -1,0 +1,37 @@
+{
+  "train": 1167,
+  "validation": 249,
+  "test": 261,
+  "reference_adapter_sha256": "0d927e528f20f4829b74a4578dafdbb876e2b7659587865efb809d59b7d8ea8a",
+  "sha256": {
+    "all.jsonl": "0a4eba572662aab42edfc5c5e1903badece465aa9a0c7b943a1515ad7fb5eaf4",
+    "train.jsonl": "cb05c75b99eee29265bbc2cc1a64507c144bc83798bd8b0bf417cd61261355e5",
+    "validation.jsonl": "3b1734d07d35d5a10e21b2a988b54476d2efac24a9ddc2b4407d908b6467b280",
+    "test.jsonl": "8aae817a4d0b498f84cf467828b0191d7a3c340d27932df58b2ad029aee14a0c",
+    "index.csv": "ef23009e6ef7f6483cb9e4669784ad7adaa5701dbb6a6321714c666f451ef9d2",
+    "audit.json": "b49f2832aaf5e82dc50d0c2e00fc499789db78809db776a1399856c657385386"
+  },
+  "inputs": {
+    "real": {
+      "sha256": "118145f30ff94f655cb47e7241d70ac818d0f66cd9838c2dd1a186fcc907faa9"
+    },
+    "old_train": {
+      "sha256": "e487316b1fb5a3f8603a2d35f686e7c7f7046a2e999b45a68ff1351ddb8d4fa0"
+    },
+    "old_test": {
+      "sha256": "ab48664601d1ddefa02bfd9404704c6e99458d8d3c753b280a305a03446fc958"
+    },
+    "sft100_noage_v2_20261204": {
+      "sha256": "0ddd0c7eeb9ac7ef7938e186f201795d305f6f9070c6e59d03e69c7eeca58fa1"
+    },
+    "sft300_epoch_eval_20261201": {
+      "sha256": "0904ac667fb3e3798177d4476ccfb2f5554ccd077a33063eb519d74b6f172559"
+    },
+    "legacy_prompt": {
+      "sha256": "58c90a836adad6d57f0a3080b90f5463dde4a0d0c298e6fd542caf90e0b181ad"
+    },
+    "tokenizer": {
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    }
+  }
+}
