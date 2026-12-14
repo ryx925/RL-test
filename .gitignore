@@ -7,3 +7,5 @@ __pycache__/
 grpo_v2/run*/
 grpo_v2/eval*/
 .env
+
+sft/run*/

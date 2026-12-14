@@ -1,0 +1,21 @@
+{
+  "model": "/home/gollie/models/Qwen3-1.7B-modelscope",
+  "train_file": "/mnt/d/ryx/sft100_noage_v2_20261204/train/dataset/all_annotations.jsonl",
+  "test_file": "/mnt/d/ryx/sft100_noage_v2_20261204/train/dataset/test_annotations.jsonl",
+  "expected_samples": 100,
+  "dataset_sha256": "0ddd0c7eeb9ac7ef7938e186f201795d305f6f9070c6e59d03e69c7eeca58fa1",
+  "allow_synthetic": true,
+  "epochs": 3,
+  "gradient_accumulation_steps": 16,
+  "learning_rate": 0.0002,
+  "max_length": 2048,
+  "loss_chunk_size": 128,
+  "seed": 42,
+  "scheduler": "cosine",
+  "quantization": false,
+  "source_train": "/mnt/d/ryx/sft100_noage_v2_20261204/inputs/train100.jsonl",
+  "source_test": "/mnt/d/ryx/sft100_noage_v2_20261204/inputs/test50.jsonl",
+  "smoke_test": false,
+  "source_samples": 100,
+  "selected_samples": 100
+}

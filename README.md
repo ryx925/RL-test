@@ -69,3 +69,7 @@ python grpo_v2/evaluate.py --adapter grpo_v2/sft_epoch3 --output-dir grpo_v2/eva
 参考：https://learn.microsoft.com/en-us/windows/wsl/install
 https://docs.nvidia.com/cuda/wsl-user-guide/
 https://pytorch.org/get-started/previous-versions/
+
+## SFT 训练与测试
+
+100 条无 age 标签训练样本、50 条测试样本、三轮训练和最终检查点测试的完整流程见 [sft/README.md](sft/README.md)。

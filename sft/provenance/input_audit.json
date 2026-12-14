@@ -1,0 +1,16 @@
+{
+  "train_records": 100,
+  "test_records": 50,
+  "normalized_text_overlap": 0,
+  "duplicate_ids_or_texts": 0,
+  "target_shapes_valid": true,
+  "human_approved_train": 0,
+  "synthetic_train": 100,
+  "min_tokens": 1171,
+  "median_tokens": 1327,
+  "max_tokens": 1762,
+  "over_old_2048": 0,
+  "max_length": 2048,
+  "test_sha256": "d4fd7cf8f13142d812ab70663a529465a85f0e9f7d2f22fc1113de55da84fd04",
+  "normalization": "id mapped to chunk_id in memory only; status/review flags preserved; metadata omitted only from target JSON"
+}
