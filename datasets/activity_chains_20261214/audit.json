@@ -6,87 +6,93 @@
       "real": 1306,
       "generated": 371,
       "empty": 159,
-      "people": 6366,
-      "nodes": 16811,
-      "edges": 5825,
+      "people": 6356,
+      "nodes": 16752,
+      "edges": 3757,
       "in_sft100": 100,
       "in_sft300": 158,
       "empty_pct": 9.481,
       "gold_tokens": {
-        "median": 441,
-        "p95": 1177,
-        "max": 3581
+        "median": 416,
+        "p95": 1101,
+        "max": 3481
       },
       "prompt_tokens": {
-        "median": 1153,
-        "p95": 1318,
-        "max": 1683
+        "median": 1238,
+        "p95": 1403,
+        "max": 1768
       },
       "total_tokens": {
-        "median": 1593,
-        "p95": 2362,
-        "max": 4925
+        "median": 1655,
+        "p95": 2393,
+        "max": 4910
       },
-      "answer_over_1536": 39,
-      "legacy_sft_over_2048": 241
+      "answer_over_1536": 29,
+      "sft_over_2048": 286,
+      "nonadjacent": 20,
+      "partial_edges": 0
     },
     "train.jsonl": {
       "samples": 1167,
       "real": 894,
       "generated": 273,
       "empty": 111,
-      "people": 4240,
-      "nodes": 11393,
-      "edges": 3919,
+      "people": 4233,
+      "nodes": 11353,
+      "edges": 2636,
       "in_sft100": 100,
       "in_sft300": 144,
       "empty_pct": 9.512,
       "gold_tokens": {
-        "median": 407,
-        "p95": 1190,
-        "max": 3581
+        "median": 377,
+        "p95": 1133,
+        "max": 3481
       },
       "prompt_tokens": {
-        "median": 1156,
-        "p95": 1324,
-        "max": 1478
+        "median": 1241,
+        "p95": 1409,
+        "max": 1563
       },
       "total_tokens": {
-        "median": 1564,
-        "p95": 2384,
-        "max": 4925
+        "median": 1616,
+        "p95": 2430,
+        "max": 4910
       },
-      "answer_over_1536": 31,
-      "legacy_sft_over_2048": 161
+      "answer_over_1536": 26,
+      "sft_over_2048": 189,
+      "nonadjacent": 9,
+      "partial_edges": 0
     },
     "validation.jsonl": {
       "samples": 249,
       "real": 203,
       "generated": 46,
       "empty": 24,
-      "people": 1081,
-      "nodes": 2713,
-      "edges": 1064,
+      "people": 1078,
+      "nodes": 2697,
+      "edges": 675,
       "in_sft100": 0,
       "in_sft300": 0,
       "empty_pct": 9.639,
       "gold_tokens": {
-        "median": 547,
-        "p95": 1184,
-        "max": 1681
+        "median": 515,
+        "p95": 1145,
+        "max": 1541
       },
       "prompt_tokens": {
-        "median": 1164,
-        "p95": 1322,
-        "max": 1414
+        "median": 1249,
+        "p95": 1407,
+        "max": 1499
       },
       "total_tokens": {
-        "median": 1776,
-        "p95": 2365,
-        "max": 2903
+        "median": 1823,
+        "p95": 2435,
+        "max": 2796
       },
-      "answer_over_1536": 5,
-      "legacy_sft_over_2048": 53
+      "answer_over_1536": 1,
+      "sft_over_2048": 63,
+      "nonadjacent": 2,
+      "partial_edges": 0
     },
     "test.jsonl": {
       "samples": 261,
@@ -94,28 +100,30 @@
       "generated": 52,
       "empty": 24,
       "people": 1045,
-      "nodes": 2705,
-      "edges": 842,
+      "nodes": 2702,
+      "edges": 446,
       "in_sft100": 0,
       "in_sft300": 14,
       "empty_pct": 9.195,
       "gold_tokens": {
-        "median": 468,
-        "p95": 1098,
-        "max": 1792
+        "median": 436,
+        "p95": 1024,
+        "max": 1675
       },
       "prompt_tokens": {
-        "median": 1143,
-        "p95": 1207,
-        "max": 1683
+        "median": 1228,
+        "p95": 1292,
+        "max": 1768
       },
       "total_tokens": {
-        "median": 1581,
-        "p95": 2266,
-        "max": 2985
+        "median": 1657,
+        "p95": 2265,
+        "max": 2953
       },
-      "answer_over_1536": 3,
-      "legacy_sft_over_2048": 27
+      "answer_over_1536": 2,
+      "sft_over_2048": 34,
+      "nonadjacent": 9,
+      "partial_edges": 0
     }
   },
   "shared_pairs": {
@@ -136,29 +144,31 @@
       "real": 1306,
       "generated": 0,
       "empty": 159,
-      "people": 5807,
-      "nodes": 13978,
-      "edges": 4177,
+      "people": 5797,
+      "nodes": 13919,
+      "edges": 2192,
       "in_sft100": 0,
       "in_sft300": 0,
       "empty_pct": 12.175,
       "gold_tokens": {
-        "median": 495,
-        "p95": 1256,
-        "max": 3581
+        "median": 469,
+        "p95": 1178,
+        "max": 3481
       },
       "prompt_tokens": {
-        "median": 1164,
-        "p95": 1324,
-        "max": 1683
+        "median": 1249,
+        "p95": 1409,
+        "max": 1768
       },
       "total_tokens": {
-        "median": 1649,
-        "p95": 2473,
-        "max": 4925
+        "median": 1701,
+        "p95": 2449,
+        "max": 4910
       },
-      "answer_over_1536": 39,
-      "legacy_sft_over_2048": 219
+      "answer_over_1536": 29,
+      "sft_over_2048": 243,
+      "nonadjacent": 20,
+      "partial_edges": 0
     },
     "old_train": {
       "samples": 319,
@@ -167,27 +177,29 @@
       "empty": 0,
       "people": 489,
       "nodes": 2515,
-      "edges": 1422,
+      "edges": 1350,
       "in_sft100": 100,
       "in_sft300": 144,
       "empty_pct": 0.0,
       "gold_tokens": {
-        "median": 274,
+        "median": 269,
         "p95": 845,
         "max": 1101
       },
       "prompt_tokens": {
-        "median": 1073,
-        "p95": 1302,
-        "max": 1383
+        "median": 1158,
+        "p95": 1387,
+        "max": 1468
       },
       "total_tokens": {
-        "median": 1352,
-        "p95": 2126,
-        "max": 2442
+        "median": 1429,
+        "p95": 2211,
+        "max": 2527
       },
       "answer_over_1536": 0,
-      "legacy_sft_over_2048": 22
+      "sft_over_2048": 43,
+      "nonadjacent": 0,
+      "partial_edges": 0
     },
     "old_test": {
       "samples": 52,
@@ -196,7 +208,7 @@
       "empty": 0,
       "people": 70,
       "nodes": 318,
-      "edges": 226,
+      "edges": 215,
       "in_sft100": 0,
       "in_sft300": 14,
       "empty_pct": 0.0,
@@ -206,45 +218,47 @@
         "max": 587
       },
       "prompt_tokens": {
-        "median": 1136,
-        "p95": 1190,
-        "max": 1256
+        "median": 1221,
+        "p95": 1275,
+        "max": 1341
       },
       "total_tokens": {
-        "median": 1475,
-        "p95": 1707,
-        "max": 1843
+        "median": 1560,
+        "p95": 1792,
+        "max": 1928
       },
       "answer_over_1536": 0,
-      "legacy_sft_over_2048": 0
+      "sft_over_2048": 0,
+      "nonadjacent": 0,
+      "partial_edges": 0
     }
   },
   "source_stats": {
     "real": {
-      "nodes": 13978,
-      "edges": 4177,
-      "null_place": 4559,
-      "null_start": 9868,
-      "null_activity_duration": 13404,
-      "partial_edges": 1885,
-      "partial_inside": 582,
-      "partial_inside_rows": 361,
-      "nonadjacent": 35,
-      "nonadjacent_rows": 29,
-      "literal_activities": 327
+      "nodes": 13919,
+      "edges": 2192,
+      "null_place": 4543,
+      "null_start": 9833,
+      "null_activity_duration": 13370,
+      "partial_edges": 0,
+      "partial_inside": 0,
+      "partial_inside_rows": 0,
+      "nonadjacent": 20,
+      "nonadjacent_rows": 16,
+      "literal_activities": 323
     },
     "generated": {
       "nodes": 2833,
-      "edges": 1648,
+      "edges": 1565,
       "null_place": 1,
-      "null_start": 1623,
-      "null_activity_duration": 1696,
+      "null_start": 1625,
+      "null_activity_duration": 1697,
       "partial_edges": 0,
       "partial_inside": 0,
       "partial_inside_rows": 0,
       "nonadjacent": 0,
       "nonadjacent_rows": 0,
-      "literal_activities": 1237
+      "literal_activities": 1231
     }
   },
   "prior_test_books": [
@@ -273,7 +287,6 @@
     "stetson_san_francisco"
   ],
   "old_zero_reward_exact_gold": 159,
-  "no_edge_offsets": 21,
   "per_book": {
     "CE": {
       "split": "validation",
@@ -565,5 +578,83 @@
       "samples": 1,
       "empty": 0
     }
+  },
+  "source_no_edge_offsets_before_revision": 21,
+  "revision": {
+    "base_commit": "9c0a2d2c01cbbc8f7e077311a6c250c95c8b5b80",
+    "all": {
+      "changed_samples": 871,
+      "removed_adjacent_edges": 170,
+      "removed_nodes": 59,
+      "removed_gaps": 13,
+      "revised_nodes": 35,
+      "retained_gaps": 20,
+      "removed_empty_persons": 10,
+      "verified_merged_legs": 5,
+      "revised_edge_attributes": 5,
+      "consolidated_gaps": 2,
+      "reordered_edge_lists": 1,
+      "removed_partial_edges": 1885
+    },
+    "splits": {
+      "train": {
+        "removed_adjacent_edges": 111,
+        "changed_samples": 580,
+        "removed_nodes": 40,
+        "removed_gaps": 8,
+        "retained_gaps": 9,
+        "revised_nodes": 30,
+        "verified_merged_legs": 5,
+        "revised_edge_attributes": 5,
+        "consolidated_gaps": 2,
+        "removed_empty_persons": 7,
+        "removed_partial_edges": 1164
+      },
+      "validation": {
+        "removed_nodes": 16,
+        "removed_adjacent_edges": 30,
+        "changed_samples": 143,
+        "removed_empty_persons": 3,
+        "removed_gaps": 4,
+        "retained_gaps": 2,
+        "revised_nodes": 3,
+        "removed_partial_edges": 355
+      },
+      "test": {
+        "changed_samples": 148,
+        "removed_adjacent_edges": 29,
+        "revised_nodes": 2,
+        "retained_gaps": 9,
+        "removed_nodes": 3,
+        "removed_gaps": 1,
+        "reordered_edge_lists": 1,
+        "removed_partial_edges": 366
+      }
+    },
+    "semantic_review_scope": "Full structural audit, passage-by-passage review of all original nonadjacent edges, and targeted semantic review of flagged cases."
+  },
+  "structure_errors": {
+    "missing_person": 0,
+    "empty_person_nodes": 0,
+    "invalid_sequence": 0,
+    "empty_activity_name": 0,
+    "partial_edges": 0,
+    "nonexistent_endpoints": 0,
+    "nonforward_edges": 0,
+    "duplicate_edges": 0,
+    "split_mismatch": 0,
+    "changed_passages": 0
+  },
+  "length_reference": {
+    "system": "system_prompt.txt",
+    "input_prefix": "Extract chains from this passage:\n\n",
+    "enable_thinking": false,
+    "gold_includes_eos": true
+  },
+  "edge_sequence_distance": {
+    "1": 3737,
+    "2": 14,
+    "3": 3,
+    "4": 3
   }
 }

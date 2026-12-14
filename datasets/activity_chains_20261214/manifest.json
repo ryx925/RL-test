@@ -4,12 +4,15 @@
   "test": 261,
   "reference_adapter_sha256": "0d927e528f20f4829b74a4578dafdbb876e2b7659587865efb809d59b7d8ea8a",
   "sha256": {
-    "all.jsonl": "0a4eba572662aab42edfc5c5e1903badece465aa9a0c7b943a1515ad7fb5eaf4",
-    "train.jsonl": "cb05c75b99eee29265bbc2cc1a64507c144bc83798bd8b0bf417cd61261355e5",
-    "validation.jsonl": "3b1734d07d35d5a10e21b2a988b54476d2efac24a9ddc2b4407d908b6467b280",
-    "test.jsonl": "8aae817a4d0b498f84cf467828b0191d7a3c340d27932df58b2ad029aee14a0c",
-    "index.csv": "ef23009e6ef7f6483cb9e4669784ad7adaa5701dbb6a6321714c666f451ef9d2",
-    "audit.json": "b49f2832aaf5e82dc50d0c2e00fc499789db78809db776a1399856c657385386"
+    "all.jsonl": "52f0571aa72aed037ff45e0b40e04c9acd217b401488cd836c513ffdabca74cd",
+    "train.jsonl": "ea1ad4c1b42ecc73c6890d1c6ff839e9a5bbb04199d2187f9e5bc12532300e84",
+    "validation.jsonl": "426fa4bdcda47f9bccaacf06429a5b8cb3d395bae164660c1547418381ce093d",
+    "test.jsonl": "82f15300c5809d08a2b00b8a0ef314db852cfa4db9c7639b6e3fb32999ab3274",
+    "index.csv": "72d99e4ce6f48262e2fadc6487db8903ae95a22e4a505c949a7958ed1f03d937",
+    "audit.json": "db639ff026e99a401b6acadf9c007e01953196c27f500e8a3c5fdb52fcf5ac23",
+    "system_prompt.txt": "31c584835f621d5a0f62507aadba9dfb669f07ded8d1a11f2d087b8d4d19148a",
+    "review.md": "e16ef90273c8eaec7aebffbcb10c0c1751cdca773e61da8ee32c67404bd89da5",
+    "README.md": "f7fbb7b9ff9e0c62436db2b76d4796ab6d0dbcc5c72182eeaf51c6796a2a872a"
   },
   "inputs": {
     "real": {
@@ -33,5 +36,6 @@
     "tokenizer": {
       "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
     }
-  }
+  },
+  "revision_base": "9c0a2d2c01cbbc8f7e077311a6c250c95c8b5b80"
 }
