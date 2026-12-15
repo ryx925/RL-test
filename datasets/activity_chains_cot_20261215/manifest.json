@@ -1,0 +1,82 @@
+{
+  "version": "activity_chains_cot_20261215",
+  "description": "活动链抽取 · 已加入结构化思考链的 SFT 训练数据",
+  "source_commit": "b14d0e5bbb4dd6954e5a1548470421780402dd9d",
+  "source_split": "train",
+  "source_directory": "datasets/activity_chains_20261214",
+  "source_sha256": {
+    "train.jsonl": "ea1ad4c1b42ecc73c6890d1c6ff839e9a5bbb04199d2187f9e5bc12532300e84",
+    "test.jsonl": "82f15300c5809d08a2b00b8a0ef314db852cfa4db9c7639b6e3fb32999ab3274",
+    "validation.jsonl": "426fa4bdcda47f9bccaacf06429a5b8cb3d395bae164660c1547418381ce093d",
+    "all.jsonl": "52f0571aa72aed037ff45e0b40e04c9acd217b401488cd836c513ffdabca74cd",
+    "index.csv": "72d99e4ce6f48262e2fadc6487db8903ae95a22e4a505c949a7958ed1f03d937"
+  },
+  "sha256": {
+    "README.md": "689a4573c9247123a589edc595068815f3a625478861b2bd795a5dd79c916a4b",
+    "cot_data.py": "2a10ea48a777635c9fca436c4fe9ec9ce3cdde042f33c21c0526d71786ca2314",
+    "system_prompt.txt": "33dc25f16c020b133f1fa880ae737457894c9831f61cf134ef03bfc8be852ab1",
+    "index.csv": "644a60ae920dbcc4f24a41e8ffe0b555e6c585b5ac5f08be4c3ab58525158eed",
+    "train.cot.jsonl": "4113bf3137771dd22a5c2952af90dec8c6d93d0e1ef59efcd87efdbc4a97bdaa",
+    "train.messages.jsonl": "aaa4233afc307065fe285612d9b5061b93ea0bfbfdc6935aa105b1654c32056b"
+  },
+  "counts": {
+    "rows": 1167,
+    "real": 894,
+    "generated": 273,
+    "empty": 111,
+    "long": 221,
+    "quotes": 1179
+  },
+  "long_chain_min_nodes_per_person": 8,
+  "evidence_type": {
+    "case_note": 589,
+    "aligned": 467,
+    "empty": 111
+  },
+  "counts_by_source": {
+    "real": {
+      "rows": 894,
+      "long": 144,
+      "max_person_nodes": 60,
+      "people": 3819,
+      "nodes": 9301,
+      "edges": 1540,
+      "through_edges": 9
+    },
+    "generated": {
+      "rows": 273,
+      "long": 77,
+      "max_person_nodes": 13,
+      "people": 414,
+      "nodes": 2052,
+      "edges": 1096,
+      "through_edges": 0
+    }
+  },
+  "tokenizer": "Qwen3-1.7B",
+  "tokenizer_sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+  "enable_thinking": false,
+  "includes_eos": true,
+  "tokens": {
+    "prompt_tokens": {
+      "min": 596,
+      "median": 1268,
+      "max": 1590
+    },
+    "assistant_tokens": {
+      "min": 63,
+      "median": 564,
+      "max": 3771
+    },
+    "answer_only_tokens": {
+      "min": 5,
+      "median": 377,
+      "max": 3481
+    },
+    "total_tokens": {
+      "min": 811,
+      "median": 1831,
+      "max": 5227
+    }
+  }
+}
