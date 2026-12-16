@@ -1,0 +1,31 @@
+{
+  "train": 1167,
+  "validation": 249,
+  "test": 261,
+  "version": "activity_chains_adjacent_20261216",
+  "all": 1677,
+  "revision_base": "8a8c21a2dfd08ef195b6c04f4ec2aa86128f497a",
+  "source_path": "datasets/activity_chains_20261214",
+  "inputs": {
+    "source_manifest": {
+      "sha256": "2c9b914cceedf7740083f7b865e5b3b713300d35de6341cb5789f8a7850001de"
+    },
+    "source_all": {
+      "sha256": "52f0571aa72aed037ff45e0b40e04c9acd217b401488cd836c513ffdabca74cd"
+    },
+    "tokenizer": {
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    }
+  },
+  "sha256": {
+    "train.jsonl": "81958eec1a99d2d243129582d8582cf46ebd0ec983439bc7daa805f485d130b9",
+    "validation.jsonl": "78826c9b1154de873b9ef68654409dfc231fc5d64b2a0e74688aae7c1317085d",
+    "test.jsonl": "d7edbb40221c619e6c52775cc0172b66074bcbeb7a9ae554fdaefd569229c311",
+    "all.jsonl": "fa66ce28f9336843a8c2d80d97eca70a629ab8a75832310f348c06ff7288d9fb",
+    "README.md": "44a8d11875319e919e9727f816d24193bd80047159a59fcf74afc810d3e82077",
+    "index.csv": "c70925c91a12a90d765ded6a990d6ed1ffe87ab27686ddd663514810dc484b2f",
+    "system_prompt.txt": "706dc8cc028c408f52011e2d9045deba8b031f21e688d7e5e71c64328a6646e5",
+    "review.md": "4679cfa3b3f7b3df65726c1eff2ef6f10c6b84a5c90c99f826640235a884c8f1",
+    "audit.json": "d30ce30403799fc6e419dbd84a2a090f41c2361da2b48cd48cb7c13c0573c552"
+  }
+}

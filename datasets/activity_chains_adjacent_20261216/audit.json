@@ -1,0 +1,759 @@
+{
+  "seed": 20261214,
+  "shared_pairs": {
+    "12": {
+      "total": 694,
+      "across_splits": 0,
+      "mixed_empty": 79
+    },
+    "30": {
+      "total": 673,
+      "across_splits": 0,
+      "mixed_empty": 79
+    }
+  },
+  "prior_test_books": [
+    "IT/ch13",
+    "IT/ch15",
+    "benjamin_franklin",
+    "cellini",
+    "cranford",
+    "decameron",
+    "diary_of_a_nobody",
+    "henry_ford_life_work",
+    "mary_barton",
+    "romola",
+    "room_with_a_view",
+    "vicar_of_wakefield"
+  ],
+  "validation_groups": [
+    "CE",
+    "DM",
+    "IT/ch02",
+    "IT/ch05",
+    "IT/ch10",
+    "lions_mane",
+    "lucretia_borgia",
+    "mary_prince",
+    "stetson_san_francisco"
+  ],
+  "per_book": {
+    "CE": {
+      "split": "validation",
+      "samples": 56,
+      "empty": 2
+    },
+    "DF": {
+      "split": "train",
+      "samples": 18,
+      "empty": 1
+    },
+    "DM": {
+      "split": "validation",
+      "samples": 32,
+      "empty": 0
+    },
+    "DNL": {
+      "split": "train",
+      "samples": 27,
+      "empty": 0
+    },
+    "IT/ch01": {
+      "split": "train",
+      "samples": 12,
+      "empty": 9
+    },
+    "IT/ch02": {
+      "split": "validation",
+      "samples": 13,
+      "empty": 8
+    },
+    "IT/ch03": {
+      "split": "train",
+      "samples": 9,
+      "empty": 5
+    },
+    "IT/ch04": {
+      "split": "train",
+      "samples": 13,
+      "empty": 10
+    },
+    "IT/ch05": {
+      "split": "validation",
+      "samples": 12,
+      "empty": 10
+    },
+    "IT/ch06": {
+      "split": "train",
+      "samples": 11,
+      "empty": 9
+    },
+    "IT/ch07": {
+      "split": "train",
+      "samples": 14,
+      "empty": 11
+    },
+    "IT/ch08": {
+      "split": "train",
+      "samples": 16,
+      "empty": 10
+    },
+    "IT/ch09": {
+      "split": "train",
+      "samples": 11,
+      "empty": 9
+    },
+    "IT/ch10": {
+      "split": "validation",
+      "samples": 8,
+      "empty": 4
+    },
+    "IT/ch11": {
+      "split": "train",
+      "samples": 15,
+      "empty": 7
+    },
+    "IT/ch12": {
+      "split": "train",
+      "samples": 13,
+      "empty": 10
+    },
+    "IT/ch13": {
+      "split": "test",
+      "samples": 18,
+      "empty": 15
+    },
+    "IT/ch14": {
+      "split": "train",
+      "samples": 11,
+      "empty": 6
+    },
+    "IT/ch15": {
+      "split": "test",
+      "samples": 16,
+      "empty": 8
+    },
+    "IT/ch16": {
+      "split": "train",
+      "samples": 14,
+      "empty": 3
+    },
+    "IT/ch17": {
+      "split": "train",
+      "samples": 12,
+      "empty": 9
+    },
+    "IT/ch18": {
+      "split": "train",
+      "samples": 3,
+      "empty": 3
+    },
+    "IV": {
+      "split": "train",
+      "samples": 58,
+      "empty": 0
+    },
+    "RM": {
+      "split": "train",
+      "samples": 113,
+      "empty": 0
+    },
+    "SC": {
+      "split": "train",
+      "samples": 76,
+      "empty": 5
+    },
+    "SS": {
+      "split": "train",
+      "samples": 50,
+      "empty": 0
+    },
+    "agnes_of_sorrento": {
+      "split": "train",
+      "samples": 10,
+      "empty": 0
+    },
+    "beatrice_deste": {
+      "split": "train",
+      "samples": 15,
+      "empty": 0
+    },
+    "bellarion": {
+      "split": "train",
+      "samples": 3,
+      "empty": 0
+    },
+    "benjamin_franklin": {
+      "split": "test",
+      "samples": 126,
+      "empty": 1
+    },
+    "betrothed_manzoni": {
+      "split": "train",
+      "samples": 1,
+      "empty": 0
+    },
+    "cellini": {
+      "split": "test",
+      "samples": 1,
+      "empty": 0
+    },
+    "cranford": {
+      "split": "test",
+      "samples": 6,
+      "empty": 0
+    },
+    "creeping_man": {
+      "split": "train",
+      "samples": 14,
+      "empty": 0
+    },
+    "decameron": {
+      "split": "test",
+      "samples": 2,
+      "empty": 0
+    },
+    "diary_of_a_nobody": {
+      "split": "test",
+      "samples": 13,
+      "empty": 0
+    },
+    "duchess_of_trajetto": {
+      "split": "train",
+      "samples": 1,
+      "empty": 0
+    },
+    "henry_ford_life_work": {
+      "split": "test",
+      "samples": 1,
+      "empty": 0
+    },
+    "honour_of_savelli": {
+      "split": "train",
+      "samples": 6,
+      "empty": 0
+    },
+    "lazarillo_tormes": {
+      "split": "train",
+      "samples": 34,
+      "empty": 0
+    },
+    "leonora_dorco": {
+      "split": "train",
+      "samples": 1,
+      "empty": 0
+    },
+    "lion_of_saint_mark": {
+      "split": "train",
+      "samples": 5,
+      "empty": 0
+    },
+    "lions_mane": {
+      "split": "validation",
+      "samples": 14,
+      "empty": 0
+    },
+    "little_novels_of_italy": {
+      "split": "train",
+      "samples": 90,
+      "empty": 0
+    },
+    "lucretia_borgia": {
+      "split": "validation",
+      "samples": 21,
+      "empty": 0
+    },
+    "marietta": {
+      "split": "train",
+      "samples": 5,
+      "empty": 0
+    },
+    "mary_barton": {
+      "split": "test",
+      "samples": 13,
+      "empty": 0
+    },
+    "mary_prince": {
+      "split": "validation",
+      "samples": 27,
+      "empty": 0
+    },
+    "mary_rowlandson": {
+      "split": "train",
+      "samples": 38,
+      "empty": 1
+    },
+    "maypole_merry_mount": {
+      "split": "train",
+      "samples": 8,
+      "empty": 0
+    },
+    "romance_of_leonardo": {
+      "split": "train",
+      "samples": 11,
+      "empty": 0
+    },
+    "romola": {
+      "split": "test",
+      "samples": 10,
+      "empty": 0
+    },
+    "room_with_a_view": {
+      "split": "test",
+      "samples": 2,
+      "empty": 0
+    },
+    "shame_of_motley": {
+      "split": "train",
+      "samples": 5,
+      "empty": 0
+    },
+    "stetson_san_francisco": {
+      "split": "validation",
+      "samples": 20,
+      "empty": 0
+    },
+    "strolling_saint": {
+      "split": "train",
+      "samples": 6,
+      "empty": 0
+    },
+    "up_from_slavery": {
+      "split": "train",
+      "samples": 145,
+      "empty": 3
+    },
+    "vicar_of_wakefield": {
+      "split": "test",
+      "samples": 1,
+      "empty": 0
+    }
+  },
+  "length_reference": {
+    "system": "system_prompt.txt",
+    "input_prefix": "Extract chains from this passage:\n\n",
+    "enable_thinking": false,
+    "gold_includes_eos": true,
+    "tokenizer": "Qwen3-1.7B",
+    "assistant_serialization": "compact UTF-8 JSON of {\"chains\":[...]} + EOS"
+  },
+  "files": {
+    "train.jsonl": {
+      "samples": 1167,
+      "real": 894,
+      "generated": 273,
+      "empty": 111,
+      "people": 4233,
+      "nodes": 11353,
+      "edges": 7120,
+      "in_sft100": 100,
+      "in_sft300": 144,
+      "empty_pct": 9.512,
+      "single_node_chains": 2135,
+      "changed_samples": 826,
+      "same_nonnull_place_string": 1568,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 5740,
+        "mode_only": 880,
+        "duration_only": 7,
+        "mode_and_duration": 493
+      },
+      "gold_tokens": {
+        "median": 435,
+        "p95": 1291,
+        "max": 4191
+      },
+      "prompt_tokens": {
+        "median": 1291,
+        "p95": 1459,
+        "max": 1613
+      },
+      "total_tokens": {
+        "median": 1719,
+        "p95": 2636,
+        "max": 5710
+      },
+      "answer_over_1536": 40,
+      "sft_over_2048": 299,
+      "sft_over_4096": 19
+    },
+    "validation.jsonl": {
+      "samples": 249,
+      "real": 203,
+      "generated": 46,
+      "empty": 24,
+      "people": 1078,
+      "nodes": 2697,
+      "edges": 1619,
+      "in_sft100": 0,
+      "in_sft300": 0,
+      "empty_pct": 9.639,
+      "single_node_chains": 539,
+      "changed_samples": 191,
+      "same_nonnull_place_string": 316,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 1376,
+        "mode_only": 184,
+        "duration_only": 0,
+        "mode_and_duration": 59
+      },
+      "gold_tokens": {
+        "median": 600,
+        "p95": 1309,
+        "max": 1775
+      },
+      "prompt_tokens": {
+        "median": 1299,
+        "p95": 1457,
+        "max": 1549
+      },
+      "total_tokens": {
+        "median": 1964,
+        "p95": 2594,
+        "max": 3071
+      },
+      "answer_over_1536": 4,
+      "sft_over_2048": 92,
+      "sft_over_4096": 0
+    },
+    "test.jsonl": {
+      "samples": 261,
+      "real": 209,
+      "generated": 52,
+      "empty": 24,
+      "people": 1045,
+      "nodes": 2702,
+      "edges": 1657,
+      "in_sft100": 0,
+      "in_sft300": 14,
+      "empty_pct": 9.195,
+      "single_node_chains": 497,
+      "changed_samples": 189,
+      "same_nonnull_place_string": 189,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 1367,
+        "mode_only": 160,
+        "duration_only": 2,
+        "mode_and_duration": 128
+      },
+      "gold_tokens": {
+        "median": 515,
+        "p95": 1289,
+        "max": 1715
+      },
+      "prompt_tokens": {
+        "median": 1278,
+        "p95": 1342,
+        "max": 1818
+      },
+      "total_tokens": {
+        "median": 1760,
+        "p95": 2574,
+        "max": 3043
+      },
+      "answer_over_1536": 4,
+      "sft_over_2048": 66,
+      "sft_over_4096": 0
+    },
+    "all.jsonl": {
+      "samples": 1677,
+      "real": 1306,
+      "generated": 371,
+      "empty": 159,
+      "people": 6356,
+      "nodes": 16752,
+      "edges": 10396,
+      "in_sft100": 100,
+      "in_sft300": 158,
+      "empty_pct": 9.481,
+      "single_node_chains": 3171,
+      "changed_samples": 1206,
+      "same_nonnull_place_string": 2073,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 8483,
+        "mode_only": 1224,
+        "duration_only": 9,
+        "mode_and_duration": 680
+      },
+      "gold_tokens": {
+        "median": 480,
+        "p95": 1291,
+        "max": 4191
+      },
+      "prompt_tokens": {
+        "median": 1288,
+        "p95": 1453,
+        "max": 1818
+      },
+      "total_tokens": {
+        "median": 1759,
+        "p95": 2618,
+        "max": 5710
+      },
+      "answer_over_1536": 48,
+      "sft_over_2048": 457,
+      "sft_over_4096": 19
+    }
+  },
+  "original": {
+    "real": {
+      "samples": 1306,
+      "real": 1306,
+      "generated": 0,
+      "empty": 159,
+      "people": 5797,
+      "nodes": 13919,
+      "edges": 8122,
+      "in_sft100": 0,
+      "in_sft300": 0,
+      "empty_pct": 12.175,
+      "single_node_chains": 3171,
+      "changed_samples": 996,
+      "same_nonnull_place_string": 1590,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 7064,
+        "mode_only": 1016,
+        "duration_only": 7,
+        "mode_and_duration": 35
+      },
+      "gold_tokens": {
+        "median": 533,
+        "p95": 1375,
+        "max": 4191
+      },
+      "prompt_tokens": {
+        "median": 1299,
+        "p95": 1459,
+        "max": 1818
+      },
+      "total_tokens": {
+        "median": 1831,
+        "p95": 2685,
+        "max": 5710
+      },
+      "answer_over_1536": 48,
+      "sft_over_2048": 393,
+      "sft_over_4096": 19
+    },
+    "old_train": {
+      "samples": 319,
+      "real": 0,
+      "generated": 319,
+      "empty": 0,
+      "people": 489,
+      "nodes": 2515,
+      "edges": 2026,
+      "in_sft100": 100,
+      "in_sft300": 144,
+      "empty_pct": 0.0,
+      "single_node_chains": 0,
+      "changed_samples": 193,
+      "same_nonnull_place_string": 469,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 1379,
+        "mode_only": 124,
+        "duration_only": 2,
+        "mode_and_duration": 521
+      },
+      "gold_tokens": {
+        "median": 279,
+        "p95": 985,
+        "max": 1201
+      },
+      "prompt_tokens": {
+        "median": 1208,
+        "p95": 1437,
+        "max": 1518
+      },
+      "total_tokens": {
+        "median": 1489,
+        "p95": 2383,
+        "max": 2677
+      },
+      "answer_over_1536": 0,
+      "sft_over_2048": 63,
+      "sft_over_4096": 0
+    },
+    "old_test": {
+      "samples": 52,
+      "real": 0,
+      "generated": 52,
+      "empty": 0,
+      "people": 70,
+      "nodes": 318,
+      "edges": 248,
+      "in_sft100": 0,
+      "in_sft300": 14,
+      "empty_pct": 0.0,
+      "single_node_chains": 0,
+      "changed_samples": 17,
+      "same_nonnull_place_string": 14,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 40,
+        "mode_only": 84,
+        "duration_only": 0,
+        "mode_and_duration": 124
+      },
+      "gold_tokens": {
+        "median": 325,
+        "p95": 554,
+        "max": 732
+      },
+      "prompt_tokens": {
+        "median": 1271,
+        "p95": 1325,
+        "max": 1391
+      },
+      "total_tokens": {
+        "median": 1630,
+        "p95": 1847,
+        "max": 2123
+      },
+      "answer_over_1536": 0,
+      "sft_over_2048": 1,
+      "sft_over_4096": 0
+    }
+  },
+  "source_stats": {
+    "real": {
+      "samples": 1306,
+      "real": 1306,
+      "generated": 0,
+      "empty": 159,
+      "people": 5797,
+      "nodes": 13919,
+      "edges": 8122,
+      "in_sft100": 0,
+      "in_sft300": 0,
+      "empty_pct": 12.175,
+      "single_node_chains": 3171,
+      "changed_samples": 996,
+      "same_nonnull_place_string": 1590,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 7064,
+        "mode_only": 1016,
+        "duration_only": 7,
+        "mode_and_duration": 35
+      },
+      "gold_tokens": {
+        "median": 533,
+        "p95": 1375,
+        "max": 4191
+      },
+      "prompt_tokens": {
+        "median": 1299,
+        "p95": 1459,
+        "max": 1818
+      },
+      "total_tokens": {
+        "median": 1831,
+        "p95": 2685,
+        "max": 5710
+      },
+      "answer_over_1536": 48,
+      "sft_over_2048": 393,
+      "sft_over_4096": 19
+    },
+    "generated": {
+      "samples": 371,
+      "real": 0,
+      "generated": 371,
+      "empty": 0,
+      "people": 559,
+      "nodes": 2833,
+      "edges": 2274,
+      "in_sft100": 100,
+      "in_sft300": 158,
+      "empty_pct": 0.0,
+      "single_node_chains": 0,
+      "changed_samples": 210,
+      "same_nonnull_place_string": 483,
+      "nonadjacent": 0,
+      "partial_edges": 0,
+      "travel_fields": {
+        "both_null": 1419,
+        "mode_only": 208,
+        "duration_only": 2,
+        "mode_and_duration": 645
+      },
+      "gold_tokens": {
+        "median": 288,
+        "p95": 975,
+        "max": 1201
+      },
+      "prompt_tokens": {
+        "median": 1210,
+        "p95": 1433,
+        "max": 1518
+      },
+      "total_tokens": {
+        "median": 1493,
+        "p95": 2356,
+        "max": 2677
+      },
+      "answer_over_1536": 0,
+      "sft_over_2048": 64,
+      "sft_over_4096": 0
+    }
+  },
+  "edge_sequence_distance": {
+    "1": 10396
+  },
+  "revision": {
+    "baseline": "activity_chains_20261214",
+    "source_commit": "8a8c21a2dfd08ef195b6c04f4ec2aa86128f497a",
+    "policy": "all adjacent pairs per person, same order, no other edges",
+    "new_order_only": 6610,
+    "changed_samples": 1206,
+    "retained_adjacent": 3737,
+    "source_spanning": 20,
+    "spanning_original_durations": 7,
+    "adjacent_from_spanning": 49,
+    "assigned_modes_from_spanning": 38
+  },
+  "checks": [
+    "same_ids_text_people_nodes_and_order",
+    "same_split_membership_and_order",
+    "disjoint_splits_equal_all",
+    "same_original_adjacent_edge_attributes",
+    "ordered_pairs_exactly_i_to_i_plus_one",
+    "no_new_durations",
+    "index_matches_records",
+    "local_training_shape_and_reward_parser_accept_all_targets"
+  ],
+  "old_zero_reward_exact_gold": 159,
+  "structure_errors": {
+    "missing_person": 0,
+    "empty_person_nodes": 0,
+    "invalid_sequence": 0,
+    "empty_activity_name": 0,
+    "partial_edges": 0,
+    "nonexistent_endpoints": 0,
+    "nonforward_edges": 0,
+    "duplicate_edges": 0,
+    "split_mismatch": 0,
+    "changed_passages": 0,
+    "nonadjacent": 0,
+    "missing_adjacent": 0,
+    "changed_people": 0,
+    "changed_nodes": 0
+  },
+  "crossing_spans_reviewed": 20,
+  "scope": "Structural transformation only. See review.md for per-journey decisions. No general relabelling of inputs, nodes or travel."
+}

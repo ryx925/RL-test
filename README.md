@@ -1,5 +1,9 @@
 # SFTRL 轻量迁移版
 
+## 相邻有向边版活动链数据
+
+[2026-12-16 相邻有向边版](datasets/activity_chains_adjacent_20261216/README.md) 包含 1,677 个切块和 10,396 条边。每个人的活动按 `sequence` 顺序逐个相连，同地活动也连边。训练时请使用[本版提示词](datasets/activity_chains_adjacent_20261216/system_prompt.txt)。
+
 ## 加入思考链后的活动链训练数据
 
 [2026-12-15 结构化思考链版](datasets/activity_chains_cot_20261215/README.md) 含 894 条真实文本和 273 条生成文本，其中 221 条切块包含至少 8 个活动的单人链。提供带证据的标注和对话式 SFT 数据，原始答案及验证、测试划分保持不变。
