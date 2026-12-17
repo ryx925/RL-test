@@ -1,0 +1,42 @@
+{
+ "version": "activity_chains_refined_20261217",
+ "train": 1167,
+ "validation": 249,
+ "test": 261,
+ "all": 1677,
+ "source_path": "activity_chains_literal_20261217",
+ "inputs": {
+  "source_all": {
+   "sha256": "4ef6ebff8dc1370731fbeadc9a5161e6f636425c0c0a1ef2fa3235691c3a982f"
+  },
+  "source_manifest": {
+   "sha256": "b2f60570670890f9f8114788ed217c39f0d28db13f8c6b51be3f01a55ea61ae1"
+  },
+  "decisions": {
+   "sha256": "ec9b134ce1b32623c68a4a8068dbba9e2ae8766a4ff6ff264856a4c89ea3188a"
+  },
+  "tokenizer": {
+   "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+  }
+ },
+ "sha256": {
+  "all.jsonl": "f8d4beacb0c42920568a4207ba31c3c7affce8aeb0645381ee44131c6f41bb62",
+  "audit.json": "d23b43cb7d2055483356dd9896e2153cb249413dda833cb43284bd60dca49f0d",
+  "chain_mapping.jsonl": "da883fe66cc49c8639fd6ca51e640f4411b616751b08cf679d2953e36c7a6fe3",
+  "changes.csv": "229eedf6620557f19ab86998ec331235135a81384b865bdf857fdd876bbbf5f4",
+  "changes.jsonl": "9c76ccae9fa241967036236e7b09f814acf5f8d3ee3df21bd890472ec1b473d3",
+  "deferred.csv": "29f4f8c42de9980fa192f2c4c30d613e8539874ef418eb622d1c172ed65a311d",
+  "edge_changes.csv": "929eb189982fd6b25909450178642c1dcf3ec79407532a13da6aad87fd781bd0",
+  "edge_changes.jsonl": "55bbb96e8641ba98d6429d72153ab6a5f46f06dbcdd5443688fd74ad0d031fbc",
+  "follow_up.csv": "d6cbb20080dc11d28c3e4ac247e4155df54d50cc0e4208d8fd4bb950ff81b29d",
+  "independent_review.json": "79b3ef6e74db29982c886a2e06509626f9716395b21b88bf9527b2e7fb49c315",
+  "index.csv": "40dbf1e03480306d8000af0aca3c712d328b69003b09e0647a29cac5c52fb376",
+  "over_4096.csv": "f00da45c550ecc38c3de96b1ca864423c4b7e7f67f4dc361984c87bdf6222b4c",
+  "README.md": "f5cd62776071f3195a4bb3b6c6fc54e2cf91c62034244fae67b89b973ff0436d",
+  "system_prompt.txt": "f00a461eb22d308badd8de34a555384e3446c07c9e854032a5def894f2a70847",
+  "test.jsonl": "2eedef7e9ea524c0efb0aa107c213226baddda1cfdd6b754b7791353eb310c7b",
+  "train.jsonl": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0",
+  "validation.jsonl": "36860d2d230b286b94943e402c704d11af887ba2a7378a22d84010a2c925dc88",
+  "修订对照.html": "3eb62ebccae76080ddb55fffe55b5ce87d9f6902746659e3839816c1cfff16d6"
+ }
+}

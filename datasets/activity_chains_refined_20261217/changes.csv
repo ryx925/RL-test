@@ -1,0 +1,1072 @@
+﻿编号,切块,分区,类别,处理,人物,原链号,新链号,原序位,新序位,旧活动,新活动,旧地点,新地点,旧开始时间,新开始时间,旧持续时间,新持续时间,原文,说明
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,2,,deliver addresses,,Harvard,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,3,,deliver addresses,,Yale,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,4,,deliver addresses,,Williams,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,5,,deliver addresses,,Amherst,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,6,,deliver addresses,,Fisk University,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,7,,deliver addresses,,University of Pennsylvania,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,8,,deliver addresses,,Wellesley,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,9,,deliver addresses,,University of Michigan,,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0001,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,10,,deliver addresses,,"Trinity College, North Carolina",,,,,,"It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",这是一份曾演讲的院校清单。原文没有依次访问九所院校的时间证据，金标按列举顺序生成九个节点及八条内部相邻边。
+N0002,IV_022,train,出行,撤下,"the
+_Arethusa_",1,1,5,,returned to the hotel,,"hotel, Landrecies",,before daybreak,,,,"Landrecies had been a long while asleep
+before we returned to the hotel; and the sentries on the ramparts were
+already looking for daybreak.",只说明活动结束后返回旅馆。文段止于此，没有写回店以后住宿、进餐或办事。
+N0005,DM_001,validation,背景,撤下,Winterbourne,1,1,1,,"been put to school there
+as a boy",,Geneva,,,,,,"he had been put to school there
+as a boy, and he had afterward gone to college there--circumstances
+which had led to his forming a great many youthful friendships",童年入学和后来读大学用来交代人物与日内瓦的关系。两项都是跨阶段求学履历，不能还原为两次相邻停留。
+N0005,DM_001,validation,背景,撤下,Winterbourne,1,1,2,,gone to college there,,Geneva,,,,,,"he had been put to school there
+as a boy, and he had afterward gone to college there--circumstances
+which had led to his forming a great many youthful friendships",童年入学和后来读大学用来交代人物与日内瓦的关系。两项都是跨阶段求学履历，不能还原为两次相邻停留。
+N0006,ch15_015,test,出行,重写,Andrea,1,1,5,5,heads to the Colosseum—fifteen minutes away—for a bout of palla maglia,a bout of palla maglia,Colosseum,Colosseum,,,,,"He returns home, fetches his mallet and balls, and heads to the Colosseum—fifteen minutes away—for a bout of palla maglia , robust croquet.",标签同时写了前往、路程描述和活动目的。参加球戏有场景支持，不能删除整个活动。fifteen minutes away 描写可达时间，在严格按实际耗时标注时另需复核。
+N0009,up_from_slavery_ch09_005,train,背景,撤下,two Boston ladies,6,6,3,,Continued sending annual donations,,Boston,,,,,,Perhaps I might add here that for fourteen years these same friends have sent us six thousand dollars a year,十四年来每年汇款为反复行为的总述，不能追加为第三次具体捐款。
+N0011,ch16_010,train,背景,撤下,The witness,1,1,1,,fished together,,,,At times,,,,"A judge asked, “Are you and the suspect friends?” The witness replied, “At times we fished together, and he told me one thing and another.”",证词只说有时一起钓鱼，用于说明两人的关系。没有给出某次钓鱼的具体叙述。
+N0013,benjamin_franklin_ch06_008,test,背景,重写,Wygate,2,2,2,2,became good swimmers,Learned to swim in two sessions,river,river,,,,,"taught him and a friend of his to swim at twice going into the river, and they soon became good swimmers",成为游泳好手是结果。原句另有两次下水学游泳的明确依据。相邻切块 ch06_007 已标为学游泳。
+N0014,RM_017,train,出行,撤下,I,1,1,1,,Reached a stream after travelling at least forty-five miles,,a stream,,,,,,"after driving for nine hours,
+and traveling at the least forty-five miles, without any sign of
+fatigue on the part of the broncos, we came to a stream, by the side of
+which we drove along a definite track",车到溪流后沿溪继续前行，没有在溪边开展另一项任务。
+N0015,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,2,,Appealed for Tuskegee,,New York,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0015,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,3,,Appealed for Tuskegee,,Brooklyn,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0015,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,4,,Appealed for Tuskegee,,Boston,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0015,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,5,,Appealed for Tuskegee,,Philadelphia,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0015,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,6,,Appealed for Tuskegee,,other large cities,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0020,lion_of_saint_mark_ch10_010,train,出行,重写,Pisani,3,3,1,1,sailed almost into the port of Genoa,Searched for the fleet of Fieschi without success,off Genoa,off Genoa,,,,,"has been received from Pisani that he has sailed almost into the port of Genoa, without finding the fleet of Fieschi. The Genoese have been in a terrible state of panic. The Lord of Fiesole",活动名只剩驶近热那亚港，句末另有搜寻舰队无果的线索。
+N0021,little_novels_of_italy_ch02_002,train,出行,撤下,Baldassare,3,,1,,"go abroad, stooping under his pack",,,,,,,,"about her business mute. Baldassare would go abroad, stooping under his pack: she took her seat at the shop-door, threaded her needle, her fingers",只写背着包出门，未写出门后具体做了什么。
+N0022,little_novels_of_italy_ch02_002,train,出行,撤下,Fra Battista,4,3,2,,passed down the Via Stella,,Via Stella,,morning and evening,,,,"since he had been spoilt already.
+
+He passed down the Via Stella morning and evening for a week.",反复经过街道只是路线描述。
+N0023,little_novels_of_italy_ch02_003,train,出行,撤下,Fra Battista,1,1,1,,passed down the Via Stella,,Via Stella,,morning and evening,,,,"since he had been spoilt already.
+
+He passed down the Via Stella morning and evening for a week. Morning and evening his eyes encountered",反复经过街道只是路线描述。
+N0024,little_novels_of_italy_ch04_001,train,出行,撤下,Baldassare,1,,1,,setting-out for the Mantuan road,,,,morning,,,,"it was.
+
+On the morning of Baldassare's setting-out for the Mantuan road, La Testolina--at that time much and unhealthily in Fra Battista's",在别人事件前交代 Baldassare 启程的时间，当前节点只有出发方向。
+N0025,little_novels_of_italy_ch04_001,train,出行,并入,Vanna,3,2,4,,Gained entry and followed the brother,,Carmelite convent,,,,,,"prayed, as he slippered up the court.
+
+Vanna, blank and smiling, La Testolina with wandering, fearful eyes, followed.
+
+They found the prior sitting well back in his ebony chair and in",进入后跟随引路人穿过庭院，未另办事。
+N0032,little_novels_of_italy_ch08_005,train,背景,撤下,Fra Battista,3,3,2,,fell with a thud,,the church,,,,,,"Fra Battista, who had been rocking under its chill breath, fell with a thud.",写的是听到声音后的跌倒结果，未另做一件事。
+N0033,little_novels_of_italy_ch09_001,train,出行,撤下,Fra Battista,1,,1,,took the way of the Brenner and the mountains,,Verona,,the next morning,,,,"ridded the very next morning: unfrocked, he took the way of the Brenner and the mountains, and Veronese history knows nothing further certainly of him. It is",只写离去所走方向，后文甚至指出以后的情况不明。
+N0034,little_novels_of_italy_ch32_001,train,出行,撤下,Cino,1,1,2,,reeling up the sunny side of the piazza,,the piazza,,,,,,"Cino, that staid jurisconsult, to send him reeling up the sunny side of the piazza heedless of his friends or his enemies. To his dying day he could not",心潮起伏时踉跄走上广场，未另有独立步行目的。
+N0035,little_novels_of_italy_ch32_001,train,出行,撤下,Selvaggia di Filippo Vergiolesi,2,2,2,,walking hand in hand up the alley,,the alley,,,,,,"Vergiolesi.
+
+She was one of three young girls walking hand in hand up the alley on their way from early mass, the tallest where all were tall, and",明示从早弥撒回来的路上，牵手步行没有另起的散步目的。
+N0036,little_novels_of_italy_ch32_001,train,出行,撤下,Guglielmotta Aspramonte,3,3,2,,walking hand in hand up the alley,,the alley,,,,,,"Vergiolesi.
+
+She was one of three young girls walking hand in hand up the alley on their way from early mass, the tallest where all were tall, and",明示从早弥撒回来的路上，牵手步行没有另起的散步目的。
+N0037,little_novels_of_italy_ch32_001,train,出行,撤下,Nicoletta della Torre,4,4,2,,walking hand in hand up the alley,,the alley,,,,,,"Vergiolesi.
+
+She was one of three young girls walking hand in hand up the alley on their way from early mass, the tallest where all were tall, and",明示从早弥撒回来的路上，牵手步行没有另起的散步目的。
+N0038,little_novels_of_italy_ch32_003,train,出行,撤下,Gianbattista,6,,1,,riding to Pisa with their father,,on the way to Pisa,,,,,,"bosom friend; but he was away, she knew, riding to Pisa with their father. Next to him ranked Nicoletta; she would be at mass to-morrow--that",父子骑马赴比萨，只交代人不在场和所乘方式。
+N0039,little_novels_of_italy_ch32_003,train,出行,撤下,their father,7,,1,,Rode towards Pisa with Gianbattista,,on the way to Pisa,,,,,,"bosom friend; but he was away, she knew, riding to Pisa with their father. Next to him ranked Nicoletta; she would be at mass to-morrow--that",父子骑马赴比萨，只交代人不在场和所乘方式。
+N0040,little_novels_of_italy_ch32_004,train,出行,撤下,Selvaggia,1,1,3,,passed him by,,the spot of yesterday's encounter,,the following day,,,,"pretty air of consciousness with which Selvaggia passed him by, the heightened colour of her, the lowered eyes and restless fingers, Also he missed Nicoletta's demure shot askance, demure",叙事从旁观者角度写擦身而过，没有写对其实施的任务。
+N0041,little_novels_of_italy_ch32_004,train,出行,撤下,Gianbattista,3,,1,,riding to Pisa with their father,,on the way to Pisa,,,,,,"bosom friend; but he was away, she knew, riding to Pisa with their father. Next to him ranked Nicoletta; she would be at mass to-morrow--that",父子骑马赴比萨，只交代人不在场和所乘方式。
+N0042,little_novels_of_italy_ch32_004,train,出行,撤下,their father,4,,1,,Rode towards Pisa with Gianbattista,,on the way to Pisa,,,,,,"bosom friend; but he was away, she knew, riding to Pisa with their father. Next to him ranked Nicoletta; she would be at mass to-morrow--that",父子骑马赴比萨，只交代人不在场和所乘方式。
+N0043,little_novels_of_italy_ch32_004,train,出行,撤下,Nicoletta,7,5,2,,Passed Cino with Selvaggia,,the spot of yesterday's encounter,,the following day,,,,"pretty air of consciousness with which Selvaggia passed him by, the heightened colour of her, the lowered eyes and restless fingers, Also he missed Nicoletta's demure shot askance, demure",叙事从旁观者角度写擦身而过，没有写对其实施的任务。
+N0044,little_novels_of_italy_ch33_001,train,出行,撤下,Ridolfo Vergiolesi,4,4,2,,rode up to the hill-fortress,,the hill-fortress,,,,,,"for a Ghibelline. So the two young men rode up to the hill-fortress, battered, but in high spirits. Selvaggia flew down the cypress-walk",两人骑到山堡，紧接着才发生迎接。
+N0045,little_novels_of_italy_ch33_001,train,出行,撤下,Ugolino Vergiolesi,5,5,2,,rode up to the hill-fortress,,the hill-fortress,,,,,,"for a Ghibelline. So the two young men rode up to the hill-fortress, battered, but in high spirits. Selvaggia flew down the cypress-walk",两人骑到山堡，紧接着才发生迎接。
+N0046,little_novels_of_italy_ch33_002,train,出行,撤下,Ridolfo,1,1,1,,rode up to the hill-fortress,,the hill-fortress,,,,,,"for a Ghibelline. So the two young men rode up to the hill-fortress, battered, but in high spirits. Selvaggia flew down the cypress-walk",两人骑到山堡，紧接着才发生迎接。
+N0047,little_novels_of_italy_ch33_002,train,出行,撤下,Ugolino,2,2,1,,rode up to the hill-fortress,,the hill-fortress,,,,,,"for a Ghibelline. So the two young men rode up to the hill-fortress, battered, but in high spirits. Selvaggia flew down the cypress-walk",两人骑到山堡，紧接着才发生迎接。
+N0048,beatrice_deste_ch16_004,train,出行,撤下,Beatrice,2,2,5,,"entered another gondola with Signor Girolamo, Messer Visconti, and a few others",,,,at ten,,,,"bucentaur, or in small gondolas, while I entered another gondola with Signor Girolamo, Messer Visconti, and a few others, so as to lighten the small bucentaur and travel more comfortably,",为减轻另一船负担而换乘贡多拉，仍是行程接驳。
+N0049,beatrice_deste_ch16_004,train,出行,撤下,My most illustrious mother,5,,1,,entered the small bucentaur,,,,at ten,,,,"rather stormy. My most illustrious mother, Don Alfonso and Madonna Anna, with a very few servants, entered the small bucentaur, and the other ladies and gentlemen travelled on the larger bucentaur",按人员分配登船，只写搭乘哪艘船。
+N0050,beatrice_deste_ch16_004,train,出行,撤下,Don Alfonso,6,,1,,entered the small bucentaur,,,,at ten,,,,"rather stormy. My most illustrious mother, Don Alfonso and Madonna Anna, with a very few servants, entered the small bucentaur, and the other ladies and gentlemen travelled on the larger bucentaur",按人员分配登船，只写搭乘哪艘船。
+N0051,beatrice_deste_ch16_004,train,出行,撤下,Madonna Anna,7,,1,,entered the small bucentaur,,,,at ten,,,,"rather stormy. My most illustrious mother, Don Alfonso and Madonna Anna, with a very few servants, entered the small bucentaur, and the other ladies and gentlemen travelled on the larger bucentaur",按人员分配登船，只写搭乘哪艘船。
+N0052,beatrice_deste_ch16_004,train,出行,撤下,Signor Girolamo,8,,1,,Shared Beatrice's gondola,,,,at ten,,,,"bucentaur, or in small gondolas, while I entered another gondola with Signor Girolamo, Messer Visconti, and a few others, so as to lighten the small bucentaur and travel",同乘贡多拉仅表明登船分配。
+N0053,beatrice_deste_ch16_004,train,出行,撤下,Messer Visconti,9,,1,,Shared Beatrice's gondola,,,,at ten,,,,"bucentaur, or in small gondolas, while I entered another gondola with Signor Girolamo, Messer Visconti, and a few others, so as to lighten the small bucentaur and travel",同乘贡多拉仅表明登船分配。
+N0054,beatrice_deste_ch16_005,train,出行,并入,I,1,1,2,,were conducted to a spacious pavilion,,pavilion at S. Clemente,,,,,,"escorted us all the way to S. Clemente. Here we landed, and were conducted to a spacious pavilion hung with drapery, where the Prince, accompanied by the members of the Signory, met us and bade us welcome, assuring us how eagerly",被领到帐篷是抵达环节，紧接着有接待与问候。
+N0055,beatrice_deste_ch16_005,train,出行,并入,my mother,2,2,2,,were conducted to a spacious pavilion,,pavilion at S. Clemente,,,,,,"escorted us all the way to S. Clemente. Here we landed, and were conducted to a spacious pavilion hung with drapery, where the Prince, accompanied by the members of the Signory, met us and bade us welcome, assuring us how eagerly",被领到帐篷是抵达环节，紧接着有接待与问候。
+N0056,beatrice_deste_ch16_006,train,出行,重写,my mother,2,2,3,3,Entered the palace with the Prince,are lodged,"the narrator's father's palace, Venice",my father's palace,,,,,"canal, until we reached my father's palace, where we are lodged, and where the Prince insisted on landing and conducting us to our rooms, although my mother and I begged him not to take this trouble. We found all the palace",被送入宫殿，抵达者另有明确住宿及与亲王推辞的内容。
+N0057,beatrice_deste_ch16_007,train,出行,撤下,her mother,2,,1,,Accompanied Beatrice to the palace,,Venice,,,,,,And the Palazzo to which the old Doge conducted Beatrice and her mother was the oldest and one of the grandest in that long avenue of palaces,原文为总督引领母女到宫殿，母亲没有独立的护送任务。
+N0058,beatrice_deste_ch17_001,train,出行,撤下,the four Milanese ambassadors,7,,1,,were then escorted to the ducal palace,,ducal palace,,,,,,"Beatrice and the four Milanese ambassadors were then escorted to the ducal palace, where the young duchess was admitted to the Sala del Collegio, and",大使被护送到宫殿只表明到达。
+N0059,little_novels_of_italy_ch21_001,train,出行,撤下,Molly Lovel,1,,1,,Made a sea voyage,,,,,,,,"Wapping upon a river with a long name. Her sensations on the voyage were those of sea-sickness, on the golden-hazy Campagna those of home",只提及航程和晕船，未叙述独立船上任务。
+N0060,little_novels_of_italy_ch22_002,train,出行,撤下,Molly,3,3,2,,Got into the saddle to leave,,Rome,,an hour after sunrise,,,,"that Rome might give no ease to her feet. He had her in the saddle and all the baggage-mules away an hour after the sun.
+
+Arrived at Foligno",上马是启程的步骤。
+N0061,little_novels_of_italy_ch24_003,train,背景,撤下,Bentivoglio,1,1,2,,was scattered over the maize fields,,maize fields,,,,,,"Bentivoglio, of course, not expecting them, was scattered over the maize fields, and never collected his force again until his own territory was reached.",这里交代的是所部遭突袭后溃散的战果，不能据此认定领军者本人另做了该项活动。
+N0062,little_novels_of_italy_ch26_001,train,出行,撤下,Molly,5,5,4,,set out--actually for Bologna,,,,By October,,,,"the Duke and Duchess, with a great train set out--actually for Bologna, but nominally for Milanese territory. Lodovico, of that great principality",揭示实际目的地为博洛尼亚，只写启程。
+N0063,little_novels_of_italy_ch26_001,train,出行,撤下,the Duke of Nona,6,6,2,,set out--actually for Bologna,,,,By October,,,,"the Duke and Duchess, with a great train set out--actually for Bologna, but nominally for Milanese territory. Lodovico, of that great principality",揭示实际目的地为博洛尼亚，只写启程。
+N0064,little_novels_of_italy_ch27_005,train,出行,并入,Molly,2,2,2,,"hurried from him, stumbling in her haste",,the terrace,,One night,,,,"not--but go!""
+
+It was she that went, that hurried from him, stumbling in her haste, like a hunted thing. He could see no more of her that night, so with",交谈后匆忙离开，未另做事。
+N0066,little_novels_of_italy_ch29_001,train,出行,撤下,Cesare Borgia,2,2,1,,coming out from church,,outside the church,,,,,,"WITH ALL FAULTS
+
+At the coming out from church the two Dukes (mentally at least) separated; their paths coincided",仅写出教堂的时点。
+N0067,little_novels_of_italy_ch30_002,train,出行,撤下,Molly,2,2,1,,followed her old--that one to Nona across the seas,,,,,,,,"followed her new lord as meekly as she had followed her old--that one to Nona across the seas, this one by gloomy, pent ways through the stale-smelling streets of",跟随他人走路，只有过去路线或眼下移动过程。
+N0068,little_novels_of_italy_ch30_002,train,出行,撤下,Molly,2,2,2,,followed him with faltering knees,,the privy garden,,a late summer afternoon,,,,"among the cypresses over the grass. Molly followed him with faltering knees, nearly spent. As always, she was at the mercy of a clear head, never",跟随他人走路，只有过去路线或眼下移动过程。
+N0070,romola_ch05_001,test,背景,撤下,Bernardo Cennini,5,,1,,cast his own types,,Florence,,twenty years before,,,,"son of that Bernardo Cennini, who, twenty years before, having heard of the new process of printing carried on by Germans, had cast his own types in Florence",插入父辈二十年前的印刷技术履历，用于介绍在场顾客的家世，父亲没有参与本场理发。
+N0072,shame_of_motley_ch12_001,train,背景,撤下,Lazzaro,1,1,1,,Write an epic,,,,two years ago,,,,They resemble those poems infinitely more than they resemble the epic you wrote two years ago,席间借两年前的作品作比较。未叙述一次具体写作场景。
+N0073,DNL_010,train,出行,并入,Tommaso of Bologna,2,2,1,,came to me,,Antwerp,,,,,,"good painter, desired to see me, so he came to me
+and gave me a gold ring, an antique with a well-cut stone
+worth 5 florins, but I have been",“来到我这里”后紧接着赠戒，赠礼已经另列。
+N0074,lazarillo_tormes_ch01_001,train,背景,撤下,Zayde,4,4,1,,had the care of the horses,,the stables,,,,,,"a dark-coloured man, who was one of those who had the care of the horses.",定语从句交代他属于管马的人，未见当次喂马、看护等行为。
+N0075,lazarillo_tormes_ch01_002,train,出行,撤下,Lazaro,4,4,6,,went away to my master who was waiting for me,,Salamanca,,,,,,"with a good master. Farewell!” And so I went away to my master who was waiting for me.
+
+We went out of Salamanca and came to the bridge. There is, at the",告别后走向等候的主人，只有会合路径。
+N0076,lazarillo_tormes_ch01_005,train,出行,撤下,Lazaro,1,1,6,,left Salamanca,,Salamanca,,,,,,"happened while I was with him. When we left Salamanca his intention was to go to Toledo, for he said that the people there",从萨拉曼卡出发，前往托莱多是意向。
+N0077,lazarillo_tormes_ch01_006,train,出行,撤下,Lazaro,1,1,2,,took the road by the best places,,,,,,,,"gives more than the penniless man.” We took the road by the best places, where we were well received. It happened that we came to a place called",挑选路途经过的地方，仅列走哪条路。
+N0080,lazarillo_tormes_ch02_005,train,背景,撤下,my master,2,2,6,,was in church,,church,,,,,,"I did not get up or go to the chest at night, but waited until my master was in church.",句子以主人在教堂作为叙述者等待的条件，仅交代所在，未说明祈祷、主持礼拜等活动。
+N0084,lazarillo_tormes_ch03_007,train,出行,撤下,the sad esquire,2,2,4,,got out of bed in his shirt and went up to the roof of the house,,the house,,One morning,,,,"satisfied.
+
+One morning the sad esquire got out of bed in his shirt and went up to the roof of the house. I quickly searched the hose and doublet at the head of the bed, and",起身上屋顶只列场景转换，未列在屋顶所做任务。
+N0085,lazarillo_tormes_ch03_009,train,出行,撤下,the esquire,3,3,1,,left his home for no other reason than that he had not taken off his cap to a knight who was his neighbour,,Old Castille,,,,,,came from Old Castille. He said he had left his home for no other reason than that he had not taken off his cap to a knight who was his neighbour.,离家原因明确，节点仍仅写离开。
+N0086,lazarillo_tormes_ch03_011,train,出行,重写,The man,3,3,2,2,returned in the afternoon,Heard that the lodger had not yet come back,the house,the house,late afternoon,late afternoon,,,"departure was without any return. They returned in the afternoon when it was late, and I told them that he had not yet come back. The",返回后从叙述者处得知主人还没回来，现名称只写返回。
+N0087,lazarillo_tormes_ch03_011,train,出行,重写,the old woman,4,4,2,2,returned in the afternoon,Heard that the lodger had not yet come back,the house,the house,late afternoon,late afternoon,,,"departure was without any return. They returned in the afternoon when it was late, and I told them that he had not yet come back. The",返回后从叙述者处得知主人还没回来，现名称只写返回。
+N0088,lazarillo_tormes_ch03_012,train,出行,重写,the man,3,3,1,1,returned in the afternoon,Heard that the lodger had not yet come back,the house,the house,late afternoon,late afternoon,,,"departure was without any return. They returned in the afternoon when it was late, and I told them that he had not yet come back. The",返回后从叙述者处得知主人还没回来，现名称只写返回。
+N0089,lazarillo_tormes_ch03_012,train,出行,重写,the old woman,4,4,1,1,returned in the afternoon,Heard that the lodger had not yet come back,the house,the house,late afternoon,late afternoon,,,"departure was without any return. They returned in the afternoon when it was late, and I told them that he had not yet come back. The",返回后从叙述者处得知主人还没回来，现名称只写返回。
+N0090,lazarillo_tormes_ch04_001,train,背景,撤下,The friar,2,2,2,,"was fond of walking about, of secular business, and of paying visits",,,,,,,,"He was fond of walking about, of secular business, and of paying visits",这里用 was fond of 概括修士喜好，未交代走访对象或一次实际事务。
+N0091,lazarillo_tormes_ch07_001,train,背景,撤下,the constable,2,,1,,were attacked with stones and sticks,,,,one night,,,,"we were attacked with stones and sticks. They treated my master badly, but they could not catch me.",警员只作为袭击的受害者出现，逃脱的是叙述者，没有写警员还击、追捕等行动。
+N0092,lucretia_borgia_ch22_001,validation,出行,撤下,Cardinal Ippolito,5,5,2,,Reached the castle with the escort,,Monterosi,,December 22,,,,"The cavalcade was thirteen days on the way from Ferrara to Rome--a journey which can now be made in a few hours.
+
+Finally, on December 22d, it reached Monterosi, a wretched castle fifteen miles from Rome.",队伍抵达城堡为本段末尾，未写人物到达后做了什么。
+N0093,lucretia_borgia_ch22_003,validation,出行,重写,Cardinal Ippolito,2,2,1,1,dismounted from their horses,greeting each other,near the city gate,Half a bowshot from the gate,,,,,"Half a bowshot from the gate the cavalcade met Caesar's suite. First came six pages, then a hundred mounted noblemen, followed by two hundred Swiss clothed in black and yellow velvet with the arms of the Pope, birettas on their heads, and bearing halberds. Behind them rode the Duke of Romagna with the ambassador of France at his side, who wore a French costume and a golden sash. After greeting each other mid the blare of trumpets, the gentlemen dismounted from their horses. Caesar embraced Cardinal Ippolito and rode at his side as far as the",下马是迎接中的一个步骤，前文有实际互致问候。
+N0094,lucretia_borgia_ch22_010,validation,背景,撤下,Angela Borgia,7,,1,,Served in Lucretia's retinue,,,,,,,,In the list--which is still preserved--are the names of many of her maids of honor; her first lady-in-waiting was Angela Borgia,名单介绍首席侍女的身份，未见她具体做了何事。
+N0095,lucretia_borgia_ch22_010,validation,出行,撤下,the retinue,16,,1,,"was sometimes divided, each part taking a different route",,,,,,,,"passed would be subjected to very great expense if the entire cavalcade stopped, the retinue was sometimes divided, each part taking a different route. The Pope's brief to the Priors of Nepi shows to what imposition the",随行队伍分路行进，是为减轻途经城镇负担所采取的路线安排。
+N0096,lucretia_borgia_ch22_011,validation,出行,并入,Lucretia de Borgia,2,2,3,,set forth from Rome,,"Porta del Popolo, Rome",,"January 6, three in the afternoon",,,,"her retinue were lost to sight.
+
+Lucretia set forth from Rome at three o'clock in the afternoon. All the cardinals, ambassadors,",单列从罗马出发的时间，未点明在场任务。
+N0097,lucretia_borgia_ch22_011,validation,出行,撤下,the retinue,9,,1,,"was sometimes divided, each part taking a different route",,,,,,,,"passed would be subjected to very great expense if the entire cavalcade stopped, the retinue was sometimes divided, each part taking a different route. The Pope's brief to the Priors of Nepi shows to what imposition the",随行队伍分路行进，是为减轻途经城镇负担所采取的路线安排。
+N0098,lucretia_borgia_ch23_002,validation,出行,并入,Lucretia,3,3,5,,Went to the city palace with Elisabetta,,Gubbio,,,,,,"the Duchess Elisabetta met Lucretia and accompanied her to the city palace. After this the two remained constantly in each other's company, for",相遇后由对方陪同前往宫殿，受陪同者未另有任务。
+N0099,lucretia_borgia_ch23_003,validation,出行,并入,Lucretia,3,3,2,,Went to the city palace with Elisabetta,,Gubbio,,,,,,"the Duchess Elisabetta met Lucretia and accompanied her to the city palace. After this the two remained constantly in each other's company, for",相遇后由对方陪同前往宫殿，受陪同者未另有任务。
+N0100,lucretia_borgia_ch23_003,validation,出行,撤下,Elisabetta,4,4,5,,"set out from Urbino, January 20th, for Pesaro",,Pesaro,,"January 20, late evening",,,,"accompanied for a short distance by Guidobaldo, set out from Urbino, January 20th, for Pesaro, which they reached late in the evening. The road connecting these",出发地、目的地和日期描述同一次转场。
+N0101,lucretia_borgia_ch24_001,validation,出行,撤下,Ercole,3,3,4,,Disembarked with the company,,Borgo S. Luca,,,,,,"cavalcade proceeded to the Borgo S. Luca, where they all descended. Lucretia took up her residence in the palace of Alberto d'Este, Ercole",众人下车属于抵达步骤，未列独立任务。
+N0102,lucretia_borgia_ch24_003,validation,出行,并入,Lucretia,1,1,3,,reached the palace of the duke,,"duke's palace, Ferrara",,night,,,,"It was now night, and the procession had reached the palace of the duke, and at the moment it did so all prisoners were given their liberty",游行抵达宫殿，人物在游行中的活动已经另列。
+N0103,lucretia_borgia_ch24_003,validation,出行,并入,the duke,2,2,3,,reached the palace of the duke,,duke's palace,,night,,,,"It was now night, and the procession had reached the palace of the duke, and at the moment it did so all prisoners were given their liberty",游行抵达宫殿，人物参加游行已另列。
+N0104,lucretia_borgia_ch24_004,validation,出行,重写,"Lucretia, Alfonso's wife",1,1,1,1,dismounted from her horse at the steps of the marble court,was received by the Marchioness Gonzaga and numerous other prominent ladies,"steps of the marble court, Palazzo del Cortile",the steps of the marble court,,,,,"Lucretia's entrance into the city say that she dismounted from her horse at the steps of the marble court (a le scale del Cortile di Marmo).
+
+Here she was received by the Marchioness Gonzaga and numerous other prominent ladies. Alfonso",下马后马上被接待。
+N0105,lucretia_borgia_ch24_005,validation,出行,并入,Lucretia,1,1,2,,Went with the duke to her prepared apartments,,her apartments,,after the festivities,,,,"festivities which greeted her on her arrival, the duke accompanied Lucretia to the apartments which had been prepared for her. She must have been pleased with her",由公爵陪同至住处，只有转场。
+N0106,romance_of_leonardo_ch142_003,train,背景,撤下,Leonardo,2,2,1,,studying and copying,,Cappella Brancacci,,in his youth,,,,"he saw a lad, scarcely more than a boy, studying and copying as he had done himself in his youth",本场正在临摹的是少年。Leonardo 年轻时也曾临摹只是比较性的插叙。
+N0107,mary_rowlandson_ch01_004,train,背景,撤下,I,1,1,2,,fell over the horse's head,,a steep hill,,,,,,as we were going down a steep hill we both fell over the horse's head,下坡时从马背跌下是意外结果。
+N0108,mary_rowlandson_ch01_004,train,出行,撤下,the travelling party,4,4,2,,stopped,,the snowy camp,,nightfall,,,,"began to snow, and when night came on, they stopped, and now down I must sit in the snow, by a little fire, and a few boughs",这里只列队伍停下，未说明队伍具体做了什么。
+N0109,mary_rowlandson_ch01_004,train,出行,撤下,the rider with me,5,,1,,got up upon a horse,,,,the following morning,,,,"to go on their way. One of the Indians got up upon a horse, and they set me up behind him, with my poor sick babe in my lap. A",上马是准备赶路的环节，未写趁停留另办事。
+N0110,mary_rowlandson_ch01_010,train,出行,撤下,I,1,1,4,,Crossed an icy brook at a beaver dam,,the brook,,Monday morning,,,,"some waded through it, up to the knees and higher, but others went till they came to a beaver dam, and I amongst them, where through the good providence of God",旅行中从溪流或水坝过河，只是路线差别。
+N0111,mary_rowlandson_ch01_010,train,出行,撤下,the travelling party,2,2,4,,"some waded through it, up to the knees and higher, but others went till they came to a beaver dam",,the brook,,Monday morning,,,,"was a great brook with ice on it; some waded through it, up to the knees and higher, but others went till they came to a beaver dam, and I amongst them, where through the good providence of God, I did",旅行中从溪流或水坝过河，只是路线差别。
+N0112,mary_rowlandson_ch01_011,train,出行,撤下,I,1,1,3,,got to the top of the hill,,,,the next day,,,,"high and steep hill before it. Before I got to the top of the hill, I thought my heart and legs, and all would have broken, and failed",赶路经过山坡，标题只列到达坡顶。
+N0113,mary_rowlandson_ch01_012,train,出行,撤下,I,1,1,1,,Abandoned an attempt to board a canoe,,the river,,,,,,"But as my foot was upon the canoe to step in there was a sudden outcry among them, and I must step back, and instead of going over the river, I must go four or five miles up",准备登船时被打断并退回，属于未成行的接驳。
+N0114,mary_rowlandson_ch01_015,train,出行,撤下,I,1,1,10,,"took my load at my back, and quickly we came to wade over the river",,the river,,the next morning,,,,"day in the morning they took their travel, intending a day's journey up the river. I took my load at my back, and quickly we came to wade over the river; and passed over tiresome and wearisome hills. One hill was so steep",行程中负重涉河翻山是同一转场，未见独立登山目的。
+N0115,mary_rowlandson_ch01_015,train,出行,撤下,the smaller party,4,4,2,,wade over the river; and passed over tiresome and wearisome hills,,,,the next morning,,,,"intending a day's journey up the river. I took my load at my back, and quickly we came to wade over the river; and passed over tiresome and wearisome hills. One hill was so steep that I was fain to creep up upon my knees, and",行程中负重涉河翻山是同一转场，未见独立登山目的。
+N0116,mary_rowlandson_ch01_016,train,出行,撤下,I,1,1,6,,Turned back with my mistress after a short journey,,,,,,,,"declare the trouble that I was in about it; but yet back again I must go. As soon as I had the opportunity, I took my Bible to read, and that",按要求折返，未另办事。
+N0117,mary_rowlandson_ch01_018,train,出行,撤下,I,1,1,2,,leap up and run out,,outside the wigwams,,,,,,"musing on things past, I should suddenly leap up and run out, as if I had been at home, forgetting where I was, and what my condition",出门是回忆时的下意识动作，没有单列任务。
+N0118,mary_rowlandson_ch01_019,train,出行,撤下,John Gilbert,7,7,3,,Reached a fire with my assistance,,by a fire,,,,,,"should lie there and die. And with much ado I got him to a fire, and went myself home. As soon as I was got home his master's daughter",被他人扶至火边，未写到达后本人烤火。
+N0119,mary_rowlandson_ch01_020,train,出行,重写,I,1,1,10,10,went along with him to his new master,Heard the new master say my son should not want,,,,,,,"given him some ground nuts already. Then I went along with him to his new master who told me he loved him, and he should not want. So his master carried him away, and I never saw him afterward, till I saw him at Piscataqua in Portsmouth.
+
+That night they bade me go out of",走去见新主人后有实际交谈，摘录仅写同行。
+N0120,mary_rowlandson_ch01_020,train,出行,撤下,my son,6,6,4,,Accompanied me to his new master,,,,,,,,"had given him some ground nuts already. Then I went along with him to his new master who told me he loved him, and he should not want. So his master carried",原文写母亲陪儿子去见新主人，儿子单列同行没有另做事。
+N0121,mary_rowlandson_ch01_022,train,出行,撤下,I,1,1,10,,wading over Banquang river,,Banquang river,,,,,,"Micah 6.8-9).
+
+We began this remove with wading over Banquang river: the water was up to the knees, and the stream very swift, and so cold",原文明确迁移以涉河开始，水位与水流描写均属于行程。
+N0122,mary_rowlandson_ch01_022,train,出行,撤下,the travelling party,2,2,7,,wading over Banquang river,,Banquang river,,,,,,"Micah 6.8-9).
+
+We began this remove with wading over Banquang river: the water was up to the knees, and the stream very swift, and so cold",原文明确迁移以涉河开始，水位与水流描写均属于行程。
+N0123,mary_rowlandson_ch01_023,train,出行,撤下,I,1,1,1,,wading over Banquang river,,Banquang river,,,,,,"We began this remove with wading over Banquang river: the water was up to the knees, and the stream very swift, and so cold",原文明确迁移以涉河开始，水位与水流描写均属于行程。
+N0124,mary_rowlandson_ch01_023,train,出行,撤下,the mounted visitors,3,,1,,"came a company of Indians to us, near thirty, all on horseback",,,,during the two-day stop,,,,"there we stayed two days. In that time came a company of Indians to us, near thirty, all on horseback. My heart skipped within me, thinking they had been Englishmen at the",只交代这群人骑马来到，未列来后所做之事。
+N0125,mary_rowlandson_ch01_023,train,出行,撤下,the travelling party,4,3,1,,wading over Banquang river,,Banquang river,,,,,,"We began this remove with wading over Banquang river: the water was up to the knees, and the stream very swift, and so cold",原文明确迁移以涉河开始，水位与水流描写均属于行程。
+N0126,mary_rowlandson_ch01_024,train,出行,撤下,I,1,1,11,,"a great swamp, through which we traveled, up to the knees in mud and water",,a great swamp,,,,,,"hills, but many miles off. Then we came to a great swamp, through which we traveled, up to the knees in mud and water, which was heavy going to one tired before. Being almost spent, I thought",走过沼泽，泥水及膝是路况。
+N0127,mary_rowlandson_ch01_025,train,出行,并入,I,1,1,5,,went with the maid,,,,,,,,"should lie there in her wigwam. Then I went with the maid, and quickly came again and lodged there. The squaw laid a mat under",同行之后马上回到住处住宿，住宿已有叙述。
+N0129,mary_rowlandson_ch01_030,train,出行,撤下,my master,3,3,7,,ran to her,,,,,,,,"escaped him. But having an old squaw he ran to her; and so through the Lord's mercy, we were no more troubled that night",向某人跑去，未交代到达后所做之事。
+N0130,mary_rowlandson_ch01_031,train,出行,撤下,the drunken man,2,2,3,,ran to her,,,,,,,,"escaped him. But having an old squaw he ran to her; and so through the Lord's mercy, we were no more troubled that night",向某人跑去，未交代到达后所做之事。
+N0131,mary_rowlandson_ch01_035,train,出行,撤下,I,1,1,5,,Going back through Newbury,,Newbury,,the Sabbath,,,,"children, we hastened toward the other. Going back through Newbury my husband preached there on the Sabbath day; for which they rewarded",回程经过 Newbury，讲道的人是丈夫。
+N0132,mary_rowlandson_ch01_036,train,出行,撤下,our daughter,8,8,1,,followed the squaw till night,,,,,,,,"out of sight, all except one squaw; she followed the squaw till night, and then both of them lay down, having nothing over them but the heavens",赶路时跟随他人至夜晚，随后才躺下。
+N0133,SC_041,train,出行,撤下,I,1,1,2,,rose early to pursue my journey to Tonsberg,,Helgeraac,,early,,,,"meads had never till then regaled them.
+
+I rose early to pursue my journey to Tonsberg. The country still wore a
+face of joy--and my soul was alive to its",早起继续行程，未写独立晨间活动。
+N0134,SC_052,train,出行,撤下,the pilot,2,2,2,,got on shore,,island,,,,,,"supposed.
+
+With some difficulty the pilot got on shore, not distinguishing the
+landing-place; and I remained in the boat,",上岸是该次船程的下船环节。
+N0135,benjamin_franklin_ch01_005,test,背景,撤下,my father,2,2,1,,Took up candle and soap making,,New England,,on arrival,,,,"his business, which was that of a tallow-chandler and sope-boiler; a business he was not bred to, but had assumed on his arrival in New England",交代父亲抵达新英格兰后的生计转变，未描写父亲一次具体制烛。
+N0137,benjamin_franklin_ch02_006,test,背景,撤下,my brother,2,2,4,,"taken up, censur'd, and imprison'd for a month",,,,,,a month,,"He was taken up, censur'd, and imprison'd for a month",被捕、受责和服刑是遭遇与羁押状态。金标把一整个月归给这个复合节点。
+N0138,benjamin_franklin_ch02_007,test,背景,撤下,James Franklin,2,2,2,,"taken up, censur'd, and imprison'd for a month",,Boston,,,,a month,,"He was taken up, censur'd, and imprison'd for a month",被捕、受责和服刑是遭遇与羁押状态。金标把一整个月归给这个复合节点。
+N0139,benjamin_franklin_ch03_001,test,背景,撤下,a drunken Dutchman,3,3,1,,fell overboard,,bay,,,,,,"a drunken Dutchman, who was a passenger too, fell overboard; when he was sinking, I reached through the water to his shock pate",意外落水的是荷兰乘客，实施营救的是叙述者。
+N0140,benjamin_franklin_ch04_001,test,出行,重写,Colonel French,4,4,1,1,come directly across the street to our house,Visited the narrator with the governor,Philadelphia,our house,,,,,"afterwards told me in Boston, but I knew as yet nothing of it; when, one day, Keimer and I being at work together near the window, we saw the governor and another gentleman (which proved to be Colonel French, of Newcastle), finely dress'd, come directly across the street to our house, and heard them at the door.
+
+Keimer ran down immediately, thinking it a visit to him; but the governor inquir'd for me, came up, and with a condescension and politeness I had been quite unus'd to, made me many compliments, desired",走过马路来到门前，和同伴实际到访相连。
+N0141,benjamin_franklin_ch04_001,test,出行,撤下,Keimer,5,5,2,,ran down immediately,,,,,,,,"house, and heard them at the door.
+
+Keimer ran down immediately, thinking it a visit to him; but the governor inquir'd for me, came",误认来客后跑下楼，单独一项为室内移动。
+N0142,benjamin_franklin_ch04_005,test,出行,并入,my indebted companion,2,2,3,,drew near the boat,,Delaware,,,,,,"her out of his reach; and ever when he drew near the boat, we ask'd if he would row, striking a few strokes to slide her away",靠近船只发生在同一游泳追船场景。
+N0143,benjamin_franklin_ch06_001,test,出行,并入,Ralph,5,5,2,,Moved into the great cabin,,ship at Newcastle,,,,,,"come into the cabin, there being now room. Accordingly, we remov'd thither.
+
+Understanding that Colonel French had brought on board the governor",船内换舱是移动环节，另有在舱内社交。
+N0144,benjamin_franklin_ch06_003,test,出行,重写,Lyons,7,7,2,2,carried me to the Horns,introduced me,Cheapside,the Horns,,,,,"me often to converse on those subjects, carried me to the Horns, a pale alehouse in----Lane, Cheapside, and introduced me to Dr.",带人到酒馆紧接着是介绍相识。
+N0145,benjamin_franklin_ch06_008,test,背景,重写,a friend of his,3,3,1,1,became good swimmers,Learned to swim in two sessions,river,river,,,,,"taught him and a friend of his to swim at twice going into the river, and they soon became good swimmers",成为游泳好手是结果。原句另有两次下水学游泳的明确依据。相邻切块 ch06_007 已标为学游泳。
+N0146,benjamin_franklin_ch07_001,test,出行,撤下,Keith,2,,1,,pass'd without saying anything,,Philadelphia streets,,,,,,"seem'd a little asham'd at seeing me, but pass'd without saying anything. I should have been as much asham'd at seeing Miss Read, had not her",路过时没有说话，未有另外的交流行为。
+N0149,benjamin_franklin_ch10_005,test,背景,撤下,I,1,1,1,,had only one year's instruction in a Latin school,,,,,,,,"I have already mention'd that I had only one year's instruction in a Latin school, and that when very young",回顾童年受过一年拉丁语教育。没有一节具体课程或一次学习场景。
+N0151,benjamin_franklin_ch17_005,test,出行,撤下,I,1,1,6,,getting on horseback,,my door,,,,,,"as far as the Lower Ferry. Just as I was getting on horseback they came to my door, between thirty and forty, mounted, and all in",上马时对方才到家门口，只是时间参照和接驳步骤。
+N0152,CE_016,validation,出行,撤下,I,1,1,11,,Followed the old gentleman almost into sight of Cheylard,,the road from Fouzilhic,,,,,,"very rheumatic, for about half a mile,
+and until I was almost within sight of Cheylard, the destination I had
+hunted for so long.",接受引路后继续赶路，未写本人另办事项。
+N0153,CE_020,validation,出行,撤下,I,1,1,2,,Followed the direction indicated by the statue of the Virgin,,the corner of a young plantation,,,,,,"out and growing bolder with every step, a white
+statue of the Virgin at the corner of a young plantation directed the
+traveller to Our Lady of the Snows.  Here, then, I struck leftward, and
+pursued my",沿路标行走，后文继续赶驴是同段行程。
+N0154,CE_020,validation,出行,撤下,I,1,1,3,,driving my secular donkey before me,,the road towards Our Lady of the Snows,,,,,,"the Snows.  Here, then, I struck leftward, and
+pursued my way, driving my secular donkey before me, and creaking in my
+secular boots and gaiters, towards the asylum of",牵赶自己的驴继续赶路，只写交通过程。
+N0155,CE_030,validation,出行,撤下,I,1,1,1,,"passed a pair of
+men in a tree with pruning-hooks",,the hillside,,,,,,"all in treble.  A little higher, and I passed a pair of
+men in a tree with pruning-hooks, and one of them was singing the music
+of a bourree.  Still further, and when I",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0156,CE_034,validation,出行,撤下,I,1,1,2,,Followed a track marked by stone pillars across the Goulet,,the Goulet,,,,,,"out, and I
+continued to follow over a bald turf ascent a row of stone pillars, such
+as had conducted me across the Goulet.  It was already warm.  I tied my
+jacket on the pack, and walked in",先前沿石柱越过山路只交代导航路线。
+N0157,CE_034,validation,出行,撤下,I,1,1,3,,Followed the track that later faded out,,,,in the evening,,,,"W. P. BANNATYNE.
+
+
+
+ACROSS THE LOZERE
+
+
+The track that I had followed in the evening soon died out, and I
+continued to follow over a bald turf ascent a",沿途循迹行进，未另列任务。
+N0158,CE_036,validation,出行,撤下,I,1,1,2,,"passed
+cabin after cabin",,the valley road,,the Sabbath,,,,"went up and down in easy undulations.  I passed
+cabin after cabin, but all seemed deserted; and I saw not a human
+creature, nor heard",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0159,CE_044,validation,背景,撤下,I,1,1,1,,"had been led, by
+bagmen of a picturesque turn of mind, to expect a horrific country after
+the heart of Byron",,,,,,,,"I had been led, by
+bagmen of a picturesque turn of mind, to expect a horrific country after
+the heart of Byron",句子只交代受他人影响形成的景色预期，未指明一次实际听讲或交谈。
+N0160,CE_051,validation,出行,并入,I,1,1,3,,"leaving Modestine once
+more, retraced my steps",,beyond the shepherd on the ridge,,,,,,"me to come back with one of his two
+sticks.  I had already got some way past him; but, leaving Modestine once
+more, retraced my steps.
+
+Alas, it was a very commonplace affair.  The old gentleman had forgot",为回应招呼而原路折返。
+N0161,CE_056,validation,出行,撤下,I,1,1,2,,"travelled upwards of
+a hundred and twenty miles, crossed several respectable ridges",,,,,,twelve days,,"The difference to me!'
+
+For twelve days we had been fast companions; we had travelled upwards of
+a hundred and twenty miles, crossed several respectable ridges, and
+jogged along with our six legs by many a rocky and many a boggy",十二天同行距离和路线是回顾性行程统计。
+N0162,DF_002,train,出行,重写,I,1,1,7,7,"went
+afterwards into the gallery of the palace","wandered for an hour from
+room to room",the palace gallery,the gallery of the palace,afterwards on the 6th,afterwards on the 6th,an hour,an hour,"she was a palpable, audible presence.  I went
+afterwards into the gallery of the palace, and wandered for an hour from
+room to room.  The same great pictures",进入画廊后实际逐室游览一小时，摘录截掉游览。
+N0165,DM_010,validation,出行,撤下,her mother,4,,1,,"advancing with a slow and
+wavering movement",,garden,,after dark,,,,"distance, very indistinct in the darkness, and advancing with a slow and
+wavering movement. Suddenly it seemed to pause.
+
+“Are you sure it is your mother? Can",远处身影缓慢靠近，仅写移动。
+N0166,DM_013,validation,出行,撤下,Daisy,2,2,4,,"came
+tripping downstairs, buttoning her long gloves",,hotel staircase and hall,,Two days afterward,,,,"have chosen, but she had appointed it. She came
+tripping downstairs, buttoning her long gloves, squeezing her folded
+parasol against her pretty figure, dressed in",下楼及扣手套是外出准备步骤。
+N0167,DM_015,validation,出行,撤下,Winterbourne,1,1,3,,took a carriage,,Chillon,,dusk,,,,"this Daisy stopped teasing.
+Winterbourne took a carriage, and they drove back to Vevey in the dusk;
+the young girl was very",乘车返回 Vevey，明确是返程。
+N0168,DM_019,validation,出行,撤下,Winterbourne,2,2,3,,"passed downstairs
+before her mother",,"Via Gregoriana, Rome",,,,,,"him gracious leave to accompany her. They passed downstairs
+before her mother, and at the door Winterbourne perceived Mrs. Miller’s
+carriage drawn",下楼至门口，仅为离开场所的步骤。
+N0170,DM_021,validation,出行,重写,Winterbourne,2,2,3,3,hastened to obey her summons,Discussed Miss Miller’s walk with Mrs. Walker,beside the carriage,beside the carriage,,,,,"to him. Leaving Miss Miller’s side,
+he hastened to obey her summons. Mrs. Walker was flushed; she wore an
+excited air. “It is really too dreadful,” she said. “That girl must not
+do this sort of thing. She must not walk here with you two men. Fifty
+people have noticed her.”
+
+Winterbourne raised his eyebrows. “I think it’s a pity to make too much
+fuss about it.”
+
+“It’s a pity to let the girl ruin herself!”
+
+“She is very innocent,” said Winterbourne.
+
+“She’s very crazy!” cried Mrs. Walker. “Did you ever see anything so
+imbecile",应招走向对方，紧接着谈话。
+N0171,DM_022,validation,出行,重写,Winterbourne,2,2,4,4,overtook Daisy and her companion,"told her that Mrs. Walker had made an imperious claim
+upon his society",,,,,,,"was evidently in earnest.
+Winterbourne overtook Daisy and her companion, and, offering the young
+girl his hand, told her that Mrs. Walker had made an imperious claim
+upon his society. He expected that in answer she would say something
+rather free, something to commit herself still further to that
+“recklessness” from which Mrs. Walker had so charitably endeavored",追上 Daisy 后伸手告知她 Mrs. Walker 的要求，活动名仅写追上。
+N0172,DM_023,validation,出行,撤下,Daisy Miller,4,4,1,,rose and walked toward the parapet,,"Pincian Garden, Rome",,,,,,"head. At the same moment
+these persons rose and walked toward the parapet. Winterbourne had asked
+the coachman to stop; he now descended from",起身走向栏杆只写现场位置变化。
+N0173,DM_023,validation,出行,撤下,Giovanelli,5,5,1,,rose and walked toward the parapet,,"Pincian Garden, Rome",,,,,,"head. At the same moment
+these persons rose and walked toward the parapet. Winterbourne had asked
+the coachman to stop; he now descended from",起身走向栏杆只写现场位置变化。
+N0174,DM_024,validation,出行,重写,Daisy,4,4,4,4,came straight to Mrs. Walker,Explained her late arrival to Mrs. Walker,Mrs. Walker's party,Mrs. Walker's party,after eleven o'clock,after eleven o’clock,,,"after eleven o’clock; but she was not, on such an occasion,
+a young lady to wait to be spoken to. She rustled forward in radiant
+loveliness, smiling and chattering, carrying a large bouquet, and
+attended by Mr. Giovanelli. Everyone stopped talking and turned and
+looked at her. She came straight to Mrs. Walker. “I’m afraid you thought
+I never was coming, so I sent mother off to tell you. I wanted to make
+Mr. Giovanelli practice some things before he came; you know he sings
+beautifully, and I want you to ask him to sing. This is Mr. Giovanelli;
+you know I introduced him to you; he’s got the most ",到对方面前后马上说话。
+N0175,DM_027,validation,出行,撤下,her accomplice,4,,1,,Joined Daisy in the open cab,,"outside St. Peter's, Rome",,,,,,"saw Daisy, who had
+emerged before him, get into an open cab with her accomplice and roll
+away through the cynical streets of Rome, he could not deny to himself",在教堂外一同上敞篷车并离去，未列独立任务。
+N0176,DM_029,validation,出行,撤下,Daisy,2,2,2,,"were on their way to the gate of the
+enclosure",,inside the enclosure,,,,,,"not!”
+
+The young girl and her cicerone were on their way to the gate of the
+enclosure, so that Winterbourne, who had but lately entered, presently
+took leave",两人正走往出口，仅为场景移动。
+N0177,DM_029,validation,出行,撤下,Giovanelli,3,3,2,,"were on their way to the gate of the
+enclosure",,inside the enclosure,,,,,,"not!”
+
+The young girl and her cicerone were on their way to the gate of the
+enclosure, so that Winterbourne, who had but lately entered, presently
+took leave",两人正走往出口，仅为场景移动。
+N0178,DM_031,validation,出行,并入,Daisy Miller,2,2,4,,followed with Winterbourne,,archway of the Colosseum,,,,,,"hand.” And he went forward rapidly.
+
+Daisy followed with Winterbourne. He kept looking at her; she seemed
+not in the least embarrassed. Winterbourne",跟人朝马车走，后面才有交谈、上车。
+N0179,DM_031,validation,出行,撤下,Daisy Miller,2,2,5,,took her seat in the carriage,,outside the Colosseum,,,,,,"by midnight
+we are quite safe.”
+
+Daisy took her seat in the carriage, and the fortunate Italian placed
+himself beside her. “Don’t forget",上车入座仅为接驳步骤。
+N0180,IV_008,train,背景,撤下,the _Cigarette_,2,2,1,,has rowed races,,,,in his youth,,,,"the _Cigarette_, who has rowed races in the heat
+of his blood, but now disowns these slips of his wanton youth",插叙只概括青年时参加过赛艇的经历，未叙述某场比赛。
+N0181,IV_014,train,出行,撤下,THE _Cigarette_,2,2,5,,Reached the village street with the party,,high-road at Pont,,,,,,"went between two houses, and turned the party out into a
+wide muddy high-road, bordered, as far as the eye could reach on either
+hand, by an unsightly village.  The",转上村道，只有沿途位置变化。
+N0182,IV_017,train,出行,撤下,Madame Gilliard,3,3,1,,Arrived with her husband and child,,ale-house,,about half-past eight in the evening,,,,"in a very florid style of architecture.
+With him came his wife, a comely young woman with her hair tied in a
+yellow kerchief, and their son, a little fellow of four, in a blouse",与家人一同到场，后续已有各自实际任务。
+N0183,IV_017,train,出行,撤下,Master Gilliard,4,4,1,,Arrived with his parents after a long day's travel,,ale-house,,about half-past eight in the evening,,,,"in a very florid style of architecture.
+With him came his wife, a comely young woman with her hair tied in a
+yellow kerchief, and their son, a little fellow of four, in a blouse",与家人一同到场，后续已有各自实际任务。
+N0184,IV_019,train,出行,撤下,I,1,1,3,,walked to our canoes,,Quartes,,,,,,"water.  We left our
+bags at the inn, and walked to our canoes through the wet orchards
+unencumbered.  Some of the children were there",寄存行李后走到独木舟旁，只是登船前接驳。
+N0185,IV_019,train,出行,撤下,my companion,2,2,3,,walked to our canoes,,Quartes,,,,,,"water.  We left our
+bags at the inn, and walked to our canoes through the wet orchards
+unencumbered.  Some of the children were there",寄存行李后走到独木舟旁，只是登船前接驳。
+N0186,IV_022,train,出行,撤下,the _Cigarette_,2,2,5,,returned to the hotel,,"hotel, Landrecies",,before daybreak,,,,"Landrecies had been a long while asleep
+before we returned to the hotel; and the sentries on the ramparts were
+already looking for daybreak.",只说明活动结束后返回旅馆。文段止于此，没有写回店以后住宿、进餐或办事。
+N0187,IV_023,train,出行,撤下,I,1,1,2,,made a late start in the rain,,lock on the Sambre and Oise Canal,,the next day,,,,"AND OISE CANAL: CANAL BOATS
+
+
+NEXT day we made a late start in the rain.  The Judge politely escorted
+us to the end of the lock under an umbrella",雨中较晚出发，只交代启程时间与天气。
+N0188,IV_023,train,出行,撤下,the _Cigarette_,2,2,2,,made a late start in the rain,,lock on the Sambre and Oise Canal,,the next day,,,,"AND OISE CANAL: CANAL BOATS
+
+
+NEXT day we made a late start in the rain.  The Judge politely escorted
+us to the end of the lock under an umbrella",雨中较晚出发，只交代启程时间与天气。
+N0189,IV_025,train,出行,撤下,I,1,1,1,,"following them along the side of a
+pleasant valley full of hop-gardens and poplars",,valley near Tupigny,,next morning,,,,"morning the two canoes were installed on a light country
+cart at Étreux: and we were soon following them along the side of a
+pleasant valley full of hop-gardens and poplars.  Agreeable villages lay
+here and there on the slope of the hill; notably",独木舟装车后沿山谷跟车赶路。
+N0190,IV_025,train,出行,撤下,my companion,2,2,1,,"following them along the side of a
+pleasant valley full of hop-gardens and poplars",,valley near Tupigny,,next morning,,,,"morning the two canoes were installed on a light country
+cart at Étreux: and we were soon following them along the side of a
+pleasant valley full of hop-gardens and poplars.  Agreeable villages lay
+here and there on the slope of the hill; notably",独木舟装车后沿山谷跟车赶路。
+N0191,IV_032,train,背景,撤下,Gaston Lafenestre,5,5,2,,"wake the echoes of Fontainebleau with the
+woodland horn",,Fontainebleau,,,,,,"nor hear him wake the echoes of Fontainebleau with the
+woodland horn.  Never again shall his kind smile put peace among all
+races of artistic men, and make the Englishman at home in France.  Never
+more shall the sheep, who were not more innocent at heart than he, sit
+all unconsciously for his industrious pencil.",悼文概述逝者生前吹号、画羊的惯常形象，没有指向某次实际吹奏或作画。
+N0191,IV_032,train,背景,撤下,Gaston Lafenestre,5,5,3,,Drew and painted sheep,,,,,,,,"nor hear him wake the echoes of Fontainebleau with the
+woodland horn.  Never again shall his kind smile put peace among all
+races of artistic men, and make the Englishman at home in France.  Never
+more shall the sheep, who were not more innocent at heart than he, sit
+all unconsciously for his industrious pencil.",悼文概述逝者生前吹号、画羊的惯常形象，没有指向某次实际吹奏或作画。
+N0192,IV_034,train,背景,撤下,The sad Northman,2,2,1,,"lost one or more
+situations in consequence",,,,,,,,"had lost one or more
+situations in consequence.",连失去几份工作都不确定，所写是政治立场导致的职业后果。
+N0193,IV_040,train,出行,重写,I,1,1,1,1,followed as best we could,Searched for another inn,streets of La Fère,streets of La Fère,,,,,"to be no other inn in the whole town.  People gave us
+directions, which we followed as best we could, generally with the effect
+of bringing us out again upon the scene of our disgrace.  We were very
+sad people indeed by the time we had gone all over La Fère; and the
+_Cigarette_ had already made up his mind to lie under a poplar and sup
+off a loaf of bread.  But right at the other end, the house next the
+",按指路寻找旅店，截取的只有沿路走。
+N0194,IV_040,train,出行,重写,"the
+_Cigarette_",2,2,1,1,followed as best we could,Searched for another inn,streets of La Fère,streets of La Fère,,,,,"to be no other inn in the whole town.  People gave us
+directions, which we followed as best we could, generally with the effect
+of bringing us out again upon the scene of our disgrace.  We were very
+sad people indeed by the time we had gone all over La Fère; and the
+_Cigarette_ had already made up his mind to lie under a poplar and sup
+off a loaf of bread.  But right at the other end, the house next the
+",按指路寻找旅店，截取的只有沿路走。
+N0195,IV_040,train,背景,撤下,Bazin,3,3,1,,worked as a decorative painter,,Paris,,in his youth,,,,"He also loved Paris, where he had worked as a decorative painter in his
+youth",青年时期从事装饰绘画是职业经历。在博物馆的愉悦感是偏好概述，没有一次具体参观。
+N0195,IV_040,train,背景,撤下,Bazin,3,3,2,,delighted in the museums in his youth,,Paris,,in his youth,,,,"He also loved Paris, where he had worked as a decorative painter in his
+youth",青年时期从事装饰绘画是职业经历。在博物馆的愉悦感是偏好概述，没有一次具体参观。
+N0196,IV_044,train,出行,撤下,I,1,1,4,,"landed at a floating
+lavatory",,Compiègne,,sunset,,,,"them out and speaking one to another.  We landed at a floating
+lavatory, where the washerwomen were still beating the clothes.",这里只写靠岸，洗衣为他人活动。
+N0197,IV_044,train,出行,撤下,the _Cigarette_,2,2,4,,"landed at a floating
+lavatory",,Compiègne,,sunset,,,,"them out and speaking one to another.  We landed at a floating
+lavatory, where the washerwomen were still beating the clothes.",这里只写靠岸，洗衣为他人活动。
+N0198,IV_046,train,出行,撤下,the _Cigarette_,2,2,5,,Passed the town hall as the figures chimed,,"town hall, Compiègne",,half past six,,,,"of professional responsibility.  _Kling_
+went they on the bells for the half-past six as we went by.  I took it
+kind of them to make me this parting compliment; they never",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0199,IV_050,train,出行,撤下,I,1,1,1,,made our first stage below Compiègne to Pont Sainte Maxence,,Pont Sainte Maxence,,,,,,"DOWN THE OISE: CHURCH INTERIORS
+
+
+WE made our first stage below Compiègne to Pont Sainte Maxence.  I was
+abroad a little after six the next morning.  The air was biting",旅程第一段仅列起讫地点。
+N0200,IV_050,train,出行,重写,I,1,1,3,2,found my way to the church,Visited the church and observed the worshippers,"church, Pont Sainte Maxence","church, Pont Sainte Maxence",morning,morning,,,"fast in June.
+
+I found my way to the church; for there is always something to see about
+a church, whether living worshippers or dead men’s tombs; you find there
+the deadliest earnest, and the hollowest deceit; and even where it is not
+a piece of history, it will be certain to leak out some contemporary
+gossip.  It was scarcely so cold in the church as it was without, but it
+looked colder.  The white nave was positively arctic to the eye; and the
+tawdriness of a continental altar looked more forlorn than usual in the
+solitude and the bleak air.  Two priests sat in the chancel, reading and
+waiting penitents; and out in the nave, one very old woman was engaged in
+her devotions.  It was a wonder how she was able to pass her beads when
+healthy young people were breathing in their palms and slapping their
+chest; but though this concerned me, I was yet more dispirited by the
+nature of her exercises.  She went from chair to chair, from altar to
+altar",去教堂后确实进入观察教堂内部，名称只有前往。
+N0201,IV_055,train,背景,撤下,My companion,2,2,1,,"wondered
+greatly who and what he could be",,"inn at Château
+Landon",,fair time,,,,"My companion and I wondered
+greatly who and what he could be.",只表达对人物身份好奇，缺少本人开口提问等动作证据。
+N0202,RM_001,train,出行,撤下,I,1,1,2,,crossing the bay in a fog as chill as November,,the bay,,,,,,"this season.  I pass hastily over the early part of the journey, the
+crossing the bay in a fog as chill as November, the number of ""lunch
+baskets,"" which gave the car the look of conveying",原文称为旅程前段，天气与渡湾是行程信息。
+N0203,RM_001,train,出行,撤下,I,1,1,7,,traveled in Colorado,,Colorado,,autumn and early winter of 1873,,,,"take this opportunity of stating that
+I traveled in Colorado in the autumn and early winter of 1873, on my
+way to England from the",作者注所说某年秋冬游历全州是行程总述。
+N0204,RM_002,train,出行,重写,I,1,1,1,1,"got out and walked
+the length of the train",Looked over the engines and cars of the train,Colfax station,Colfax station,,,,,"a station at a height of 2,400 feet, I got out and walked
+the length of the train.  First came two great gaudy engines, the
+Grizzly Bear and the White Fox, with their respective tenders loaded
+with logs of wood, the engines with great, solitary, reflecting lamps
+in front above the cow guards, a quantity of polished brass-work,
+comfortable glass houses, and well-stuffed seats for the
+engine-drivers.  The engines and tenders were succeeded by a baggage
+car, the latter loaded with bullion and valuable parcels, and in charge
+of two ""express agents.""  Each of these cars is forty-five feet long.
+Then came two cars loaded with peaches and grapes; then two ""silver
+palace"" cars, each sixty feet",沿整列火车步行之后有逐一察看机车、车厢与乘客的描写。
+N0205,RM_002,train,出行,撤下,I,1,1,4,,"passing through the
+sheds",,near the summit pass of the Sierras,,,,,,"ascended 6,987 feet in 105 miles!  After passing through the
+sheds, we had several grand views of a pine forest on fire before
+reaching Truckee at 11 P.M.  having traveled",火车驶过雪棚，观赏林火的活动已另列。
+N0206,RM_002,train,出行,撤下,I,1,1,6,,Arrived after travelling 258 miles,,Truckee,,11 P.M.,,,,"through the
+sheds, we had several grand views of a pine forest on fire before
+reaching Truckee at 11 P.M.  having traveled 258 miles.",仅给出抵达 Truckee 的时间与累计里程。
+N0207,RM_004,train,出行,撤下,I,1,1,5,,"rode through
+Truckee",,Truckee,,,,,,"horseback my embarrassment disappeared, and I rode through
+Truckee, whose irregular, steep-roofed houses and shanties, set down in
+a clearing and surrounded closely by mountain",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0208,RM_004,train,出行,撤下,I,1,1,6,,followed the windings of the Truckee River,,Truckee River,,,,,,"encampment; passed under the Pacific Railroad; and then for
+twelve miles followed the windings of the Truckee River, a clear,
+rushing, mountain stream, in which immense pine logs had",沿河前行十二英里，是路线与里程。
+N0209,RM_005,train,出行,并入,I,1,1,7,,"trudged
+ignominiously along in the dust, laboriously carrying the bag and
+saddle-blanket",,the dusty track,,,,,,"wooden stirrups thumping his sides, while I trudged
+ignominiously along in the dust, laboriously carrying the bag and
+saddle-blanket.",携带自己的包和鞍毯徒步赶路。
+N0210,RM_006,train,出行,重写,the young teamster,2,2,4,4,"walked for
+some distance by me","walked for
+some distance by me to see that I was ""all right.""",the road,the road,,,,,"nervous and scared way, that the teamster walked for
+some distance by me to see that I was ""all right.""  He said that the
+woods in the neighborhood of Tahoe had been full of brown and grizzly
+bears for some days, but that no one was in any danger from them.  I
+took a",赶车人伴行的目的是确认叙述者无恙，截断后只剩行走。
+N0211,RM_007,train,出行,撤下,I,1,1,11,,skulked through a collection of Chinamen's shanties to the stable,,Truckee,,,,,,"West.
+
+My horse was so excitable that I avoided the center of Truckee, and
+skulked through a collection of Chinamen's shanties to the stable,
+where a prodigious roan horse, standing seventeen hands high, was",为避开市中心绕至马厩，描述的是路线。
+N0212,RM_009,train,出行,撤下,I. L. B.,1,1,4,,"putting
+my great horse into a gallop",,Truckee,,night,,,,"that night had come with its EERINESS, and putting
+my great horse into a gallop I clung on to him till I pulled him up in
+Truckee, which was at the",天黑后催马疾驰直至回城，属于返程。
+N0213,RM_010,train,出行,重写,I,1,1,5,5,sat for an hour on the rear platform of the rear car,enjoy the wonderful beauty of the sunset and the atmosphere,rear car,the rear platform of the rear car,evening,evening,an hour,an hour,"across the continent on a
+bee line, and I sat for an hour on the rear platform of the rear car to
+enjoy the wonderful beauty of the sunset and the atmosphere.  Far as
+one could see in the",在车厢平台坐一小时，后面紧接欣赏日落和天空的目的。
+N0214,RM_010,train,出行,撤下,I,1,1,7,,changed cars,,Ogden,,,,,,"hideous.  At the Mormon town of Ogden we changed cars, and
+again traversed dusty plains, white and glaring, varied by muddy",在 Ogden 换车，没有独立停留任务。
+N0215,RM_010,train,出行,撤下,I,1,1,8,,traversed dusty plains,,beyond Ogden,,,,,,"town of Ogden we changed cars, and
+again traversed dusty plains, white and glaring, varied by muddy
+streams and rough, arid valleys",换车后继续穿过平原，只有路线地貌。
+N0216,RM_012,train,出行,撤下,I,1,1,11,,took the cars for Greeley,,Cheyenne,,,,,,"having remained till
+she began to amend, I took the cars for Greeley, a settlement on the
+Plains, which I had been recommended to make my",搭车去 Greeley，仅交代交通方式和目的地。
+N0217,RM_013,train,出行,撤下,I,1,1,3,,Got off the train with two fellow passengers,,"Greeley
+Temperance Colony",,five in the afternoon,,,,"to appear, the cars drew up, and two of
+my fellow passengers and I got out and carried our own luggage through
+the deep dust to a small, rough, Western tavern, where with difficulty
+we were put up for the night",下车并自行拿行李去旅店，住宿已有独立节点。
+N0218,RM_013,train,出行,撤下,"two of
+my fellow passengers",2,2,1,,Got off the train,,"Greeley
+Temperance Colony",,five in the afternoon,,,,"to appear, the cars drew up, and two of
+my fellow passengers and I got out and carried our own luggage through
+the deep dust to a small, rough, Western tavern, where with difficulty
+we were put up for the night",下车并自行拿行李去旅店，住宿已有独立节点。
+N0219,RM_014,train,出行,撤下,I,1,1,9,,Left with the Vermont settler,,Greeley,,10,,,,"things together and came here with him.  We
+left Greeley at 10, and arrived here at 4:30, staying an hour for food
+on the way.  I",从 Greeley 出发，途中另有进食。
+N0220,RM_014,train,出行,撤下,a Vermont settler,3,3,4,,Reached town with the narrator,,Fort Collins,,4:30,,,,"things together and came here with him.  We
+left Greeley at 10, and arrived here at 4:30, staying an hour for food
+on the way.  I",只写到达时间，途中进食的停留另有节点。
+N0221,RM_015,train,出行,撤下,I. L. B.,1,1,2,,forded the river,,the prairie,,,,,,"wagons
+over the same track makes a road.  We forded the river, whose course is
+marked the whole way by a fringe of small cotton-woods",渡河是途中路线，未列其他行为。
+N0222,RM_016,train,出行,撤下,I,1,1,5,,Departed with a young driver and wandered off course for about twenty miles,,the prairie,,Early the next morning,,,,"was no road.  We met nobody, saw nothing except antelope
+in the distance, and he became more melancholy and lost his way,
+driving hither and thither for about twenty miles till we came upon an
+old",启程后二十英里绕行是司机迷路造成的行程，乘客无独立任务。
+N0223,RM_016,train,出行,撤下,I,1,1,7,,passed the carcass of a mule,,the prairie,,,,,,"the air hot and still.  In one
+place we passed the carcass of a mule, and a number of vultures soared
+up from it, to descend again immediately.  Skeletons and bones of
+animals",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0224,RM_016,train,出行,撤下,I,1,1,9,,arriving at a river too rough and deep to be forded,,a river,,,,,,"stupid, and once we lost some miles by
+arriving at a river too rough and deep to be forded, and again we were
+brought up by an impassable canyon.  He grew frightened",抵达河边或被峡谷阻断，均为路线受阻。
+N0225,RM_016,train,出行,撤下,I,1,1,10,,brought up by an impassable canyon,,a canyon,,,,,,"and deep to be forded, and again we were
+brought up by an impassable canyon.  He grew frightened about his
+horses, and said no money would ever",抵达河边或被峡谷阻断，均为路线受阻。
+N0226,RM_016,train,出行,并入,a profoundly melancholy young man,3,3,2,,"came upon an
+old trail",,a fertile bottom,,,,,,"thither for about twenty miles till we came upon an
+old trail which eventually brought us to a fertile ""bottom,"" where hay
+and barley",司机找到旧路是同段驾车过程中的位置变化。
+N0227,RM_016,train,出行,并入,a profoundly melancholy young man,3,3,3,,"drove over the short, dry grass",,the prairie,,,,,,"made neither sound nor indentation as we
+drove over the short, dry grass, and there was no cheerful clatter of
+horses' hoofs.  The sky was cloudy",司机驾车通过草地或山口、因河流绕行，均为同段载客行程。
+N0228,RM_016,train,出行,并入,a profoundly melancholy young man,3,3,4,,turned up one of the wildest of these entrances,,the Foot Hills,,,,,,"and more melancholy than
+ever, the driver turned up one of the wildest of these entrances, and
+in another hour the Foot Hills lay between us and the prairie",司机驾车通过草地或山口、因河流绕行，均为同段载客行程。
+N0229,RM_016,train,出行,并入,a profoundly melancholy young man,3,3,5,,"lost some miles by
+arriving at a river too rough and deep to be forded",,a river,,,,,,"directions given, but he was stupid, and once we lost some miles by
+arriving at a river too rough and deep to be forded, and again we were
+brought up by an impassable canyon.  He grew frightened",司机驾车通过草地或山口、因河流绕行，均为同段载客行程。
+N0230,RM_017,train,出行,撤下,I,1,1,2,,drove along a definite track,,a tripartite valley,,,,,,"came to a stream, by the side of
+which we drove along a definite track, till we came to a sort of
+tripartite valley, with a majestic crooked",乘客沿小道继续行程，未列独立停留任务。
+N0231,RM_017,train,出行,并入,The driver,2,2,2,,drove along a definite track,,a tripartite valley,,,,,,"came to a stream, by the side of
+which we drove along a definite track, till we came to a sort of
+tripartite valley, with a majestic crooked",沿车辙行驶属于同一司机载客过程。
+N0232,RM_017,train,出行,并入,The driver,2,2,3,,Crossed a shaky bridge with the broncos,,across the river,,,,,,"some unsecured logs, crossed the river.
+The broncos stopped and smelt it, not liking it, but some encouraging
+speech induced them to go over.  On the other side was a log",驾车过桥只是路线一段，原文未指明鼓励马匹者就是司机。
+N0233,RM_019,train,出行,撤下,I,1,1,7,,traveling extensively through the Territory,,Colorado Territory,,afterwards,,,,"Colorado can hardly be
+exaggerated.  In traveling extensively through the Territory afterwards
+I found that nine out of every ten settlers were cured invalids",日后广泛游历全州属于经历概述，未定位一次具体活动。
+N0234,RM_020,train,出行,撤下,Chalmers,2,2,1,,came from Illinois,,Colorado,,nine years ago,,,,"are the only higher
+influences.  Chalmers came from Illinois nine years ago, pronounced by
+the doctors to be far gone in consumption",仅回述九年前从伊利诺伊来此的经历背景。
+N0235,RM_020,train,出行,撤下,Chalmers,2,2,4,,Went away for the day,,,,today,,the day,,"have no newspaper;
+_I_ have no almanack; the father is away for the day, and none of the
+others can help me, and they look contemptuously upon",父亲当天不在，去向及任务未交代。
+N0236,RM_023,train,出行,撤下,I,1,1,6,,rode home on Dr. Hughes's horse,,the cabin,,after dark,,,,"and pressed me to go and visit them.  I
+rode home on Dr. Hughes's horse after dark, to find neither fire nor
+light in the cabin.  Mrs. C. had",天黑后借马回家，未列独立骑游。
+N0237,RM_024,train,出行,撤下,Mrs. Chalmers,4,4,2,,Came in with the family during the discussion,,,,,,,,"it was a woman who went by two names!  The wife and
+family had then come in, and I felt completely nonplussed.  I longed to
+tell Chalmers that",讨论过程中家人进屋，只写进场。
+N0238,RM_025,train,出行,撤下,I,1,1,1,,Set out for Estes Park on an old grey horse with quilts under the saddle,,,,mid-day yesterday,,,,"Any human being must
+have laughed to see an expedition start so grotesquely ""ill found.""  I
+had a very old iron-grey horse, whose lower lip hung down feebly,
+showing",启程时骑旧灰马，只列行装和交通方式。
+N0239,RM_025,train,出行,撤下,Chalmers,2,,1,,Set out with the party riding the intended pack mule,,,,mid-day yesterday,,,,"was to be
+carried on a pack mule; but when we started I was disgusted to find
+that Chalmers was on what should have been the pack animal, and that
+two thickly-quilted cotton ""spreads"" had been",启程时骑原计划驮行李的牲口，未列独立任务。
+N0240,RM_025,train,出行,撤下,Mrs. C.,3,2,2,,Set out with a saucepan and clothes hanging from her saddle,,,,mid-day yesterday,,,,"saddle was broken; to the outside
+one hung a saucepan and a bundle of clothes.  The one girth was nearly
+at the breaking point when we started.",马鞍悬挂锅和衣物是启程时装备描写。
+N0241,RM_026,train,背景,撤下,I,1,1,1,,wore my Hawaiian riding dress,,Canyon,,,,,,"I
+wore my Hawaiian riding dress, with a handkerchief tied over my face",这里列出当时穿着，未写换衣过程。
+N0242,RM_026,train,出行,撤下,I,1,1,5,,"mounted
+again and started for Estes Park",,the log camp,,,,,,"fried some bacon, and after a good meal mounted
+again and started for Estes Park.  For four weary hours we searched
+hither and thither along every indentation",饭后重新上马继续向 Estes Park 出发。
+N0243,RM_026,train,出行,撤下,Chalmers,2,2,1,,bestrode rather than rode a gaunt mule,,Canyon,,,,,,"the honest worthy settler
+that he is.  He bestrode rather than rode a gaunt mule, whose tail had
+all been shaven off, except a turf for a tassel at",导游骑的骡子及其样貌是出行方式与装束。
+N0244,RM_026,train,出行,撤下,Chalmers' wife,3,3,1,,Crossed the first ridge with the party,,beyond Canyon,,,,,,"its waters starting for either ocean.  From the first ridge we
+crossed after leaving Canyon we had a singular view of range beyond
+range cleft by deep canyons, and abounding in elliptical valleys,
+richly",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0245,RM_027,train,出行,撤下,I,1,1,3,,Followed Chalmers into the ravine and dismounted,,a steep ravine,,,,,,"by dark, and camp out for the night.  So he led us into a steep,
+deep, rough ravine, where we had to dismount, for trees were lying
+across it everywhere, and there",跟随入谷后因倒树不得不下马，只写线路与方式变化。
+N0246,RM_027,train,出行,并入,I,1,1,5,,struggle up the rough gulch,,the gulch,,dusk,,,,"abounded!
+
+It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could",误入山沟后沿原路艰难退出，本段是探路过程。
+N0247,RM_027,train,出行,并入,Chalmers,2,2,6,,struggle up the rough gulch,,the gulch,,dusk,,,,"abounded!
+
+It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could",误入山沟后沿原路艰难退出，本段是探路过程。
+N0248,RM_027,train,出行,并入,Chalmers,2,2,7,,took the wrong direction,,beyond the gulch,,,,,,"of the gulch, C. was so confused
+that he took the wrong direction, and after an hour of vague wandering
+was only recalled to the right one by my pertinacious assertions acting
+on his weak brain",探路中走错方向，后面是迷路耗时和被纠正。
+N0249,RM_027,train,出行,撤下,Mrs. C.,3,3,2,,Followed Chalmers into the ravine and dismounted,,The ravine,,,,,,"by dark, and camp out for the night.  So he led us into a steep,
+deep, rough ravine, where we had to dismount, for trees were lying
+across it everywhere, and there",跟随入谷后因倒树不得不下马，只写线路与方式变化。
+N0250,RM_027,train,出行,并入,Mrs. C.,3,3,4,,struggle up the rough gulch,,the gulch,,dusk,,,,"abounded!
+
+It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could",误入山沟后沿原路艰难退出，本段是探路过程。
+N0251,RM_029,train,背景,撤下,I,1,1,3,,"fell over her tail from a good height upon
+the hard gravel",,LOWER CANYON,,as I was leaving,,,,"while she jumped I fell over her tail from a good height upon
+the hard gravel",马跳跃时意外摔落，与骑手试马及后来听到目击者描述不同。
+N0252,RM_029,train,背景,撤下,Dr. H.,3,3,1,,became an emigrant,,Longmount,,,,,,"by the notion of being able to found or reform society
+on advanced social theories of his own, he became an emigrant.",此处仅交代移民身份及动机。
+N0253,RM_029,train,出行,撤下,"Mrs.
+Hughes",4,4,1,,Arrived with her husband,,Longmount,,,,,,"They arrived at Longmount, bought up
+this claim, rather for the beauty of the scenery than for any
+substantial advantages",现标仅有随丈夫抵达。原文接着有共同买地行为。
+N0254,RM_032,train,出行,撤下,I,1,1,2,,"took wrong tracks, got entangled among fences, plunged through the deep
+mud of irrigation ditches",,the prairie,,,,,,"prairie, and Dr. H.  was not much better.  We
+took wrong tracks, got entangled among fences, plunged through the deep
+mud of irrigation ditches, and were despondent.  It was a miserable
+drive, sitting on a heap",乘车走错路、陷入泥泞皆属同一段受阻行程。
+N0255,RM_032,train,出行,撤下,Dr. H.,2,2,2,,"took wrong tracks, got entangled among fences, plunged through the deep
+mud of irrigation ditches",,the prairie,,,,,,"prairie, and Dr. H.  was not much better.  We
+took wrong tracks, got entangled among fences, plunged through the deep
+mud of irrigation ditches, and were despondent.  It was a miserable
+drive, sitting on a heap",乘车走错路、陷入泥泞皆属同一段受阻行程。
+N0256,RM_033,train,背景,撤下,I,1,1,1,,Fell during an earlier ride,,Canyon,,,,,,being much shaken by my fall at Canyon,从前的摔倒只用来解释此时顾虑，属于意外结果的回指。
+N0257,RM_033,train,出行,撤下,I,1,1,7,,Set off with the escorts after the landlord's encouragement,,Longmount,,nine,,,,"quite ""insignificant
+and unnoticeable.""  We got away at nine with repeated injunctions from
+the landlord in the words, ""Oh, you should be heroic!""",九点出发是启程，叮嘱由店主说出。
+N0258,RM_034,train,出行,并入,I,1,1,3,,got off and walked,,,,,,,,"frolic.  So gentle he was,
+that when I got off and walked he followed me without being led, and
+without needing any one to hold him he allowed me to mount",短暂下马步行是说明马匹温顺的例子。
+N0259,RM_034,train,出行,并入,I,1,1,7,,entered on an ascending valley,,an ascending valley,,,,,,"to be seen
+no more for twenty miles.  We entered on an ascending valley, where the
+gorgeous hues of the rocks were intensified by the blue",同场骑游中进入山谷、选择西北小路，属于路线细节。
+N0260,RM_034,train,出行,并入,I,1,1,8,,taking a track to the north-west,,the Rocky Mountains,,,,,,"blue gloom of the
+pitch pines, and then taking a track to the north-west, we left the
+softer world behind, and all traces of man and his works",同场骑游中进入山谷、选择西北小路，属于路线细节。
+N0261,RM_035,train,出行,并入,I,1,1,1,,led my horse,,among rocks and pines,,,,,,"were wonderful ascents then up which I led my horse; wild
+fantastic views opening up continually, a recurrence of surprises; the
+air keener and purer with every mile,",牵马爬坡是骑行线路中的方式变化。
+N0262,RM_035,train,出行,并入,I,1,1,3,,ride in the beds of the streams,,mountain passes and parks,,that afternoon,,,,"more over great ridges, along passes dark with shadow, and so
+narrow that we had to ride in the beds of the streams which had
+excavated them, round the bases of colossal pyramids of rock",因山道狭窄必须在溪床中骑行，纯属路线限制。
+N0263,RM_035,train,出行,并入,I,1,1,4,,entered a long gulch,,a long gulch,,,,,,"hardly legible, became well
+defined, and we entered a long gulch with broad swellings of grass
+belted with pines.
+
+A very pretty mare",进入长沟是一段骑行中的地点切换。
+N0264,RM_035,train,出行,并入,a town-bred youth,2,2,2,,ride in the beds of the streams,,mountain passes and parks,,that afternoon,,,,"more over great ridges, along passes dark with shadow, and so
+narrow that we had to ride in the beds of the streams which had
+excavated them, round the bases of colossal pyramids of rock",因山道狭窄必须在溪床中骑行，纯属路线限制。
+N0265,RM_035,train,出行,并入,a town-bred youth,2,2,3,,entered a long gulch,,a long gulch,,,,,,"hardly legible, became well
+defined, and we entered a long gulch with broad swellings of grass
+belted with pines.
+
+A very pretty mare",进入长沟是一段骑行中的地点切换。
+N0266,RM_035,train,出行,撤下,a town-bred youth,2,2,4,,Turned off the trail toward the cabin with the narrator,,a log cabin off the track,,,,,,"as rough as it could be to be a shelter at all, with smoke
+coming out of the roof and window.  We diverged towards it; it mattered
+not that it was the home, or rather den, of a notorious",偏离道路前往木屋，未写该同行者另做了什么。
+N0267,RM_035,train,出行,撤下,the other companion,3,,1,,Parted from the party,,,,hours before the cabin visit,,,,"a notorious ""ruffian"" and
+""desperado.""  One of my companions had disappeared hours before, the
+remaining one was a town-bred youth.  I longed to speak to some",一名同伴早已不见，只能证明离队。
+N0268,RM_038,train,出行,并入,I,1,1,1,,Walked in worn boots,,Estes Park,,,,,,"quilt, which
+reached to my shoulders.  My own boots were so much worn that it was
+painful to walk, even about the park, in them, so Evans had lent me a
+pair of his hunting boots, which hung to the horn of my",旧靴走路会疼是借靴的原因，未单列一次实际散步。
+N0269,RM_039,train,出行,并入,Jim,2,2,4,,Made frequent stops with the horses,,steep forest trail,,,,,,"there
+was hardly room to pass--the horses breathless, and requiring to stop
+every few yards, though their riders, except myself, were afoot.  The
+gloom of the",马匹气喘而须频繁停步，未写人物自行停留另做事。
+N0270,RM_044,train,背景,撤下,I,1,1,6,,fell into a crevice full of soft snow,,a crevice on the boulder route,,,,,,"""Jim"" severed it with his hunting knife, upon which I
+fell into a crevice full of soft snow.",衣裙被割开后落入雪缝是事故结果，割衣和攀爬另有行为者。
+N0271,RM_051,train,背景,撤下,I,1,1,10,,Endured the smell left by a dead skunk,,,,"At
+present",,,,"we are nearly choked with
+the odor from the spot where it fell.",句子只说明大家受臭味影响产生的生理反应。
+N0272,RM_052,train,出行,撤下,I,1,1,12,,"cross
+the crisp grass to my cabin",,outside my cabin,,about half past eight,,,,"songs are sung, and about half-past eight I cross
+the crisp grass to my cabin, always expecting to find something in it.
+We all wash our own clothes",穿草地回小屋，是返程。
+N0273,RM_059,train,背景,撤下,I,1,1,8,,Was blown into a snowdrift and lost belongings,,between my cabin and the house,,,,,,"I
+was lifted off my feet, and deposited in a drift, and all my things,
+writing book and letter included, were carried in different directions.",人被风卷进雪堆、物件被吹散均为事故后果。
+N0274,RM_060,train,出行,并入,I,1,1,4,,"crossed a deep backwater on a
+narrow beaver dam",,near the broken log bridge,,,,,,"ornamental that one did not miss a woman; crossed a deep backwater on a
+narrow beaver dam, because the log bridge was broken down, and emerged
+from the brilliantly-colored canyon of the",因桥坏改走海狸坝，只说明途中所取路线。
+N0275,RM_060,train,出行,撤下,I,1,1,9,,Rode with the former colonel until they parted,,route out of Longmount,,early Tuesday morning,,,,"repulsiveness, so I was thoroughly glad when I got rid of my
+escort and set out upon the prairie alone.  It is a dreary ride of
+thirty miles over the low brown plains to",只写与护送者同行，没有另外列出途中任务。
+N0276,RM_060,train,出行,并入,"the musical
+young French Canadian",2,2,4,,"crossed a deep backwater on a
+narrow beaver dam",,near the broken log bridge,,,,,,"ornamental that one did not miss a woman; crossed a deep backwater on a
+narrow beaver dam, because the log bridge was broken down, and emerged
+from the brilliantly-colored canyon of the",因桥坏改走海狸坝，只说明途中所取路线。
+N0277,RM_062,train,出行,撤下,I,1,1,6,,rode sidewise till I was well through the town,,Denver,,,,,,"anything she resents it by
+bucking.  I rode sidewise till I was well through the town, long enough
+to produce a severe pain in my spine, which was not relieved",侧身骑行穿镇是骑乘姿势及经过路线。
+N0278,RM_062,train,出行,撤下,I,1,1,7,,passed and met wagons,,rolling country at the foot of the mountains,,,,,,"settlers' houses about every halfmile.  I
+passed and met wagons frequently, and picked up a muff containing a
+purse with 500 dollars",频繁与车辆擦身而过是路况，拾得物品另有动作。
+N0279,RM_063,train,出行,撤下,I,1,1,8,,crossing a frozen creek,,creek,,,,,,"The storm moderated a little, and at one I saddled Birdie,
+and rode four more miles, crossing a frozen creek, the ice of which
+broke and let the pony through, to her great alarm",骑行四英里后过冻溪，是行程及冰层破裂的意外。
+N0280,RM_064,train,出行,重写,I,1,1,6,6,"came upon the
+cabin of the people whose muff I had picked up a few days before",Visited the people who offered cream and coffee,the old Country folk's cabin,the old Country folk's cabin,,,,,"Turning off the road to ask for a chisel, I came upon the
+cabin of the people whose muff I had picked up a few days before, and
+they received me very warmly, gave me a tumbler of cream, and made some
+strong coffee.  They were ""old Country folk,"" and I stayed too long
+with them.  After leaving them I rode twelve miles, but it was ""bad
+traveling,"" from the balling of the snow and the difficulty of finding
+the track.  There was a fearful loneliness about it.  The track was
+untrodden, and I saw neither",遇到小屋后确实被热情接待并获饮品，名称仅写路遇。
+N0281,RM_064,train,出行,撤下,I,1,1,10,,"entered it by a narrow pass guarded by two
+buttes",,Pleasant Park,,After dinner,,,,"of access.
+It did look very grand as we entered it by a narrow pass guarded by two
+buttes, or isolated upright masses of rock, bright red, and about 300
+feet",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0282,RM_065,train,出行,撤下,I,1,1,1,,crossed the Bear Creek,,Bear Creek below Bear Canyon,,,,,,"majesty, comes
+down on the park, and we crossed the Bear Creek at the foot of this on
+the ice, which gave way, and both our horses broke through into pretty
+deep and",两人骑行过溪，冰层塌陷是路况和意外。
+N0283,RM_065,train,出行,撤下,my riding companion,2,,1,,crossed the Bear Creek,,Bear Creek below Bear Canyon,,,,,,"majesty, comes
+down on the park, and we crossed the Bear Creek at the foot of this on
+the ice, which gave way, and both our horses broke through into pretty
+deep and",两人骑行过溪，冰层塌陷是路况和意外。
+N0284,RM_067,train,出行,撤下,I,1,1,2,,forded the river,,right of the bridge,,,,,,"bridge the ice was much
+broken, and we forded the river there; but as it was deep enough to
+come up to her body, and was icy",桥边改涉河而过，仅交代过河方式。
+N0285,RM_067,train,出行,撤下,I,1,1,10,,"lost my way, and came
+to an end of all tracks in a wild canyon",,a wild canyon,,,,,,"twelve miles among fantastic rocks, but I lost my way, and came
+to an end of all tracks in a wild canyon.  Returning about six miles, I
+took another track, and rode about eight miles without seeing a
+creature",骑行途中迷路，折返又改走另一条路，属于路线变化。
+N0286,RM_068,train,出行,撤下,I,1,1,1,,fording a creek several times,,Colorado City,,,,,,"wild, cold, awe-inspiring scenery.  After
+fording a creek several times, I came upon a decayed-looking cluster of
+houses bearing the arrogant",多次涉溪是途中经过，未另办事。
+N0287,RM_068,train,出行,撤下,a man with a bundle,8,,1,,came out with a bundle of clothes,,boarding-house,,,,,,"passed forth
+into the night.  Then a man came out with a bundle of clothes, and then
+the sick young man, groaning and sobbing, and then a third",手中有衣物只说明出门时的状态，没有明确递送、整理等行为。
+N0288,RM_069,train,出行,撤下,I,1,1,1,,crossed the Arkansas Divide,,Arkansas Divide,,Sunday,,,,"arriving at the
+Springs, that the day I crossed the Arkansas Divide was Sunday, though
+I did not know it.  Several friends of Miss Kingsley",回忆穿过分水岭的日期，只写行程。
+N0289,RM_069,train,出行,撤下,I,1,1,8,,"crossing the
+Mesa",,"the
+Mesa",,After lunch,,,,"valleys.  After lunch, the
+-----s in a buggy, and I on Birdie, left Colorado Springs, crossing the
+Mesa, a high hill with a table top, with a view of extraordinary
+laminated rocks, LEAVES of rock a bright",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0290,RM_069,train,出行,撤下,The -----s,2,2,2,,"crossing the
+Mesa",,"the
+Mesa",,After lunch,,,,"valleys.  After lunch, the
+-----s in a buggy, and I on Birdie, left Colorado Springs, crossing the
+Mesa, a high hill with a table top, with a view of extraordinary
+laminated rocks, LEAVES of rock a bright",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0291,RM_074,train,出行,撤下,I,1,1,2,,"rode on
+and overtook him, and we rode eight miles together",,a wilderness trail,,,,,,"Soon seeing a man riding a mile ahead, I rode on
+and overtook him, and we rode eight miles together, which was
+convenient to me, as without him I should several times have lost the
+trail altogether.  Then his",同骑八英里是共同走过的路程，叙述者受益但不能据此为另一人推断主动带路。
+N0292,RM_074,train,出行,撤下,a man riding a mile ahead,2,,1,,rode eight miles together,,a wilderness trail,,,,,,"ahead, I rode on
+and overtook him, and we rode eight miles together, which was
+convenient to me, as without him I should several times have lost the
+trail altogether.  Then his",同骑八英里是共同走过的路程，叙述者受益但不能据此为另一人推断主动带路。
+N0293,RM_075,train,出行,撤下,I,1,1,4,,crossed a lake on the ice,,a frozen lake,,,,,,"altitudes became grim and mysterious.  I crossed a lake on the ice, and
+then came on a park surrounded by barren contorted hills, overtopped",从冰面过湖、过溪是连续的路线变化。
+N0294,RM_075,train,出行,撤下,I,1,1,5,,"crossed a deepish stream
+on the ice",,a park surrounded by barren hills,,,,,,"mountains.  There, in some brushwood, we crossed a deepish stream
+on the ice, which gave way, and the fearful cold of the water stiffened
+my limbs",从冰面过湖、过溪是连续的路线变化。
+N0295,RM_077,train,出行,撤下,I,1,1,1,,"get off and
+stumble along in her footmarks",,shelter of a hill,,,,,,"to keep up at all, so I was obliged to get off and
+stumble along in her footmarks.  By that time my spirit for overcoming
+difficulties had somewhat returned",坐骑乏力后改为下马徒步，是接续赶路。
+N0296,RM_077,train,出行,撤下,I,1,1,3,,cantered across the narrow end of it,,South Park,,,,,,"sea,"" suggestive of ""the muffled
+oar.""  I cantered across the narrow end of it, delighted to have got
+through the snow; and when I struck the ""Denver stage road"" I supposed
+that all",跑马横穿狭窄地段后接上驿道，属于沿途路线。
+N0297,RM_078,train,出行,撤下,I,1,1,5,,remounted Birdie,,South Park,,,,,,"made the distance for that day fifty,
+I remounted Birdie to ride six miles farther, to a house which had been
+mentioned to me as a stopping place.  The road ascended to a height",换回原马后再走六英里，属于接驳。
+N0298,RM_078,train,出行,撤下,I,1,1,9,,"got across the river partly on ice and
+partly by fording",,mouth of a gulch,,,,,,"something which
+looked like buildings.  We got across the river partly on ice and
+partly by fording, and I found that this was the place where, in spite
+of its somewhat",部分走冰面、部分涉水，全句交代过河方式。
+N0299,RM_079,train,出行,撤下,I. L. B.,1,1,2,,"left Estes
+Park with a Sharp's revolver loaded with ball cartridge in my pocket",,"Estes
+Park",,,,,,"Colorado unarmed, and that in consequence I left Estes
+Park with a Sharp's revolver loaded with ball cartridge in my pocket,
+which has been the plague of my life.  Its bright ominous barrel peeped",离开公园时随身带枪，仍是出发及携带物品的描述。
+N0300,RM_079,train,出行,撤下,Bob Craik,4,4,3,,retired to their camp,,the hillside camp,,,,,,"and give so many
+personal details.  They retired to their camp, and the landlord having
+passed into the sodden, sleepy stage of drunkenness",返回营地后没有新的任务。
+N0301,RM_079,train,出行,撤下,the young Englishman,5,5,5,,retired to their camp,,the hillside camp,,,,,,"and give so many
+personal details.  They retired to their camp, and the landlord having
+passed into the sodden, sleepy stage of drunkenness",返回营地后没有新的任务。
+N0302,RM_082,train,出行,撤下,I. L. B.,1,1,7,,"took a short cut over the prairie to Denver, passing
+through an encampment of the Ute Indians",,prairie on the way to Denver,,,,,,"and cool with snow.  I left
+the track and took a short cut over the prairie to Denver, passing
+through an encampment of the Ute Indians about 500 strong, a disorderly
+and dirty huddle of lodges, ponies, men, squaws, children, skins",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0303,RM_084,train,出行,撤下,I,1,1,1,,Left Denver for Golden City,,Denver,,"four on Monday
+afternoon",,,,"world"" either for my health or taste,
+and I left for my sixteen miles' ride to this place at four on Monday
+afternoon with the sun still hot.  Passing by a bare, desolate-looking",从丹佛启程，另有问路、骑游等实际活动。
+N0304,RM_084,train,出行,撤下,I,1,1,8,,parted for a time from my faithful pony,,Golden City,,,,,,"is the elixir of life.  At Golden City I
+parted for a time from my faithful pony, as Clear Creek Canyon, which
+leads from it to Idaho, is entirely monopolized by a narrow-gauge
+railroad, and is inaccessible for horses or mules",暂别坐骑是为换乘铁路。
+N0305,RM_085,train,出行,重写,I,1,1,3,3,sit on the floor at the door,Viewed the canyon from the baggage car door,baggage car,baggage car,,,,,"The track has partly been
+blasted out of the sides of the canyon, and has partly been ""built"" by
+making a bed of stones in the creek itself, and laying the track across
+them.  I have never seen such churlishness and incivility as in the
+officials of that railroad and the state lines which connect with it,
+or met with such preposterous charges.  They have handsome little cars
+on the route, but though the passengers paid full fare, they put us
+into a baggage car because the season was over, and in order to see
+anything I was obliged to sit on the floor at the door.  The singular
+grandeur cannot be described.  It is a mere gash cut by the torrent,
+twisted, walled, chasmed, weather stained with the most brilliant
+coloring, generally dark with shadow, but its utter desolation
+occasionally revealed by a beam of intense sunshine.  A few stunted
+pines and cedars, spared because of their inaccessiblity",坐在车门口地板上是为观景，后有具体景物描写。
+N0306,RM_085,train,出行,撤下,I,1,1,4,,"sat on
+the seat behind the driver",,end of the railroad,,,,,,"passengers, and a mountain of
+luggage in addition, and the four passengers without any luggage sat on
+the seat behind the driver, so that the huge thing bounced and swung
+upon the straps on which",乘客坐在驾驶员身后，仅列乘车位置。
+N0307,RM_085,train,出行,撤下,the other passengers,3,3,2,,"sat on
+the seat behind the driver",,end of the railroad,,,,,,"passengers, and a mountain of
+luggage in addition, and the four passengers without any luggage sat on
+the seat behind the driver, so that the huge thing bounced and swung
+upon the straps on which",乘客坐在驾驶员身后，仅列乘车位置。
+N0308,RM_086,train,出行,撤下,I,1,1,2,,Mounted the horse brought to the door,,the Georgetown hotel,,five minutes later,,,,"so news travels fast.  In five minutes the
+horse was at the door, with a clumsy two-horned side-saddle, and I
+started at once for the upper regions.  It was",马牵至门前后出发，未列独立任务。
+N0309,RM_086,train,出行,重写,I,1,1,6,5,halted on a steep declivity,Looked down at Green Lake,steep slope above Green Lake,steep slope above Green Lake,sunset,sunset,,,"soon.
+
+At a height of nearly 12,000 feet I halted on a steep declivity, and
+below me, completely girdled by dense forests of pines, with mountains
+red and glorified in the sunset rising above them, was Green Lake,
+looking like water, but in reality a sheet of ice two feet thick.  From
+the gloom and chill below I had come up into the pure air and sunset
+light, and the glory of the unprofaned works of God.  It brought to my
+mind the verse,",停在斜坡后下望，摘录只剩停下。
+N0310,RM_087,train,出行,撤下,I,1,1,3,,left Georgetown at eight the next morning on the Idaho stage,,Georgetown,,eight the next morning,,,,"dark when I returned from my exploit.
+
+I left Georgetown at eight the next morning on the Idaho stage, in
+glorious cold.  In this dry air it is quite warm if there are only",乘驿车离城，只交代出发时间与交通方式。
+N0311,RM_087,train,出行,撤下,I,1,1,7,,remounted my trusty Birdie,,Golden City,,three in the afternoon,,,,"restaurant in Golden City, and at three remounted my trusty Birdie,
+intending to arrive here that night.  The adventure I met with is",午饭后重新上马继续赶路。
+N0312,RM_087,train,出行,重写,I,1,1,11,9,rode after a teamster,Received directions from a teamster,the prairie,the prairie,as it grew dark,Just as it grew dark,,,"was wonderful.  Just as it grew dark I
+rode after a teamster who said I was then four miles farther from
+Boulder than when I left Golden, and directed me to a house seven miles
+off.  I suppose he thought I should know, for he told me to cross the
+prairie till I came to a place where three",追上赶车人后得到纠正和指路，名称只写骑行。
+N0313,RM_087,train,出行,撤下,I,1,1,12,,"rode on, hour after hour,
+in the darkness and solitude",,the prairie,,after dark,,hours,,"s ears, and was lost and benighted.  I rode on, hour after hour,
+in the darkness and solitude, the prairie all round and a firmament of
+frosty stars overhead.  The",夜间迷路后连续骑行数小时，属于在途过程。
+N0314,RM_087,train,出行,撤下,the other passengers,3,,1,,Rode the stage from Georgetown,,Georgetown,,eight the next morning,,,,"dark when I returned from my exploit.
+
+I left Georgetown at eight the next morning on the Idaho stage, in
+glorious cold.  In this dry air it is quite warm if there are only",乘驿车离城，只交代出发时间与交通方式。
+N0315,RM_087,train,出行,撤下,the other passengers,3,,2,,Transferred to the baggage car,,rail terminus,,,,,,"if it rises there at all in the winter!  After four hours'
+fearful bouncing, the baggage car again received us, but this time the
+conductor, remarking that he supposed I was just",从驿车换到行李车，乘客没有另办事。
+N0316,RM_089,train,出行,重写,I,1,1,4,4,stopped at the ranch,Checked the ranch for food and found it empty,a ranch fifteen miles into the ride,a ranch fifteen miles into the ride,,,,,"travel.  When I had ridden fifteen
+miles I stopped at the ranch where people usually get food, but it was
+empty, and the next was also deserted.  So I was compelled",停在常供应食物的牧场后发现无人，截取只写停下。
+N0317,RM_089,train,出行,撤下,I,1,1,9,,crossed another range,,mountain route to Estes Park,,,,,,"not hurry her, and the distance seemed interminable,
+as after every range I crossed another range.  Then came a region of
+deep, dark, densely-wooded gulches, only a",反复越过山脉，只写同段行程的路况。
+N0318,RM_090,train,出行,重写,I,1,1,2,2,"rode up to ""Mountain Jim's"" den",Sought company at Mountain Jim’s den,Mountain Jim's den,Mountain Jim's den,after dark,after dark,,,"the last
+deep chasm passed, and with an eeriness which craved for human
+companionship, I rode up to ""Mountain Jim's"" den, but no light shone
+through the chinks, and all was silent.  So I rode",骑至住处是为找人，原文还有查看灯火、发现寂静的线索。
+N0319,RM_090,train,出行,撤下,I,1,1,4,,dismounted and walked the remaining three miles,,on the way to Evans's,,,,,,"with me
+to Evans's; and as the cold was very severe, and Birdie was very tired,
+we dismounted and walked the remaining three miles.  All my visions of
+a comfortable reception and good meal after my",因严寒及马匹疲惫，下马走完最后三英里，明确为换方式继续赶路。
+N0320,RM_090,train,出行,撤下,Mountain Jim,3,3,2,,dismounted and walked the remaining three miles,,on the way to Evans's,,,,,,"with me
+to Evans's; and as the cold was very severe, and Birdie was very tired,
+we dismounted and walked the remaining three miles.  All my visions of
+a comfortable reception and good meal after my",因严寒及马匹疲惫，下马走完最后三英里，明确为换方式继续赶路。
+N0321,RM_090,train,出行,撤下,the Edwardses,5,,1,,left for the winter,,Evans's cabin,,"the previous
+morning",,,,"with
+his first words.  The Edwardses had left for the winter on the previous
+morning, but had not passed through Longmount; the",只写已经离开，由此说明人不在当地。
+N0322,RM_090,train,出行,撤下,The other settler,6,,1,,left the park,,the park,,,,,,"returned.  The other settler and his wife had left the park,
+so there was not a woman within twenty-five miles.  A fierce wind",只写已经离开，由此说明人不在当地。
+N0323,RM_090,train,出行,撤下,his wife,7,,1,,left the park,,the park,,,,,,"returned.  The other settler and his wife had left the park,
+so there was not a woman within twenty-five miles.  A fierce wind",只写已经离开，由此说明人不在当地。
+N0325,RM_093,train,出行,撤下,I,1,1,3,,"lost
+my way in the snow",,,,,,,,"and the landmarks being blotted out, I lost
+my way in the snow, and when I reached the cabin after dark I found it
+still empty, for",因风雪迷路，未体现独立活动。
+N0326,RM_105,train,背景,重写,I,1,1,6,6,"fell through the ice into the
+water",Struggled back after falling through the ice,lake,lake,,,,,"lost it, and
+still cantered on, trusting to the pony's sagacity.  It failed for
+once, for she took me on a lake and we fell through the ice into the
+water, 100 yards from land, and had a hard fight back again.",当前名称只写掉进水里的事故结果，原句另有挣扎返回的实际行为。
+N0327,RM_107,train,出行,撤下,I,1,1,6,,Negotiated the ice crossings,,Little Thompson,,after one,,,,"thick and thin places--indeed, there were crossings which
+even I thought bad, where the ice let us through, and it was hard for
+the horses to struggle upon it again; and one of",冰层破裂及艰难过冰是路况。
+N0328,RM_109,train,出行,重写,Evans,3,3,1,1,"riding with me as far as Mr.
+Nugent's",was telling me so many things,,,eleven o'clock,,,,"I left on Birdie at 11 o'clock, Evans riding with me as far as Mr.
+Nugent's.  He was telling me so many things, that at the top of the
+hill I forgot to turn round and take a last look at my colossal,
+resplendent, lonely, sunlit den, but it was needless, for I carry it
+away with me.  I should not have been able to leave if Mr. Nugent had
+not offered his services.  His chivalry to women is so well known, that
+Evans said I could be safer and better cared for with no one.  He
+added, ""His heart is good and kind, as kind a heart as ever beat.  He's
+a great enemy",同行期间持续与叙述者讲话，摘录只剩骑到某处。
+N0329,SS_005,train,出行,撤下,I,1,1,3,,came on a huge wooden gate,,The Petrified Forest,,,,,,"condemned.
+
+At length, in a lonely dell, we came on a huge wooden gate with a sign
+upon it like an inn.  “The Petrified Forest.  Proprietor",只列到达大门，后文有门上题字。
+N0330,SS_005,train,出行,撤下,Our driver,2,2,3,,came on a huge wooden gate,,The Petrified Forest,,,,,,"condemned.
+
+At length, in a lonely dell, we came on a huge wooden gate with a sign
+upon it like an inn.  “The Petrified Forest.  Proprietor",只列到达大门，后文有门上题字。
+N0331,SS_005,train,背景,撤下,C. Evans,3,3,1,,sat to make a new life of it,,the ranch in the Californian mountains,,years earlier,,,,"the place hitting his fancy,
+down he sat to make a new life of it, far from crimps and the salt sea.",这里概括定居、重新生活，未交代单独坐下休息或开展的具体任务。
+N0332,SS_006,train,出行,撤下,Mr. Evans,3,3,1,,first came there with an axe and a sciatica,,Californian mountains,,,,,,"head, or two-thirds of his
+capital when he first came there with an axe and a sciatica.
+
+This tardy favourite of fortune—hobbling a little, I think, as if",首次来此时手拿斧子只是抵达背景。
+N0333,SS_009,train,背景,撤下,Mrs. Schram,5,5,1,,"been to Europe and apparently all
+about the States for pleasure",,Europe,,,,,,"Mrs. Schram, who has been to Europe and apparently all
+about the States for pleasure, entertained Fanny in the verandah",定语从句概括旅游履历，连美国游历范围也仅是推断。正句写接待 Fanny。
+N0334,SS_009,train,出行,撤下,Fanny,6,6,2,,Passed roadside camps on the return drive,,road back to Calistoga,,,,,,"a party in dust coats, men and women,
+whom we found camped in a grove on the roadside, all on pleasure bent,
+with a Chinaman to cook for them, and who waved their hands to us as we
+drove by.",行程中出现景物、声音或他人动作，文段没有单独写这个人停下察看、聆听或回应。
+N0335,SS_012,train,出行,撤下,I,1,1,2,,Came to town with Pine Flat in mind,,Calistoga,,,,,,"an eye on one of these deserted places, Pine Flat, on the
+Geysers road, that we had come first to Calistoga.  There is something
+singularly",到镇上时心中惦记某处，后续有实际询问住处的节点。
+N0336,SS_016,train,出行,撤下,I,1,1,4,,"followed
+a good road alone, the hillside through the forest",,road end at the canyon,,,,,,"accompanying us.  For about a furlong we followed
+a good road alone, the hillside through the forest, until suddenly that
+road widened out and came abruptly to an end.",沿林间道路行进一段，描述地点和道路走向。
+N0337,SS_017,train,出行,撤下,I,1,1,2,,dashed at the house,,lower room of the wooden house,,,,,,"an old brown wooden house.
+
+Fanny and I dashed at the house.  It consisted of three rooms, and was so
+plastered against the hill",冲到房屋前，紧接着有清理和查看任务。
+N0338,SS_019,train,出行,撤下,Kelmar,2,2,3,,disappeared into the bar,,Toll House bar,,,,,,"time—it was not
+worth while; and Kelmar disappeared into the bar, leaving them under a
+tree on the other side of the road.  I had to",进入酒吧后没有写该人开展的其他活动。
+N0339,SS_020,train,出行,重写,"one of the
+kettle-holders",10,10,1,1,"Stopping his trap in the moonlight, a little
+way out of Calistoga","told me, in so many words, that he dare not show
+face therewith an empty pocket",a little way outside Calistoga,a little way outside Calistoga,in the moonlight,,,,"when one of the
+kettle-holders confessed.  Stopping his trap in the moonlight, a little
+way out of Calistoga, he told me, in so many words, that he dare not show
+face therewith an empty pocket.  “You see, I don’t mind if it was only
+five dollars, Mr. Stevens,” he said, “but I must give Mr. Kelmar
+_something_.”
+
+Even now, when the whole tyranny is plain to me, I cannot find it in my
+heart to ",停车后明确向叙述者解释不敢身无分文地露面，当前只摘出停车。
+N0340,SS_034,train,背景,撤下,"the
+school-ma’am",3,3,3,,"subsided when it was over into much
+the same dazed beatitude as all the rest",,the Toll House parlour,,in the afternoon,,,,"she subsided when it was over into much
+the same dazed beatitude as all the rest.",单独截出工作后与别人一样恍惚惬意的状态，没有写休息动作。
+N0341,SS_037,train,出行,撤下,Joe Strong,6,6,1,,Joined the narrator's party for the return trip up the mountain,,Calistoga,,about half-past nine in the evening,,,,"most musical
+inflections.
+
+We were not, however, to return alone; for we brought with us Joe Strong,
+the painter, a most good-natured comrade and a capital hand at an",仅交代同行返程，厨务另有节点。
+N0342,SS_038,train,出行,撤下,I,1,1,2,,"came at last to a stand under the flying gargoyle of the
+chute",,below Silverado,,,,,,"of the grade, wound up
+by Hanson’s, and came at last to a stand under the flying gargoyle of the
+chute.  Sam, who had been lying back, fast asleep, with the moon on his
+face",沿山路到滑槽下停车，未另办事。
+N0343,SS_038,train,出行,撤下,Strong,3,3,1,,"came at last to a stand under the flying gargoyle of the
+chute",,below Silverado,,at night,,,,"of the grade, wound up
+by Hanson’s, and came at last to a stand under the flying gargoyle of the
+chute.  Sam, who had been lying back, fast asleep, with the moon on his
+face",沿山路到滑槽下停车，未另办事。
+N0344,SS_042,train,背景,撤下,Ronalds,2,,1,,left his rights depending,,Silverado,,,,,,"As he came so he went, and left his rights depending.",未办妥权利是离开后的悬而未决状态。
+N0347,mary_prince_ch01_004,validation,出行,重写,Moll,6,6,1,1,came with her infant in her arms,Joined the farewell with her infant,,,,,,,"my mother called the rest of the slaves to bid us good bye. One of them, a woman named Moll, came with her infant in her arms. ""Ay!"" said my mother, seeing her turn away and look at her child with the tears in her eyes, ""your turn will come next."" The slaves could say nothing to comfort us; they could only weep and lament with us. When I left my dear little brothers and the house in which I had",来时怀抱孩子，上文明确是来告别，名称只摘到场姿态。
+N0348,up_from_slavery_ch01_005,train,出行,撤下,I,1,1,3,,Walked in wooden-soled shoes,,,,,,,,"were wooden ones. They had rough leather on the top, but the bottoms, which were about an inch thick, were of wood. When I walked they made a fearful noise, and besides this they were very inconvenient, since there was no yielding",木底鞋走路有声响，是鞋子特性描述，未定位一次具体步行活动。
+N0349,up_from_slavery_ch02_003,train,背景,撤下,a young coloured boy,3,3,1,,learned to read,,Ohio,,,,,,a young coloured boy who had learned to read in the state of Ohio came to Malden.,定语从句只介绍男孩已有的识字能力和教育经历。
+N0350,up_from_slavery_ch04_002,train,背景,撤下,I,1,1,4,,continued to work as a janitor,,Hampton Institute,,second year,,,,During the second year I continued to work as a janitor.,只概述第二学年继续担任杂役，没有这句话所指的具体清扫任务。
+N0351,up_from_slavery_ch04_002,train,背景,撤下,I,1,1,6,,learned to love to read the Bible,,Hampton,,second year,,,,"Before this I had never cared a great deal about it, but now I learned to love to read the Bible",学会喜爱读经是态度变化，实际阅读已有单独节点。
+N0352,up_from_slavery_ch04_007,train,背景,撤下,James,3,,1,,Completed his studies,,Hampton Institute,,,,,,"we both combined our efforts and savings to send our adopted brother, James, through the Hampton Institute. This we succeeded in doing",行动主体是资助的两兄弟，James 是受益人。没有叙述一次由 James 自己实施的学习行动。
+N0353,up_from_slavery_ch09_006,train,背景,撤下,Washington,1,1,3,,Spent sleepless nights worrying about school finances,,Tuskegee,,During the first years,,,,"During the first years at Tuskegee I recall that night after night I would roll and toss on my bed, without sleep, because of the anxiety and uncertainty which we were in regarding money",多年焦虑失眠的反复状态，没有定位到一次独立的作息活动。
+N0354,up_from_slavery_ch09_007,train,背景,撤下,Fannie N. Smith,5,5,1,,Graduated from Hampton Institute,,Hampton Institute,,,,,,My wife was also a graduate of the Hampton Institute.,仅介绍妻子是毕业生，未叙述一次毕业典礼或实际学习过程。
+N0355,up_from_slavery_ch11_002,train,出行,重写,I,1,1,3,2,went in the middle of the night to the shanties occupied by the young men,found some of them sitting huddled around a fire,students' shanties,the shanties occupied by the young men,middle of the night,middle of the night,,,"myself. I recall that on several occasions I went in the middle of the night to the shanties occupied by the young men, for the purpose of confronting them. Often I found some of them sitting huddled around a fire, with the one blanket which we had been able to provide wrapped around them, trying in this way to keep warm.",深夜前往学生住处后亲眼见到学生围火取暖，当前只写去处。
+N0356,up_from_slavery_ch11_003,train,背景,撤下,I,1,1,1,,Lost sleep worrying about the students,,,,coldest nights of the second winter,,,,During the coldest nights I was so troubled about the discomfort of the students that I could not sleep myself.,因学生受冻而担忧失眠，写的是情绪和身体状态。
+N0357,up_from_slavery_ch11_003,train,出行,重写,I,1,1,2,1,went in the middle of the night to the shanties occupied by the young men,found some of them sitting huddled around a fire,their shanties,the shanties occupied by the young men,middle of the night,middle of the night,,,"myself. I recall that on several occasions I went in the middle of the night to the shanties occupied by the young men, for the purpose of confronting them. Often I found some of them sitting huddled around a fire, with the one blanket which we had been able to provide wrapped around them, trying in this way to keep warm. During the whole night some of them did not attempt to lie down. One morning, when the night previous had been unusually",深夜前往学生住处后亲眼见到学生围火取暖，当前只写去处。
+N0358,up_from_slavery_ch12_002,train,背景,撤下,I,1,1,7,,began going North alone to secure funds,,the North,,,,,,After that kindly introduction I began going North alone to secure funds. During the last fifteen years,讲从此开始独自北上募款，紧接着交代十五年生涯，未叙述一次特定北上任务。
+N0359,up_from_slavery_ch12_002,train,背景,撤下,General Armstrong,2,2,2,,Appealed for Tuskegee,,New York,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0359,up_from_slavery_ch12_002,train,背景,撤下,General Armstrong,2,2,3,,Appealed for Tuskegee,,Brooklyn,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0359,up_from_slavery_ch12_002,train,背景,撤下,General Armstrong,2,2,4,,Appealed for Tuskegee,,Boston,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0359,up_from_slavery_ch12_002,train,背景,撤下,General Armstrong,2,2,5,,Appealed for Tuskegee,,Philadelphia,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0359,up_from_slavery_ch12_002,train,背景,撤下,General Armstrong,2,2,6,,Appealed for Tuskegee,,other large cities,,,,,,"Meetings were held in New York, Brooklyn, Boston, Philadelphia, and other large cities, and at all of these meetings General Armstrong pleaded, together with myself, for help, not for Hampton, but for Tuskegee.",演讲城市为概述式列举，没有给出访问顺序。other large cities 还集合了不止一个地点。两个参与者均被编成五站行程。
+N0360,up_from_slavery_ch12_003,train,背景,撤下,two ladies in New York,3,3,1,,Financed three Tuskegee buildings,,,,during the last eight years,,,,have given us the means with which to erect three large and important buildings during the last eight years,八年内三幢校舍的累计资助，不是某一次建造或捐款的记录。
+N0363,up_from_slavery_ch12_006,train,背景,撤下,Collis P. Huntington,2,2,2,,Made annual gifts with his wife,,,,,,,,Between these two gifts there were others of generous proportions which came every year from both Mr. and Mrs. Huntington,这是两次明确赠款之间的逐年汇总，不能从中识别一笔特定交易。
+N0364,up_from_slavery_ch12_006,train,背景,撤下,Mrs. Huntington,3,,1,,Made annual gifts with her husband,,,,,,,,Between these two gifts there were others of generous proportions which came every year from both Mr. and Mrs. Huntington,这是两次明确赠款之间的逐年汇总，不能从中识别一笔特定交易。
+N0365,up_from_slavery_ch12_008,train,背景,撤下,Tuskegee graduates,3,,1,,send us an annual contribution,,,,,,,,very few Tuskegee graduates fail to send us an annual contribution,表述的是毕业生群体的捐款惯例，既没有一次具体交易也没有明确参与者范围。
+N0366,up_from_slavery_ch15_004,train,背景,撤下,I,1,1,3,,Addressed business organizations,,large US cities,,Within the last few years,,,,Within the last few years I have had the privilege of speaking before most of the leading organizations of this kind in the large cities,概述几年间在多个机构演讲的履历，无法定位哪次演说。
+N0367,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,11,,Greeted listeners after addresses,,,,,,,,"the number of people who have come to shake hands with me after an address, who say that this is the first time they have ever called a Negro “Mister.”",这里统计不同演讲后握手致意的人，没有指明一次问候，更不能当作在最后一所院校演讲之后的行动。
+N0368,up_from_slavery_ch15_005,train,背景,撤下,I,1,1,12,,Organized and addressed meetings for Tuskegee,,,,,,,,"When speaking directly in the interests of the Tuskegee Institute, I usually arrange, some time in advance, a series of meetings in important centres.",usually 指常用的组织方式，不是某一场会议的筹备。
+N0369,up_from_slavery_ch15_005,train,背景,撤下,listeners after addresses,2,,1,,Shook hands and commented on using the title Mister,,,,,,,,"the number of people who have come to shake hands with me after an address, who say that this is the first time they have ever called a Negro “Mister.”",这里统计不同演讲后握手致意的人，没有指明一次问候，更不能当作在最后一所院校演讲之后的行动。
+N0370,up_from_slavery_ch16_001,train,背景,撤下,Margaret James Murray,2,2,1,,Graduated from Fisk University,,"Nashville, Tennessee",,,,,,"a graduate of Fisk University, in Nashville, Tenn., who had come to Tuskegee as a teacher several years before",毕业生身份和数年前以教师身份来校是婚姻叙事中的履历背景，未写毕业典礼或一次具体授课。
+N0370,up_from_slavery_ch16_001,train,背景,撤下,Margaret James Murray,2,2,2,,Began teaching,,Tuskegee,,several years before the marriage,,,,"a graduate of Fisk University, in Nashville, Tenn., who had come to Tuskegee as a teacher several years before",毕业生身份和数年前以教师身份来校是婚姻叙事中的履历背景，未写毕业典礼或一次具体授课。
+N0371,up_from_slavery_ch16_001,train,背景,撤下,Ernest Davidson Washington,5,,1,,learned to do many of the duties which pertain to a doctor’s office,,the resident physician's office,,,,,,"he regularly spends a portion of his time in the office of our resident physician, and has already learned to do many of the duties which pertain to a doctor’s office.",节点只写学会许多未指明的职责，属于技能结果，未说明实际办了什么事。
+N0372,up_from_slavery_ch16_002,train,背景,撤下,he,2,,1,,learned to do many of the duties which pertain to a doctor’s office,,the resident physician's office,,,,,,"he regularly spends a portion of his time in the office of our resident physician, and has already learned to do many of the duties which pertain to a doctor’s office.",节点只写学会许多未指明的职责，属于技能结果，未说明实际办了什么事。
+N0373,up_from_slavery_ch17_010,train,背景,撤下,I,1,,1,,Collected operating funds door to door,,,,each year,,,,"The annual current expenses are now about $150,000. The greater part of this I collect each year by going from door to door and from house to house",解释学校每年经费的一般来源，没有一次具体拜访或募款场景。
+N0382,creeping_man_ch01_008,train,出行,撤下,Mr. Bennett,4,4,3,,came panting up to us,,the drive,,,,,,appeared round the curve of the drive. He came panting up to us.,喘着气走到面前，仅写到达。
+N0385,lions_mane_ch01_003,validation,出行,撤下,those distant figures,5,,1,,moving towards the village of Fulworth,,the beach,,,,,,"three dark figures could be seen far away moving towards the village of Fulworth. Having satisfied myself upon this point, I walked slowly down the",远处人影朝村庄移动，仅用于排查现场是否有人。
+N0386,lions_mane_ch01_004,validation,出行,撤下,Ian Murdoch,3,3,3,,Accompanied Anderson to the body,,beside the body,,,,,,"Stackhurst was, of course, still there, and Ian Murdoch had just arrived with Anderson, the village constable, a big, ginger-moustached man of the slow, solid",原文只说与警察一起抵达，未见 Murdoch 独立护送行动。
+N0392,lions_mane_ch01_007,validation,背景,撤下,Maud Bellamy,2,2,1,,were engaged to be married,,,,,,,,"We were engaged to be married, and we only kept it secret because Fitzroy's uncle",对白陈述已有婚约的关系状态，未写订婚过程。Maud 当场披露此事另有节点。
+N0394,lions_mane_ch01_007,validation,背景,撤下,Fitzroy McPherson,3,3,1,,were engaged to be married,,,,,,,,"We were engaged to be married, and we only kept it secret because Fitzroy's uncle",对白陈述已有婚约的关系状态，未写订婚过程。Maud 当场披露此事另有节点。
+N0396,lions_mane_ch01_009,validation,出行,撤下,Ian Murdoch,3,3,2,,Joined the narrator's party,,,,minutes after McPherson appeared,,,,a few minutes of McPherson's appearance he came upon us from behind. Then bear in mind the absolute impossibility that he could single,从后方赶到只交代案件现场的出现顺序。
+N0399,lions_mane_ch01_010,validation,出行,撤下,Ian Murdoch,4,4,1,,Joined the party from behind,,,,minutes after McPherson's appearance,,,,a few minutes of McPherson's appearance he came upon us from behind. Then bear in mind the absolute impossibility that he could single,从后方赶到只交代案件现场的出现顺序。
+N0400,lions_mane_ch01_010,validation,出行,重写,Ian Murdoch,4,4,2,1,staggered into the room,Gasped for brandy,Holmes's room,Holmes's room,,,,,"footsteps in the passage, and Ian Murdoch staggered into the room, pallid, dishevelled, his clothes in wild disorder, clawing with his bony hands at the furniture to hold himself erect. ""Brandy! Brandy!"" he gasped, and fell groaning upon the sofa.
+
+He was not alone. Behind him came Stackhurst, hatless and panting, almost as distrait as his companion.
+
+""Yes, yes, brandy!""",踉跄入室后明确求白兰地，当前节点只剩进门。
+N0402,stetson_san_francisco_ch01_004,validation,出行,撤下,I,1,1,4,,went out to the Park Emergency Hospital,,Park Emergency Hospital,,On one of our trips,,,,"dome had fallen. On one of our trips we went out to the Park Emergency Hospital, and at 11 o'clock I found myself in the Pacific Union Club and was",一次途中前往急救医院，本句未说明到院执行何事。
+N0403,stetson_san_francisco_ch01_006,validation,出行,撤下,"Mr. Wilcox, with his mother and sister",4,,1,,got a train for Los Angeles,,Oakland,,Early Thursday morning,,,,"were able to cross to Oakland, where they got a train for Los Angeles. Dr. and Mrs. Whitney went to a friend's house. Early in the morning",到奥克兰后搭上开往洛杉矶的火车，只有换乘。
+N0404,stetson_san_francisco_ch01_006,validation,出行,撤下,Mrs. Hicks and daughter,5,,1,,got a train for Los Angeles,,Oakland,,Early Thursday morning,,,,"were able to cross to Oakland, where they got a train for Los Angeles. Dr. and Mrs. Whitney went to a friend's house. Early in the morning",到奥克兰后搭上开往洛杉矶的火车，只有换乘。
+N0405,stetson_san_francisco_ch01_010,validation,出行,并入,a fireman,5,5,1,,been into the house,,Spreckels mansion,,,,,,"Spreckels mansion. I went out and spoke to a fireman, and he said he had been into the house and that it was full of smoke and on fire. At 1 o'clock the house was",消防员进屋后看到烟雾和火情，并向叙述者报告。
+N0406,stetson_san_francisco_ch01_011,validation,出行,重写,I,1,1,6,6,crawled into it through what was left of the front stairway,Examined the damage in the engine-room,California-Street engine-house,California-Street engine-house,In the morning,In the morning,,,"Street engine-house, and found it in ruins. Beams, pipes, iron columns, tie-rods, car-trucks, and a tangled mass of iron-work; all that was not consumed of 32 cars, bricks, mortar, ashes, and debris of every description filled the place. The engine-room was hot, but I crawled into it through what was left of the front stairway, which was nearly filled with loose bricks, and the stone facings of the Hyde-Street front. It was a sad sight to me, for I had something to do with it from its earliest existence. The form of everything was there, but rods, cranks, beams, and pipes were bent and burned, whether beyond hope of restoration I could not tell. No one was there or on the street, and I came away with uncertain feelings. I had hope, but whether the loss would be total or partial I could not say. A further examination showed much damage--one shaft fourteen inches in diameter was bent out of",爬进机房后察看烧弯的机械零件，标签只留进入。
+N0407,stetson_san_francisco_ch01_011,validation,出行,并入,a fireman,2,2,1,,been into the house,,Spreckels mansion,,,,,,"Spreckels mansion. I went out and spoke to a fireman, and he said he had been into the house and that it was full of smoke and on fire. At 1 o'clock the house was",消防员进屋后看到烟雾和火情，并向叙述者报告。
+N0408,stetson_san_francisco_ch01_012,validation,出行,重写,I,1,1,2,2,walked down into the business part of the city,Observed debris and damaged tracks in the business district,business district,business district,afterwards,afterwards,,,"engine-house, from my house.
+
+I afterwards walked down into the business part of the city. The streets in many places were filled with debris--in some places on Kearny and Montgomery streets to the depth of four feet in the middle of the street and much greater depth on the sidewalk. The track and slot rail of the California Street R. R. were badly bent and twisted in many places. The pavement in numberless places was cracked and scaled. A very few people were to be seen at that time among the ruins, which added much to ",步行进入商业区后有直接观察街道受损情况的描写。
+N0409,stetson_san_francisco_ch01_016,validation,出行,重写,Mrs. Oxnard,5,5,3,3,went to the offices of the Southern Pacific and the Santa Fe Railroad companies,Sought reliable news at the railroad offices,Chicago,Chicago,,,,,"alarming condition of things here. They went to the offices of the Southern Pacific and the Santa Fe Railroad companies, but could get nothing that they considered reliable. So they started on their way to New York from Chicago in doubt as to whether they should continue or turn back. On arrival in New York on the 20th there was much excitement",去铁路公司办公室后明确未能取得可靠消息。
+N0410,stetson_san_francisco_ch01_016,validation,出行,重写,her husband,6,6,3,3,went to the offices of the Southern Pacific and the Santa Fe Railroad companies,Sought reliable news at the railroad offices,Chicago,Chicago,,,,,"alarming condition of things here. They went to the offices of the Southern Pacific and the Santa Fe Railroad companies, but could get nothing that they considered reliable. So they started on their way to New York from Chicago in doubt as to whether they should continue or turn back. On arrival in New York on the 20th there was much excitement",去铁路公司办公室后明确未能取得可靠消息。
+N0411,stetson_san_francisco_ch01_018,validation,出行,重写,I,1,1,5,5,boarded it with difficulty,Heard Stanford students say their college was a wreck,Belmont Station,the train,,,,,"expulsion.
+
+At last the train pulled in. We boarded it with difficulty, for it was packed with Stanford students. They told us that their college was a wreck.
+
+""The buildings are of stone, you know,"" said one, ""and stone buildings can't stand up against, an earthquake.""
+
+Hearing remarks like this made me so dizzy with dread ",登车本身为接驳，下一句明确听到同行学生讲校园受灾。
+N0412,stetson_san_francisco_ch01_018,validation,出行,重写,the other four boys,6,6,1,1,boarded it with difficulty,Heard Stanford students say their college was a wreck,Belmont Station,the train,,,,,"expulsion.
+
+At last the train pulled in. We boarded it with difficulty, for it was packed with Stanford students. They told us that their college was a wreck.
+
+""The buildings are of stone, you know,"" said one, ""and stone buildings can't stand up against, an earthquake.""
+
+Hearing remarks like this made me so dizzy with dread ",登车本身为接驳，下一句明确听到同行学生讲校园受灾。
+N0413,ch06_008,train,出行,撤下,Bernardina,9,,1,,Crossed the field under her father's escort to the judge's body,,the field,,,,,,"his daughter by the elbow and, under the eyes of the whole village, led her across the field to her lover’s corpse. There, as all watched, he slit her throat. 5
+
+While the cultural logic",被父亲带过田地，未见本人另有任务。
+N0414,ch08_004,train,背景,撤下,His helpers,1,,1,,erected the scaffold,,the Sistine Chapel,,,,,,"Heroically, Michelangelo frescoed the whole Sistine ceiling, but he too had technical support. His helpers, often very practiced, erected the scaffold, mixed plaster and paints, applied coatings to the walls, and affixed the paper cartone outlines that showed the master where to apply his brush",向读者介绍整项壁画工程的助手分工，仅有概括性施工步骤，没有一场具体的搭架、调色活动。
+N0414,ch08_004,train,背景,撤下,His helpers,1,,2,,"mixed plaster and paints, applied coatings to the walls, and affixed the paper cartone outlines",,the Sistine Chapel,,,,,,"Heroically, Michelangelo frescoed the whole Sistine ceiling, but he too had technical support. His helpers, often very practiced, erected the scaffold, mixed plaster and paints, applied coatings to the walls, and affixed the paper cartone outlines that showed the master where to apply his brush",向读者介绍整项壁画工程的助手分工，仅有概括性施工步骤，没有一场具体的搭架、调色活动。
+N0415,ch15_016,test,出行,重写,Andrea,1,1,2,2,heads to the Colosseum—fifteen minutes away—for a bout of palla maglia,a bout of palla maglia,Colosseum,Colosseum,,,,,"He returns home, fetches his mallet and balls, and heads to the Colosseum—fifteen minutes away—for a bout of palla maglia , robust croquet.",标签同时写了前往、路程描述和活动目的。参加球戏有场景支持，不能删除整个活动。fifteen minutes away 描写可达时间，在严格按实际耗时标注时另需复核。
+N0416,ch16_010,train,背景,撤下,the suspect,2,,1,,fished together,,,,At times,,,,"A judge asked, “Are you and the suspect friends?” The witness replied, “At times we fished together, and he told me one thing and another.”",证词只说有时一起钓鱼，用于说明两人的关系。没有给出某次钓鱼的具体叙述。
+S0001,up_from_slavery_ch11_002,train,背景,撤下,I,1,1,2,,Lay awake worrying about students,,,,the coldest nights of the second winter,,,,During the coldest nights I was so troubled about the discomfort of the students that I could not sleep myself.,担忧学生而难眠是一种状态。本块也有亲自探视学生的叙述，另保留探视。
+S0002,mary_rowlandson_ch01_011,train,出行,撤下,I,1,1,10,,Tried to board a canoe and stepped back at an alarm,,Connecticut river,,the next morning,,,,"But as my foot was upon the canoe to step in there was a sudden outcry among them, and I must step back, and instead of going over the river, I must go four or five miles up",准备上船时警报突起，只得退回。没有完成渡河，也未另办活动。

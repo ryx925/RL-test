@@ -1,0 +1,887 @@
+﻿编号,处理,类别,切块,人物,原链,原序位,新链,新序位,活动,引文,说明
+N0003,连续动作暂缓合并,连续动作,H004,Pietro,1,1、2,1,1、2,examined a crack running beside its hinge → measured the crack and the sound wood around it,"He examined a crack running beside its hinge and lifted the loose edge carefully. The instrument itself was elsewhere. An elegant repair would be useless if it left the case too narrow to close, and a strong repair could still fail if it pressed upon what the case protected.
+
+He measured the crack and the sound wood around it in the workshop.",查看和量取针对同一裂缝及其周围木料，合起来是一次损伤勘验。
+N0004,连续动作暂缓合并,连续动作,shame_of_motley_ch14_004,Lazzaro,1,1、2、3,1,1、2、3,plucked one of the candles from its socket → lighted it from one of the burning tapers → Search the sacristy for wine,"Inspiration suggested to me the wine that should be stored in the sacristy for altar purposes. It was unconsecrated, and there could be no sacrilege in using it.
+
+I crept round to the front of the altar. At the angle a candle-branch protruded, standing no higher than my head. It held some three or four tapers, and was so placed to enable the priest to read his missal at early Mass on dark winter mornings. I plucked one of the candles from its socket, and hastening down the church, I lighted it from one of the burning tapers of the bier. Screening it with my hand, I retraced my steps and regained the chancel. Then turning to the left, I made for a door that I knew should give access to the sacristy.",取烛和点燃明显是同一动作过程，手持该烛至柜前翻找，照明都为寻酒服务。
+N0008,连续动作暂缓合并,连续动作,DNL_006,I,1,9、10,1,9、10,"gave the Portuguese factor a statuette of a child → gave him an ""Adam and Eve,"" a ""Jerome in his Cell,""
+a ""Hercules,"" a ""Eustace,"" a ""Melancholy,"" and a ""Nemesis;""","I gave the Portuguese factor a statuette of a child: besides
+that, I gave him an ""Adam and Eve,"" a ""Jerome in his Cell,""
+a ""Hercules,"" a ""Eustace,"" a ""Melancholy,"" and a ""Nemesis;""",同一赠礼人向同一受赠人送出一组礼物，besides that 引出追加清单，未见另一次交接。
+N0012,连续动作暂缓合并,连续动作,H004,Pietro,1,4、5,1,4、5,checked the space reserved for the case → copied the fitting dimensions into his notebook,"Pietro walked to the rehearsal chamber and checked the space reserved for the case. He measured the shelf opening and the clear width beside it, where the carrying handle would lie. The empty chamber held the stale warmth of yesterday's use. He had no reason to touch the instruments resting there; the shelf and the case's intended position supplied the information his repair required.
+
+Still in the rehearsal chamber, he copied the fitting dimensions into his notebook.",测完架子后仍在排练室记下刚测的数值，记录是此次测量的收尾。
+N0018,连续动作暂缓合并,连续动作,lion_of_saint_mark_ch03_008,Mr. Hammond,2,1、2,2,1、2,"receive his visitor, whom he saluted with all ceremony → Discuss his son's assistance and training with Polani","Mr. Hammond at once went down to the steps to receive his visitor, whom he saluted with all ceremony, and conducted upstairs.
+
+""I am known to you by name, no doubt, Signor Hammond, as you are to me,"" the Venetian said, when the first formal greetings were over. ""I am not a man of ceremony, nor, I judge, are you; but even if I were, the present is not an occasion for it. Your son has doubtless told you of the inestimable service, which he rendered to me last night, by saving my daughters",台阶迎客并引上楼是紧接着会谈的开场，原文直接由寒暄转入来意。
+N0019,连续动作暂缓合并,连续动作,lion_of_saint_mark_ch03_008,Signor Polani,3,1、2,3,1、2,begged an interview → Discuss Francis's help and the value of his training,"Signor Polani was below, and begged an interview. Mr. Hammond at once went down to the steps to receive his visitor, whom he saluted with all ceremony, and conducted upstairs.
+
+""I am known to you by name, no doubt, Signor Hammond, as you are to me,"" the Venetian said, when the first formal greetings were over. ""I am not a man of ceremony, nor, I judge, are you; but even if I were, the present is not an occasion for it. Your son has doubtless told you of the inestimable service, which he rendered to me last night, by saving my daughters",请求见面到说明救女一事是一次到访的开场和内容。
+N0026,连续动作暂缓合并,连续动作,little_novels_of_italy_ch05_003,Don Gasparo,5,2、3,5,2、3,went over every inch of the ground → spy for footprints in the orchard,"The curate went over every inch of the ground. Here lay Luca, Biagio, and Astorre; the belfry of San Zeno was in such and such a direction, the peach-trees in such and such. Good: there they were. What next? According to their account, Madonna had come thus and thus. The good curate bundled off to spy for footprints in the orchard.",从逐处踏看到根据证词追索脚印，都是一次现场搜寻。
+N0027,连续动作暂缓合并,连续动作,little_novels_of_italy_ch05_004,the curate,1,1、2,1,1、2,spy for footprints in the orchard → made a pounce and picked up--a peach-stone,"The curate nosed it out like a slot-hound; he paced the track himself from the scrub to the peach-tree, and stood under this last gazing to its top, from there to its roots; he shook his head many times, stroked his chin a few: then with a broken cry he made a pounce and picked up--a peach-stone!",沿当事人描述的路线继续寻找，拾得桃核是本次实地查找的收获。
+N0028,连续动作暂缓合并,连续动作,little_novels_of_italy_ch06_002,Stefano,2,2、3,2,2、3,"flung wide the door, and dropped upon his two knees → entreat your Graciousness to enter, to step in, to accommodate, to sit down","The host in Stefano jogged the sinner to speak. ""Surely, surely, sweet Lady! Surely, surely. I entreat your Graciousness to enter, to step in, to accommodate, to sit down, to be pleased to be easy, to--to--to--"" inspiration failed him--""to sit down, in short,"" was his lame conclusion.",开门跪下与请客进屋就坐都是店主对门前来客的同一次迎接。
+N0029,连续动作暂缓合并,连续动作,little_novels_of_italy_ch06_002,the woman at the door,4,1、2,4,1、2,"saying, ""Open, open, in the name of high God."" → said, ""My friends, I have no roof to my head; will you take me in? I am hungry; have you no meat for my child and me?""","And the woman at the door said, ""My friends, I have no roof to my head; will you take me in? I am hungry; have you no meat for my child and me?""",敲门从未停下，开门和随后说出来意是同一次求助。
+N0030,连续动作暂缓合并,连续动作,little_novels_of_italy_ch06_003,Stefano,1,1、2,1,1、2,"entreat your Graciousness to enter, to step in, to accommodate, to sit down → Bread and wine were served by Stefano on bent knee","to sit down, in short,"" was his lame conclusion. His sweat (as he said next day) would have blinded any other man.
+
+Through the backing ranks of the scared company--Robaccia leaning face to the wall, sobbing her heart out; Picagente, the hairy brigand, breathing short and hard; the shepherd, glorified, exalted, bursting with prophecy; two thieves at their prayers and a wanton taking the words from them--through such an assembly the Lady of the Peach-Tree (who else, pray?) walked to the table. A soft grey light from without filled the room; there was no need of a lamp, nor did any eye then on watch fail to see all that followed. Bread and wine were served by Stefano on bent knee",同一位主人为同一来客安排入座和饮食，次日讲述另计。
+N0031,连续动作暂缓合并,连续动作,little_novels_of_italy_ch08_004,Fra Battista,3,1、2,3,1、2,"To the bishop he bowed, to the altar he bent a knee, to his father in religion he bent both → made direct confession to all his gods (whether remote or throned within the sanctuary-rail) that he had committed the sin whereof he was accused","To the bishop he bowed, to the altar he bent a knee, to his father in religion he bent both, to the hush in the nave he cast a glance of wistful appeal. It was truly aimed. They could see nothing of his face, nothing but the shape of him, yet the women were sure he made a wistful appeal. Many were affected; the anxiety to hear him was intense, the squeezing fearful. An enormous fish-seller from the Lago di Garda, who had come in express, leaned over La Testolina and ground a braized heel into her toes. ""_Achi!_"" whimpered the little laundress; but ""Snakes of Purgatory!"" said the other, ""what's a toe more or less when Madonna is round the corner with a blessing for us in her maunch?""
+
+In a rapt silence, with no preface at all, Fra Battista made direct confession",鞠躬跪拜是出面认罪的礼节，期间插入的是听众的反应。
+N0065,连续动作暂缓合并,连续动作,little_novels_of_italy_ch28_002,Molly,2,1、2,2,1、2,"""Death, Grifone?"" she faltered → pleading with him","Death, Grifone?"" she faltered, and then pored over his face again.
+
+He nodded his words into her.
+
+""Death, Madonnina.""
+
+The girl tottered to her feet--had to balance like a rope-dancer to keep upon them.
+
+""But then--but then--O Saviour!""
+
+She threw her arms up. He thought she would fall, so put one of his round her waist. He felt her heart knocking like a drum, pressed her closer, drew her in and kissed her, with a coaxing word or two. She tried to collect herself--alas! her wits were scattered wide. Her head drooped to his shoulder.
+
+After that there began the most pitiful business. She was pleading with him",对方确认危险后接着央求，均为面对同一人的同一场交涉。
+N0069,连续动作暂缓合并,连续动作,romola_ch05_001,Nello,1,1、2,1,1、2,Receive Domenico and his companion → Shave Domenico,"“Good-day, Messer Domenico,” said Nello to the foremost of the two visitors who entered the shop, while he nodded silently to the other. “You come as opportunely as cheese on macaroni. Ah! you are in haste—wish to be shaved without delay—ecco!",理发师当面招呼来客，马上询问是否要立即剃须，未独立接待另一批客人。
+N0071,连续动作暂缓合并,连续动作,romola_ch48_002,Romola,1,1、2,1,1、2,wrapped her mantle round her → Looked out over the rooftops from the loggia,"She wrapped her mantle round her, and ran up to the loggia, as if there could be anything in the wide landscape that might determine her action; as if there could be anything but roofs hiding the line of street along which Savonarola might be walking towards betrayal.",裹上斗篷就奔向凉廊，穿披这一下没有独立任务。
+N0078,连续动作暂缓合并,连续动作,lazarillo_tormes_ch02_003,my master,3,2、3,3,2、3,"looked over the chest from one end to the other → “It is the rats,” he declared, “they would leave us nothing.”","He looked over the chest from one end to the other, and saw the holes by which the rats might have entered.
+
+He then called to me and said: “Lazaro, look! Look what damage has been done to our bread last night!” I appeared to be much astonished, and wondered how it could have happened. “It is the rats,” he declared, “they would leave us nothing.”",查看孔洞后叫来男孩说明损失，结论是当场检查的一部分。
+N0079,连续动作暂缓合并,连续动作,lazarillo_tormes_ch02_004,the priest,2,5、6,2,5、6,"saw both the hole and the damage done to his provisions → turned to find more nails in the wall, and a small board to cover the hole","Next day my master saw both the hole and the damage done to his provisions. He began to commend the rats to the devil, saying, “What shall we say to this! Never have I known rats in this house until now.” He may well have spoken the truth, for such creatures do not stay where there is nothing to eat. He turned to find more nails in the wall, and a small board to cover the hole.",发现破洞后就地寻找遮补同一洞口的材料。
+N0081,连续动作暂缓合并,连续动作,lazarillo_tormes_ch03_003,Lazaro,1,1、2,1,1、2,Finished eating with my master → took the jug and drank,"so we both came to an end at the same time. My master then began to collect with his hand a few crumbs which had remained on our breasts. Then he went into a small room and brought out a jug without a spout, and not very new. After he had had a drink he offered it to me. I said, “Sir! I do not drink wine.” “It is water,” he replied, “and you can well drink it.” Then I took the jug and drank, but not very much, as thirst was not my complaint.",吃完随即接受主人递来的水，属于这一顿简餐的收尾。
+N0082,连续动作暂缓合并,连续动作,lazarillo_tormes_ch03_003,my master,2,8、9,2,8、9,"got up and began to shake and brush the doublet and hose, the coat and cloak → dressed himself very carefully, combed his hair, washed his hands, and put his sword on","When morning came we got up and began to shake and brush the doublet and hose, the coat and cloak. My master dressed himself very carefully, combed his hair, washed his hands, and put his sword on.",起床刷拂外套裤袜紧接着穿戴佩剑，是同一次晨起整装。
+N0083,连续动作暂缓合并,连续动作,lazarillo_tormes_ch03_004,my master,2,2、3,2,2、3,"got up and began to shake and brush the doublet and hose, the coat and cloak → dressed himself very carefully, combed his hair, washed his hands, and put his sword on","When morning came we got up and began to shake and brush the doublet and hose, the coat and cloak. My master dressed himself very carefully, combed his hair, washed his hands, and put his sword on.",主人刷衣后立即梳洗穿戴，后续向男孩展示试剑另有目的。
+N0128,连续动作暂缓合并,连续动作,mary_rowlandson_ch01_026,the Sagamores,4,1、2,4,1、2,met to consult about the captives → called me to them to inquire how much my husband would give to redeem me,"When the letter was come, the Sagamores met to consult about the captives, and called me to them to inquire how much my husband would give to redeem me.",召来询价是这场商议的现场环节。
+N0136,连续动作暂缓合并,连续动作,benjamin_franklin_ch02_006,I,1,4、5,1,4、5,writing an anonymous paper → put it in at night under the door of the printing-house,"I contrived to disguise my hand, and, writing an anonymous paper, I put it in at night under the door of the printing-house.",改换笔迹和趁夜塞门下是同次匿名投稿的写作与交稿环节。
+N0147,连续动作暂缓合并,连续动作,benjamin_franklin_ch07_011,I,1,1、2、3,1,1、2、3,"agreed to this proposal → drawn up in writing, sign'd, and seal'd immediately → gave him what he demanded","I will relinquish the partnership, and leave the whole in your hands."" I agreed to this proposal: it was drawn up in writing, sign'd, and seal'd immediately. I gave him what he demanded",同一提议当场同意、落笔签章并照付，构成一笔退伙交易。
+N0148,连续动作暂缓合并,连续动作,benjamin_franklin_ch09_002,I,1,1、2,1,1、2,"contrived the following method for conducting that examination → made a little book, in which I allotted a page for each of the virtues","I contrived the following method for conducting that examination.
+
+I made a little book, in which I allotted a page for each of the virtues. I rul'd each page with red ink, so as to have seven columns",设计检查方法由下一句制作分栏小册具体实现，缺少另一项独立工作。
+N0150,连续动作暂缓合并,连续动作,benjamin_franklin_ch16_001,I,1,3、4,1,3、4,ask'd what terms were to be offer'd the owners of the waggons → put on paper the terms that appeared to me necessary,"I ask'd what terms were to be offer'd the owners of the waggons, and I was desir'd to put on paper the terms that appeared to me necessary. This I did, and they were agreed to",问条件后应对方要求当场列出并获认可，都是本次商定条件的步骤。
+N0163,连续动作暂缓合并,连续动作,DF_006,I,1,3、4,1,3、4,"Discussed visiting Countess Salvi's daughter with the young Englishman → asked permission to
+come and see her","The young Englishman began to blush again.  ""The daughter is not,"" he
+said.
+
+""Are you very sure?""
+
+He didn't say he was sure, but he presently inquired in what way the
+Countess Salvi had been dangerous.
+
+""You must not ask me that,"" I answered ""for after all, I desire to
+remember only what was good in her.""  And as we walked back I begged him
+to render me the service of mentioning my name to his friend, and of
+saying that I had known her mother well, and that I asked permission to
+come and see her.",步行交谈时托对方转达拜访请求，没有直接向女方另作请求。
+N0164,连续动作暂缓合并,连续动作,DF_006,Stanmer,2,1、2,2,1、2,Suggested that the narrator visit the daughter → Walked back with the narrator and heard his request,"Then he asked, ""Why don't you go and see it?  If you
+knew the mother so well, why don't you call upon the daughter?""
+
+""From what you tell me I am afraid.""
+
+""What have I told you to make you afraid?""
+
+I looked a little at his ingenuous countenance.  ""The mother was a very
+dangerous woman.""
+
+The young Englishman began to blush again.  ""The daughter is not,"" he
+said.
+
+""Are you very sure?""
+
+He didn't say he was sure, but he presently inquired in what way the
+Countess Salvi had been dangerous.
+
+""You must not ask me that,"" I answered ""for after all, I desire to
+remember only what was good in her.""  And as we walked back I begged him
+to render me the service of mentioning my name to his friend, and of
+saying that I had known her mother well, and that I asked permission to
+come and see her.",建议去见女儿后就在这场交谈中听到转达请求。
+N0169,连续动作暂缓合并,连续动作,DM_020,Mr. Giovanelli,3,2、3,3,2、3,"Approached and greeted Daisy and Winterbourne at the rendezvous → addressed her
+a great deal of very polite nonsense","He bowed to Winterbourne as well as to the latter’s companion; he had
+a brilliant smile, an intelligent eye; Winterbourne thought him not a
+bad-looking fellow. But he nevertheless said to Daisy, “No, he’s not the
+right one.”
+
+Daisy evidently had a natural talent for performing introductions; she
+mentioned the name of each of her companions to the other. She strolled
+alone with one of them on each side of her; Mr. Giovanelli, who spoke
+English very cleverly--Winterbourne afterward learned that he had
+practiced the idiom upon a great many American heiresses--addressed her
+a great deal of very polite nonsense",鞠躬与向黛西说客套话均为当面问候。
+N0324,连续动作暂缓合并,连续动作,RM_093,I,1,1、2,1,1、2,Listened to the rider's story → Promised to keep his confidences,"I'm afraid to die. You've stirred the better nature in me too
+late.  I can't change.  If ever a man were a slave, I am.  Don't speak
+to me of repentance and reformation.  I can't reform. Your voice
+reminded me of -----.""  Then in feverish tones, ""How dare you ride with
+me?  You won't speak to me again, will you?""  He made me promise to
+keep one or two things secret whether he were living or dead, and I
+promised, for I had no choice",承诺是在对方倾诉过程中应当场请求作出的。
+N0345,连续动作暂缓合并,连续动作,SS_043,I,1,2、3,1,2、3,"copy its terms,
+with some necessary changes, twice over → proposed that he
+should sign","Rufe watched me, silently smoking, till I came to the place for the
+locator’s name at the end of the first copy; and when I proposed that he
+should sign, I thought I saw a scare in his eye.  “I don’t think that’ll
+be necessary,” he said slowly; “just you write it down.",还在誊写第一份，写到姓名栏就请其签字。
+N0346,连续动作暂缓合并,连续动作,SS_044,I,1,2、3、4,1,2、3、4,"rose before any
+one else → lit the stove, put on the water to boil → strolled forth
+upon the platform to wait till it was ready","I rose before any
+one else, lit the stove, put on the water to boil, and strolled forth
+upon the platform to wait till it was ready.",早起只说明何时动手，原文直说到平台是等水烧好。
+N0361,连续动作暂缓合并,连续动作,up_from_slavery_ch12_004,Mr. Washington,1,2、3,1,2、3,"called at the door of a rather wealthy lady, and was admitted to the vestibule and sent up my card → tried to explain the object of my call","I called at the door of a rather wealthy lady, and was admitted to the vestibule and sent up my card. While I was waiting for an answer, her husband came in, and asked me in the most abrupt manner what I wanted. When I tried to explain the object of my call, he became still more ungentlemanly in his words and manner, and finally grew so excited that I left the house without waiting for a reply from the lady.",候复时向入内的男主人说明拜访目的，属于本次未果的拜访。
+N0362,连续动作暂缓合并,连续动作,up_from_slavery_ch12_004,the gentleman in Boston,3,1、2,3,1、2,received me in the most cordial manner → wrote me his check for a generous sum,"A few blocks from that house I called to see a gentleman who received me in the most cordial manner. He wrote me his check for a generous sum, and then, before I had had an opportunity to thank him, said: “I am so grateful to you, Mr.",接待随即开支票，后文还未及道谢，均为一次接待捐助。
+N0374,连续动作暂缓合并,连续动作,creeping_man_ch01_001,Sherlock Holmes,2,4、5,2,4、5,Greeted Watson and discussed dogs as clues to family life → refilled his pipe and resumed his seat,"Snarling people have snarling dogs, dangerous people have dangerous ones. And their passing moods may reflect the passing moods of others.""
+
+I shook my head. ""Surely, Holmes, this is a little far-fetched,"" said I.
+
+He had refilled his pipe and resumed his seat, taking no notice of my comment.",交谈中顺手重新装烟斗并落座，未另起一场吸烟活动。
+N0375,连续动作暂缓合并,连续动作,creeping_man_ch01_002,Holmes,1,2、3、4,1,2、3、4,Discussed dogs as reflections of family life with Watson → refilled his pipe and resumed his seat → Discussed Roy's attacks on Professor Presbury with Watson,"I shook my head. ""Surely, Holmes, this is a little far-fetched,"" said I.
+
+He had refilled his pipe and resumed his seat, taking no notice of my comment.
+
+""The practical application of what I have said is very close to the problem which I am investigating. It is a tangled skein, you understand, and I am looking for a loose end. One possible loose end lies in the question: Why does Professor Presbury's faithful wolf-hound, Roy, endeavour to bite him?""",换烟丝、坐下后明确承接刚才的话题，用以说明调查中的问题。
+N0376,连续动作暂缓合并,连续动作,creeping_man_ch01_002,Holmes,1,5、6,1,5、6,Received Bennett and discussed confidentiality and Watson's participation → Began briefing Watson on Presbury's background,"That is my one object. Does Dr. Watson know the situation?""
+
+""I have not had time to explain it.""
+
+""Then perhaps I had better go over the ground again before explaining some fresh developments.""
+
+""I will do so myself,"" said Holmes, ""in order to show that I have the events in their due order. The Professor, Watson, is a man of European reputation.",先确认能否让华生旁听，随即应来客之问开始向华生介绍背景，仍在此次咨询内。
+N0377,连续动作暂缓合并,连续动作,creeping_man_ch01_002,Dr. Watson,2,1、2,2,1、2,Discussed dogs and the earlier case with Holmes → Discussed possible causes of Roy's attacks with Holmes,"I shook my head. ""Surely, Holmes, this is a little far-fetched,"" said I.
+
+He had refilled his pipe and resumed his seat, taking no notice of my comment.
+
+""The practical application of what I have said is very close to the problem which I am investigating. It is a tangled skein, you understand, and I am looking for a loose end. One possible loose end lies in the question: Why does Professor Presbury's faithful wolf-hound, Roy, endeavour to bite him?""",对方以犬的习性为引子解释具体案件，直至新委托人来访才换场。
+N0378,连续动作暂缓合并,连续动作,creeping_man_ch01_004,Mr. Bennett,1,8、9,1,8、9,Explained the mail and box incidents and consulted my diary to report Roy's attacks → Discussed the night incident and its date with Holmes,"These details were new to me, Mr. Bennett. I think we have now fairly gone over the old ground, have we not? But you spoke of some fresh developments.""
+
+The pleasant, open face of our visitor clouded over, shadowed by some grim remembrance. ""What I speak of occurred the night before last,"" said he. ""I was lying awake about two in the morning, when I was aware of a dull muffled sound coming from the passage. I opened my door and peeped out. I should explain that the Professor sleeps at the end of the passage----""
+
+""The date being----?"" asked Holmes.",听者追问新情况使话题转到前晚，仍在同一场询问中。
+N0379,连续动作暂缓合并,连续动作,creeping_man_ch01_004,Holmes,3,1、2,3,1、2,Questioned Bennett about the box and his dated observations → Asked about new developments and clarified the date,"These details were new to me, Mr. Bennett. I think we have now fairly gone over the old ground, have we not? But you spoke of some fresh developments.""
+
+The pleasant, open face of our visitor clouded over, shadowed by some grim remembrance. ""What I speak of occurred the night before last,"" said he. ""I was lying awake about two in the morning, when I was aware of a dull muffled sound coming from the passage. I opened my door and peeped out. I should explain that the Professor sleeps at the end of the passage----""
+
+""The date being----?"" asked Holmes.",从核查已知情况到追问新进展与日期，仍是对同一证人的连续询问。
+N0380,连续动作暂缓合并,连续动作,creeping_man_ch01_006,Edith Presbury,1,6、7,1,6、7,Greeted Jack and appealed to Holmes for help → Described the night incident and discussed access to the window,"But, oh, Mr. Holmes, can you do nothing for my poor father?""
+
+""I have hopes, Miss Presbury, but the case is still obscure. Perhaps what you have to say may throw some fresh light upon it.""
+
+""It was last night, Mr. Holmes.",说明来意后应对方追问当场讲述，没有另一次会谈。
+N0381,连续动作暂缓合并,连续动作,creeping_man_ch01_006,Sherlock Holmes,4,1、2,4,1、2,"Received Edith, heard her account and asked about the window and date → Discussed the possible significance of the date","The date being September 5,"" said Holmes. ""That certainly complicates matters.""
+
+It was the young lady's turn to look surprised. ""This is the second time that you have alluded to the date, Mr. Holmes,"" said Bennett. ""Is it possible that it has any bearing upon the case?""
+
+""It is possible--very possible--and yet I have not my full material at present.",说出日期后贝内特立即接话追问其意义，仍为同一场询问。
+N0383,连续动作暂缓合并,连续动作,creeping_man_ch01_012,Holmes,1,3、4,1,3、4,Watched Presbury emerge and move on all fours → Watched Presbury climb the wall and approach the dog,"He moved along the face of the house and then round the corner. As he disappeared Bennett slipped through the hall door and softly followed him.
+
+""Come, Watson, come!"" cried Holmes, and we stole as softly as we could through the bushes until we had gained a spot whence we could see the other side of the house, which was bathed in the light of the half-moon. The Professor was clearly visible crouching at the foot of the ivy-covered wall. As we watched him he suddenly began with incredible agility to ascend it.",教授绕过屋角，观察者随即转到能看到另一面的地方继续监视，未换目标。
+N0384,连续动作暂缓合并,连续动作,creeping_man_ch01_012,Watson,2,2、3,2,2、3,Watched the Professor emerge and Bennett follow → Observed the climb and approach to the hound,"He moved along the face of the house and then round the corner. As he disappeared Bennett slipped through the hall door and softly followed him.
+
+""Come, Watson, come!"" cried Holmes, and we stole as softly as we could through the bushes until we had gained a spot whence we could see the other side of the house, which was bathed in the light of the half-moon. The Professor was clearly visible crouching at the foot of the ivy-covered wall. As we watched him he suddenly began with incredible agility to ascend it.",随同转过灌丛继续监视同一个人，位置改变只为保持视野。
+N0387,连续动作暂缓合并,连续动作,lions_mane_ch01_005,Holmes,1,1、2,1,1、2,Discussed Murdoch's relationship with McPherson and a past quarrel with Stackhurst → Asked about Bellamy's daughter and proposed investigating the family,"a quarrel over the ill-usage of a dog.""
+
+""That blew over all right.""
+
+""But left some vindictive feeling, perhaps.""
+
+""No, no; I am sure they were real friends.""
+
+""Well, then, we must explore the matter of the girl. Do you know her?""
+
+""Everyone knows her.",对朋友关系的追问顺势转到死者交往的女子，同一人同一场案情讨论。
+N0388,连续动作暂缓合并,连续动作,lions_mane_ch01_005,Stackhurst,2,1、2,2,1、2,Explained Murdoch's actions and his friendship with McPherson → Described the Bellamy family and discussed a visit,"a quarrel over the ill-usage of a dog.""
+
+""That blew over all right.""
+
+""But left some vindictive feeling, perhaps.""
+
+""No, no; I am sure they were real friends.""
+
+""Well, then, we must explore the matter of the girl. Do you know her?""
+
+""Everyone knows her.",同一轮问答先后涉及死者的朋友和恋人。
+N0389,连续动作暂缓合并,连续动作,lions_mane_ch01_006,Holmes,3,2、3,3,2、3,Visited the Bellamys and observed the family's dispute → Discussed Maud's offer of help and asked about possible suspects,"she turned to me at the end.
+
+""Bring them to justice, Mr. Holmes. You have my sympathy and my help, whoever they may be."" It seemed to me that she glanced defiantly at her father and brother as she spoke.
+
+""Thank you,"" said I. ""I value a woman's instinct in such matters. You use the word 'they.' You think that more than one was concerned?""",抵达后观察家人争执，随即在同场对话中询问莫德。
+N0390,连续动作暂缓合并,连续动作,lions_mane_ch01_006,Maud Bellamy,6,2、3,6,2、3,listened to a short account from my companion → Offered Holmes help in finding those responsible,"She listened to a short account from my companion, with a composed concentration which showed me that she possessed strong character as well as great beauty. Maud Bellamy will always remain in my memory as a most complete and remarkable woman. It seems that she already knew me by sight, for she turned to me at the end.
+
+""Bring them to justice, Mr. Holmes. You have my sympathy and my help, whoever they may be.",听完即转向福尔摩斯表态，是同一会面的应答。
+N0391,连续动作暂缓合并,连续动作,lions_mane_ch01_007,Holmes,1,1、2、3,1,1、2、3,Asked Maud about possible assailants and sought a private interview → Discussed the engagement and examined the appointment note → Questioned Maud about enemies and admirers including Murdoch,"I should have preferred privacy, but if your father will not allow it, he must share the deliberations."" Then I spoke of the note which had been found in the dead man's pocket. ""It is sure to be produced at the inquest. May I ask you to throw any light upon it that you can?""
+
+""I see no reason for mystery,"" she answered. ""We were engaged to be married",单独谈话的请求未实现，众人原地继续查问同一宗案情，展示字条及追问嫌疑人属于进展。
+N0393,连续动作暂缓合并,连续动作,lions_mane_ch01_007,Maud Bellamy,2,3、4、5、6,2,2、3、4、5,"listened to a short account from my companion → Offered help and explained her suspicion of multiple assailants → Revealed the engagement, argued with her father and produced Fitzroy's note → admitted that she had had several warm admirers","I should have preferred privacy, but if your father will not allow it, he must share the deliberations."" Then I spoke of the note which had been found in the dead man's pocket. ""It is sure to be produced at the inquest. May I ask you to throw any light upon it that you can?""
+
+""I see no reason for mystery,"" she answered. ""We were engaged to be married",从表示协助、解释婚约到回答追求者问题，均在同一会面中，要求私谈后也未分场。
+N0395,连续动作暂缓合并,连续动作,lions_mane_ch01_009,I,1,2、3,1,2、3,plunged and rummaged for an hour → turned up the chapter of which I had a dim remembrance,It was into this that I plunged and rummaged for an hour. At the end of that time I emerged with a little chocolate and silver volume. Eagerly I turned up the chapter of which I had a dim remembrance.,为查一项线索先找书后翻到相应章节，原文的一小时只计翻找。
+N0397,连续动作暂缓合并,连续动作,lions_mane_ch01_010,Holmes,1,2、3、4,1,2、3、4,"Discussed the suspect's alibi and evidence with Bardie → brought out an enlarged photograph → Discussed the last words, alternative suspects and the grounds for arrest","Have you examined the marks?"" I asked.
+
+""I have seen them. So has the doctor.""
+
+""But I have examined them very carefully with a lens. They have peculiarities.""
+
+""What are they, Mr. Holmes?""
+
+I stepped to my bureau and brought out an enlarged photograph. ""This is my method in such cases,"" I explained.
+
+""You certainly do things thoroughly, Mr. Holmes.""
+
+""I should hardly be what I am if I did not. Now let us consider this weal which extends round the right shoulder. Do you observe nothing remarkable?""",拿照片是回答探长问题的演示动作，二人随即继续讨论同案。
+N0398,连续动作暂缓合并,连续动作,lions_mane_ch01_010,Inspector Bardie,2,2、3、4,2,2、3、4,Discussed the evidence and alibi with Holmes → Reviewed the photograph and suggested possible causes → Discussed the last words and possible suspects with Holmes,"a red-hot net of wire had been laid across the back, then these better-marked points would represent where the meshes crossed each other.""
+
+""A most ingenious comparison. Or shall we say a very stiff cat-o'-nine-tails with small hard knots upon it?""
+
+""By Jove, Mr. Holmes, I think you have hit it.""
+
+""Or there may be some very different cause, Mr. Bardie. But your case is far too weak for an arrest. Besides, we have those last words",查看所示照片、提出伤痕成因与讨论逮捕理由都在同一轮问答内。
+N0401,连续动作暂缓合并,连续动作,lions_mane_ch01_013,Holmes,1,1、2,1,1、2,Quoted Wood's account and left the book with the Inspector → Discussed Murdoch's exoneration and explained the clue in McPherson's words,"There is the book, Inspector. I leave it with you, and you cannot doubt that it contains a full explanation of the tragedy of poor McPherson.""
+
+""And incidentally exonerates me,"" remarked Ian Murdoch with a wry smile. ""I do not blame you, Inspector, nor you, Mr. Holmes, for your suspicions were natural. I feel that on the very eve of my arrest I have only cleared myself by sharing the fate of my poor friend.""
+
+""No, Mr. Murdoch. I was already upon the track, and had I been out as early as I intended I might well have saved you from this terrific experience.""
+
+""But how did you know, Mr. Holmes?",援引书中内容后应在场人的追问继续解释推断，谈话未中断。
+N0417,连续动作暂缓合并,连续动作,H002,I,1,1、2,1,1、2,examined the wood and the surviving notches → checked the surviving measures against a sound rod,"I examined the wood and the surviving notches, turning it towards the workshop window. A storage cask waited beside it, broad enough to look satisfactory until one remembered the narrow doorway through which it must pass.
+
+I checked the surviving measures against a sound rod kept in the cooperage.",从检查幸存刻痕到对照标准杆，都是为确定这根量杆还可用的尺度。
+N0418,连续动作暂缓合并,连续动作,H008,I,1,4、5,1,4、5,examined an older border → sketched the border arrangement for reference,"There I examined an older border, comparing its repeated forms with my proposed pattern. The old strip had faded at one edge, but its arrangement remained distinct. I followed the turning of the design with my eyes, attending to its intervals rather than imagining that the colour still visible represented exactly what had first come from the loom.
+
+At the sample-room table I sketched the border arrangement for reference.",后一项是把现场查看的同一组重复纹样画作参考。
+N0419,连续动作暂缓合并,连续动作,H009,Tommaso,1,6、7,1,6、7,sharpened the chisels needed for the repair → carved and smoothed the damaged border,"Back at the stone yard, he sharpened the chisels needed for the repair. He dressed their edges and tested them on a waste piece, checking the cut each left behind. The tools would meet a narrow margin of sound stone. Tommaso preferred to discover a blunt edge in the discarded piece rather than in the panel, where the same discovery would carry a permanent and expensive consequence.
+
+He carved and smoothed the damaged border.",磨凿试刃专为紧接着的同次花边修复。
+N0420,连续动作暂缓合并,连续动作,H011,I,1,2、3,1,2、3,inspected the marked bundles themselves → copied the bundle marks onto a fresh sheet,"At the warehouse I inspected the marked bundles themselves. Dust softened the painted signs, but the cords and outer wrappings remained distinct. I followed the list along the row, keeping my place with a scrap of paper. Twelve bundles occupied the allotted space. A narrow package beneath the last one carried the same mark and appeared to belong with it, though the written lists had treated that relationship differently.
+
+I copied the bundle marks onto a fresh sheet at the warehouse table.",查验货包后在仓库桌上立即抄下同一批标记供核账。
+N0421,连续动作暂缓合并,连续动作,H012,Maddalena,1,1、2,1,1、2,inspected the flour → sifted the usable flour,"Before dawn she inspected the flour in her bakery and found damp clumps near the wall. The smell remained sound, but the uneven texture would make poor dough. She opened the sack farther and checked the depth of the dampness. The order awaiting her was modest; even so, it could not be satisfied by pretending that all the flour had stayed as dry as the upper surface.
+
+She sifted the usable flour at the bakery table.",先检查受潮范围再筛出同一袋中可用的面粉。
+N0422,连续动作暂缓合并,连续动作,H013,Bernardo,1,1、2,1,1、2,examined the leather around the hole and the sound length beyond it → copied the strap's dimensions onto a narrow measuring strip,"He examined the leather around the hole and the sound length beyond it. The damage was small enough to tempt a quick new puncture, but the remaining edge would not support another failure. He decided to replace the strap rather than persuade the old one to last by promise alone.
+
+He copied the strap's dimensions onto a narrow measuring strip.",查验破洞两端后取其完好部分的尺寸，均是换带前的测量。
+N0423,连续动作暂缓合并,连续动作,H017,Paola,1,3、4,1,3、4,inspected its weights together → agreed the repair,"They inspected its weights together, spreading the lower edge over a dry board. Dario pointed out the part which caught beneath the storage shelf; Paola checked the strain around it. The heavy edge had been blamed for everything. Now the tight earlier repairs and the awkward storage place offered a more complete explanation.
+
+They agreed the repair at the stall.",共同检查受力点是为了当面商定修网办法。
+N0424,连续动作暂缓合并,连续动作,H017,Dario,2,3、4,2,3、4,inspected its weights together → agreed the repair,"They inspected its weights together, spreading the lower edge over a dry board. Dario pointed out the part which caught beneath the storage shelf; Paola checked the strain around it. The heavy edge had been blamed for everything. Now the tight earlier repairs and the awkward storage place offered a more complete explanation.
+
+They agreed the repair at the stall.",指出卡住的位置后就同一张网商定修理条件。
+N0425,连续动作暂缓合并,连续动作,H019,Luciana,1,1、2,1,1、2,examined a worn sleeve → drew a cutting outline,"In Siena in 1528, Luciana the seamstress examined a worn sleeve in the workroom she rented on the next street from her home. The outer cloth remained sound along most of its length, but the lining had rubbed thin near the elbow. She turned the sleeve inside out and checked the seam allowances. Replacing everything would be easy to describe and expensive to do. A careful new lining could save the useful cloth without hiding the wear that still needed attention.
+
+She drew a cutting outline on paper at the workroom table.",用同一件衣袖的旧衬里确定新衬里的裁剪形状。
+N0426,连续动作暂缓合并,连续动作,H019,Luciana,1,3、4,1,3、4,bought cloth for the lining → discussed an adjustment,"she paid the stated price. Rocco cut it from the roll and secured the remaining end. Neither had yet unfolded the very corner which would make their agreement less comfortable than the straight measure across the counter suggested.
+
+Before she left, they examined the flaw together. It reached farther into the corner than Luciana's folded outline had allowed. They discussed an adjustment: she would use the sound portion and return any unusable remainder for a measured allowance.",离店前就刚买的同一块布协商瑕疵处理，实际退差另一次到店。
+N0427,连续动作暂缓合并,连续动作,H019,Rocco,2,2、3,2,2、3,Sell lining cloth → discussed an adjustment,"she paid the stated price. Rocco cut it from the roll and secured the remaining end. Neither had yet unfolded the very corner which would make their agreement less comfortable than the straight measure across the counter suggested.
+
+Before she left, they examined the flaw together. It reached farther into the corner than Luciana's folded outline had allowed. They discussed an adjustment: she would use the sound portion and return any unusable remainder for a measured allowance.",卖布后顾客离店前补充的仍是当笔交易的条件。
+N0428,连续动作暂缓合并,连续动作,H019,Rocco,2,6、7,2,6、7,Measure returned remnant → returned the agreed difference,"Rocco measured it against the sale slip and examined the cut edge. The sound portion removed for the sleeve matched the arrangement they had made. He laid the remnant flat rather than rerolling the flaw inward. The cloth now offered a definite quantity to settle, instead of the uncertain future loss over which they had argued before lunch.
+
+They settled the allowance at the counter. Rocco returned the agreed difference",按销售单量出退料后当场退还同一份差额。
+N0429,连续动作暂缓合并,连续动作,H021,I,1,7、8,1,7、8,checked the sack's contents with the mill's measure → recorded the agreed quantity,"Teresa and I checked the sack's contents with the mill's measure. She handled the grain while I recorded each completed measure. We repeated the final portion to make sure it had not been counted twice. The resulting quantity matched the receipt associated with the surviving stroke, giving the mark a second and firmer support.
+
+At the mill table we recorded the agreed quantity. I completed the tally",边量边记，最后将敲定的数量填入同一张计量单。
+N0430,连续动作暂缓合并,连续动作,H021,Teresa,2,6、7,2,6、7,checked the sack's contents with the mill's measure → checked the entry against the measures we had counted,"Teresa and I checked the sack's contents with the mill's measure. She handled the grain while I recorded each completed measure. We repeated the final portion to make sure it had not been counted twice. The resulting quantity matched the receipt associated with the surviving stroke, giving the mark a second and firmer support.
+
+At the mill table we recorded the agreed quantity. I completed the tally and Teresa checked the entry against the measures we had counted.",对照已数过的量次确认刚填的数字，是这次计量的收尾。
+N0431,连续动作暂缓合并,连续动作,H022,Silvio,1,3、4,1,3、4,listened while Ada practised the passage → agreed on a reading,"There he listened while Ada practised the passage for about half an hour. She tried the supplied reading and the alternative suggested by the surrounding phrases. He followed the score, noting where the line became difficult. Each fresh attempt brought the doubtful place into sharper relief, until Silvio could hear the hesitation which his pencil circle had only suggested.
+
+They discussed the correction at the rehearsal-room table. Ada explained which movement of the hand the printed-looking marks demanded; Silvio compared that explanation with the model. They agreed on a reading",为辨别疑处听两种弹法后当场定稿，半小时只限定试奏。
+N0432,连续动作暂缓合并,连续动作,H022,Silvio,1,6、7,1,6、7,copied the corrected passage → trimmed and prepared the copied sheet for delivery,"Back in the copying room, Silvio copied the corrected passage. He ruled the necessary lines, entered the notes and checked each against the agreed reading. He kept the doubtful original beside the new sheet until the comparison was finished. The replacement looked almost indistinguishable from an ordinary page. Its small difference mattered because it had been earned by listening and discussion rather than concealed beneath the tidy authority of fresh ink.
+
+He trimmed and prepared the copied sheet for delivery at the same table.",在原桌整理刚抄好的同一页乐谱，未开始另一份交付。
+N0433,连续动作暂缓合并,连续动作,H022,Ada,2,3、4,2,3、4,practised the passage → agreed on a reading,"There he listened while Ada practised the passage for about half an hour. She tried the supplied reading and the alternative suggested by the surrounding phrases. He followed the score, noting where the line became difficult. Each fresh attempt brought the doubtful place into sharper relief, until Silvio could hear the hesitation which his pencil circle had only suggested.
+
+They discussed the correction at the rehearsal-room table. Ada explained which movement of the hand the printed-looking marks demanded; Silvio compared that explanation with the model. They agreed on a reading",演奏备选方案直接服务于同次校谱。
+N0434,连续动作暂缓合并,连续动作,H023,Benedetta,1,4、5,1,4、5,compared existing colour samples with her woven strip → agreed on a small test,"There she and Orazio compared existing colour samples with her woven strip. He placed them in the light near the door, turning each so that its shaded edge did not govern their judgement. Benedetta rejected the brightest one. It pleased her at first glance but overwhelmed the quieter pattern of the cloth, which she had no wish to conceal beneath a colour chosen too quickly.
+
+They agreed on a small test at the dyehouse table.",边看同组样品边决定小规模试验，未另下大订单。
+N0435,连续动作暂缓合并,连续动作,H023,Orazio,2,3、4,2,3、4,compared existing colour samples with her woven strip → agreed on a small test,"There she and Orazio compared existing colour samples with her woven strip. He placed them in the light near the door, turning each so that its shaded edge did not govern their judgement. Benedetta rejected the brightest one. It pleased her at first glance but overwhelmed the quieter pattern of the cloth, which she had no wish to conceal beneath a colour chosen too quickly.
+
+They agreed on a small test at the dyehouse table.",双方核对样色后为同一条布议定试验办法。
+N0436,连续动作暂缓合并,连续动作,H024,I,1,2、3,1,2、3,inspected the lock together → agreed the work,"Fiamma and I inspected the lock together. She demonstrated the old key's uneven movement while I examined the fastening and the shape it needed. The lock itself appeared sound. I tested it carefully before deciding that replacing the key, rather than altering the mechanism, was the more proportionate answer.
+
+We agreed the work at the bookshop counter.",查验锁芯后据此与顾客确定换钥匙的方案。
+N0437,连续动作暂缓合并,连续动作,H024,I,1,8、9,1,8、9,tested the new key in the lock → Receive key-making fee,"At Fiamma's bookshop I tested the new key in the lock. She tried it as well, turning it without the old upward pull. I made a final small adjustment and repeated the trial until the movement remained smooth. The lock had not become a different mechanism; it had received a key fitted to the one already there. Fiamma closed and opened the door again, this time without pausing to remember its temper.
+
+We settled the fee at the bookshop counter. Fiamma counted the agreed amount, and I acknowledged it before wrapping my tools.",反复试钥匙至合适后就地结清该笔配匙费用。
+N0438,连续动作暂缓合并,连续动作,H024,Fiamma,2,2、3,2,2、3,demonstrated the old key's uneven movement → agreed the work,"She demonstrated the old key's uneven movement while I examined the fastening and the shape it needed. The lock itself appeared sound. I tested it carefully before deciding that replacing the key, rather than altering the mechanism, was the more proportionate answer.
+
+We agreed the work at the bookshop counter.",现场演示问题是本次委托配匙的开端。
+N0439,连续动作暂缓合并,连续动作,H024,Fiamma,2,6、7,2,6、7,Test new key → counted the agreed amount,"At Fiamma's bookshop I tested the new key in the lock. She tried it as well, turning it without the old upward pull. I made a final small adjustment and repeated the trial until the movement remained smooth. The lock had not become a different mechanism; it had received a key fitted to the one already there. Fiamma closed and opened the door again, this time without pausing to remember its temper.
+
+We settled the fee at the bookshop counter. Fiamma counted the agreed amount, and I acknowledged it before wrapping my tools.",复试确认后当面结清这把钥匙的费用。
+N0440,连续动作暂缓合并,连续动作,H025,Ottavia,1,3、4,1,3、4,compared the goods list with the actual bundles → discussed the amendment,"She and Enzo compared the goods list with the actual bundles. He showed the separate marks, and she checked them against the two quantities in the draft. The broader heading had concealed a useful distinction. They set the two descriptions side by side, making the source of the ambiguity visible without searching for a missing object that did not exist.
+
+At the warehouse table they discussed the amendment.",就核对时发现的歧义当面商量分列。
+N0441,连续动作暂缓合并,连续动作,H025,Ottavia,1,8、9,1,8、9,Read and correct amended copy → settled the copying fee,"She read it aloud while Enzo compared the words with his goods list. He followed the separate marks and confirmed the two quantities. The reading exposed a repeated word, which she removed before the final check. The amendment remained modest, but its clarity depended on attending to such small faults after the larger ambiguity had already been solved.
+
+They settled the copying fee at the warehouse table. Enzo paid the agreed amount, and Ottavia acknowledged it on a separate slip.",终校更正后当面结清同一份文书的誊写费。
+N0442,连续动作暂缓合并,连续动作,H025,Enzo,2,3、4,2,3、4,compared the goods list with the actual bundles → discussed the amendment,"She and Enzo compared the goods list with the actual bundles. He showed the separate marks, and she checked them against the two quantities in the draft. The broader heading had concealed a useful distinction. They set the two descriptions side by side, making the source of the ambiguity visible without searching for a missing object that did not exist.
+
+At the warehouse table they discussed the amendment.",当事人出示货标后当场商定拆分货单条目。
+N0443,连续动作暂缓合并,连续动作,H025,Enzo,2,6、7,2,6、7,compared the words with his goods list → paid the agreed amount,"She read it aloud while Enzo compared the words with his goods list. He followed the separate marks and confirmed the two quantities. The reading exposed a repeated word, which she removed before the final check. The amendment remained modest, but its clarity depended on attending to such small faults after the larger ambiguity had already been solved.
+
+They settled the copying fee at the warehouse table. Enzo paid the agreed amount, and Ottavia acknowledged it on a separate slip.",验看终稿后当面结清同笔费用。
+N0444,连续动作暂缓合并,连续动作,H030,I,1,7、8,1,7、8,collected the account → paid Gabriele the copying fee,"I walked to the copying room and collected the account. Gabriele read the entries with me, and I confirmed the material allowance against the measurements on my wrapper. We corrected a small transposition before accepting the sheet. The correction was simple because the original figures remained available. A clean copy was useful only if it preserved the right quantities, not merely the appearance of order which ruled columns could so readily suggest.
+
+I paid Gabriele the copying fee at his table.",核收刚誊好的账单，随即在同桌支付该次抄写费。
+N0445,连续动作暂缓合并,连续动作,H030,Gabriele,3,5、6,3,5、6,read the entries with me → Receive copying fee,"Gabriele read the entries with me, and I confirmed the material allowance against the measurements on my wrapper. We corrected a small transposition before accepting the sheet. The correction was simple because the original figures remained available. A clean copy was useful only if it preserved the right quantities, not merely the appearance of order which ruled columns could so readily suggest.
+
+I paid Gabriele the copying fee at his table. He acknowledged it",核对并改正同一份账单后当面收取抄写费。
+N0446,连续动作暂缓合并,连续动作,H032,Alice,1,8、9,1,8、9,pressed the dried linen → packed the finished linen,"She pressed the dried linen on her workroom table. The warmed iron moved from the heavier sheets towards the more delicate cloth as its heat diminished. She smoothed the border without lingering over the repaired corner. The soft uneven bundle of morning gradually became a stack with straight edges, and the room smelled of warm linen instead of river water.
+
+Alice packed the finished linen in the workroom.",将刚熨好的同批布件折叠打包收尾。
+N0447,连续动作暂缓合并,连续动作,H033,Etienne,1,7、8,1,7、8,adjusted the hoops → marked the repaired cask,"At his cooperage bench he adjusted the hoops. He drove the new band a little farther and corrected the pressure around the replacement stave. He then repeated the water test in the cooperage using the water still in the cask. The joint held. He left it standing while he watched another section, giving the repair time to betray itself if it intended to.
+
+Etienne marked the repaired cask in the cooperage.",标记紧随调箍及试水完成，用以标明同一个桶的修理。
+N0448,连续动作暂缓合并,连续动作,H034,Martin,1,3、4,1,3、4,inspected the organ → adjusted that reed stop,"At the church Martin inspected the organ. He checked the keys and the accessible pipes of the stop he intended to use. The building held the night's cold even after the sun touched the upper windows. One reed sounded unevenly beside its neighbours, drawing attention away from the notes and towards the mechanism that ought to have remained quietly obedient to them.
+
+He adjusted that reed stop at the organ.",检查发现的异常音栓正是随后就地调校的对象。
+N0449,连续动作暂缓合并,连续动作,H035,Ruth,1,6、7,1,6、7,planted the surviving seedlings → watered the newly protected bed,"Ruth planted the surviving seedlings in the protected bed. She set them at a sensible distance, pressed the soil gently around each and kept the damaged roots from being bent underneath. The gaps looked disappointing until she considered what overcrowding would do later. She preferred a smaller orderly planting to a crowded display that promised more than the remaining plants could reasonably give.
+
+She watered the newly protected bed.",将土压实后逐根浇水，是新栽这批幼苗的接续步骤。
+N0450,连续动作暂缓合并,连续动作,H036,Madeleine,1,6、7,1,6、7,embroidered the new border → packed the commission,"She completed the corrected corner and finished the remaining border. The new curve followed the sketch without pulling against the old panel. She secured the ends on the back and removed the temporary stitches used for mounting. At last the cloth could leave the frame without losing its shape, and the repaired edge no longer demanded that every glance stop at it.
+
+Madeleine packed the commission in her workroom. She laid clean paper between the folds and wrapped the panel",刚从绣架上取下的同一委托件随即垫纸包好。
+N0451,连续动作暂缓合并,连续动作,H041,Anika,2,1、2,2,1、2,inspected the stored clay → weighed a batch into baskets for transport,"At her clay yard Anika, a clay carrier, inspected the stored clay. She cut through a lump to check its consistency and removed a small stone. Then she weighed a batch into baskets for transport.",现场检查成色、剔杂、称取和装篮构成一次备货。
+N0452,连续动作暂缓合并,连续动作,H046,Antonio,2,3、4,2,3、4,selected timber for the drawer → built the replacement drawer,"At his carpentry shop Antonio selected timber for the drawer. He checked for straight grain and chose a seasoned piece broad enough to avoid an awkward joint. The old drawer lay beside his notes, useful as a warning rather than a pattern to copy blindly. He marked the sound stock carefully, making the best use of it without placing a doubtful edge where the runner would bear.
+
+Antonio built the replacement drawer at his bench.",选木料和画线都是为随即制作同一只抽屉做准备。
+N0453,连续动作暂缓合并,连续动作,H051,Maria,1,6、7,1,6、7,reviewed a fresh trial impression → printed the corrected maps,"They reviewed a fresh trial impression there, examining the border and the small lettering near its join. Maria found the edge complete; Jan checked that his new lines had not become heavier than their neighbours. The sheet could now be judged as a map instead of an unfinished promise.
+
+Maria printed the corrected maps at the press in her printing house.",试印和确认版面后直接开印同一批地图。
+N0454,连续动作暂缓合并,连续动作,H051,Jan,2,1、2,2,1、2,inspected the copper plate → compared paper and plate,Jan the engraver inspected the copper plate in his engraving shop. The corresponding border had never been completed. He checked the neighbouring lines for damage and marked where the missing work should join them. Maria arrived with the proof. Together they compared paper and plate,现场查出的边框缺刻由同一张纸样确认。
+N0455,连续动作暂缓合并,连续动作,H053,Jeanne,1,1、2,1,1、2,inspected the flour → prepared dough,"Jeanne the baker inspected the flour in her bakery. The newest sack carried a dark mark near its base, and she checked whether dampness had reached the contents. Most of the flour was sound. She separated the doubtful portion before it could disappear into the day's dough, where a careful distinction would become much harder to recover once water and labour had been added.
+
+She prepared dough at the bakery table.",验粉是排除受潮面粉、备齐本次和面所用原料的步骤。
+N0456,连续动作暂缓合并,连续动作,H054,Isobel,2,2、3、4,2,2、3、4,built the temporary support → Monitor support during fitting → removed the temporary timber,"Isobel remained responsible for the temporary timber while he worked. They checked the fit before allowing the weight to settle fully. The new surface looked brighter than the neighbouring steps, but its position mattered more than its colour.
+
+Once Andrew had confirmed the stone was secure, Isobel removed the temporary timber at the entrance.",该人的三段均为一次石阶施工提供临时支承，待石阶稳固即拆除。
+N0457,连续动作暂缓合并,连续动作,H056,Karin,1,5、6,1,5、6,collated the register leaves → rebound the register,"At the bindery she collated the register leaves. She checked the sequence against the existing marks and verified the gatherings before removing the failed sewing. One folded corner had made a leaf appear missing during the first inspection. She opened it carefully and corrected the note. The register had lost strength rather than content, a distinction that made the repair less dramatic and the archive's task much easier.
+
+For three hours Karin rebound the register at her bench.",核对册页及拆线直接为重装同一册作准备，三小时只属于重装环节。
+N0458,连续动作暂缓合并,连续动作,H057,Miguel,1,7、8,1,7、8,fitted the repaired key → tested the instrument with a short passage,"Miguel returned to the classroom and fitted the repaired key. He checked its position, tested the movement and made a slight final adjustment. Ana inspected it with him, pressing the key several times and comparing its return with the neighbouring ones. The action now behaved evenly. The improvement was noticeable precisely because the key ceased to demand a special strategy from the hand that reached it.
+
+Miguel tested the instrument with a short passage while Ana listened and then tried the same exercise herself.",试弹一小段是现场验证刚装回的琴键能否正常弹奏。
+N0459,连续动作暂缓合并,连续动作,H062,Emil,1,1、2,1,1、2,examined a schoolroom clock → cleaned the movement,"On the morning described here I examined a schoolroom clock in my workshop. Its hands were sound, but its irregular beat suggested trouble closer to the pendulum. The case smelled of old wood and chalk, a schoolroom brought indoors without any of its lessons.
+
+I cleaned the movement on the workshop bench.",清洁使故障点显露，是查找走时异常原因的环节。
+N0460,连续动作暂缓合并,连续动作,H062,Emil,1,6、7,1,6、7,made a replacement suspension spring → tested the clock,"At my workshop again I made a replacement suspension spring. I cut the material to the measured size, shaped it carefully and fitted it to the appropriate support. The first attempt sat slightly crooked. Correcting the alignment was part of the same patient job, and I kept the discarded piece as a reminder of how little error a pendulum forgave.
+
+I then tested the clock on the workshop stand for half an hour.",没有换任务，试钟验证换簧后的节拍，半小时只修饰测试。
+N0461,连续动作暂缓合并,连续动作,H062,Emil,1,8、9,1,8、9,inspected the wall and bracket → installed the clock,"Back in the empty schoolroom, I inspected the wall and bracket before carrying out the installation. The fastening was firm, but a rough patch behind the lower part of the case would push it out of line. I checked the available support and marked the troublesome spot. The mounting needed a small correction rather than a new hole in sound plaster.
+
+I installed the clock in the schoolroom, adjusting its support until the case hung evenly.",检查墙面和支架是立即开始挂钟安装的准备步骤。
+N0462,连续动作暂缓合并,连续动作,H065,Josef,1,1、2,1,1、2,inspected his tools → repaired that handle,"Josef, a piano tuner in Vienna in 1892, inspected his tools in a small workshop before a morning appointment at an otherwise empty music room. He tested the fit of the tuning lever and checked the condition of the wedges. A split in one wooden handle caught his thumb. It was a minor defect, but he disliked carrying uncertainty into a job already full of it.
+
+He repaired that handle at the workshop bench.",检查时发现手柄开裂，当场修好同一处问题。
+N0463,连续动作暂缓合并,连续动作,H065,Josef,1,3、4,1,3、4,examined the piano → tuned the lower register,"In the empty music room across the district Josef examined the piano. He tested the action, listened to troublesome notes and inspected the damping where a bass string continued to sound too long. The curtains softened the morning light. Without voices or conversation around him, each imperfect note seemed larger than it would have sounded during an ordinary evening of music.
+
+He tuned the lower register there, working steadily through the bass notes and checking them against one another.",试音发现低音问题后接着调音，构成同次低音调校。
+N0464,连续动作暂缓合并,连续动作,H067,Claire,1,7、8,1,7、8,inspected the banner's hanging → packed the banner,"In the guild hall again, she inspected the banner's hanging. She adjusted the supporting ties and checked how the cloth fell against the wall. The repaired edge carried its weight evenly. Under the high window, the restrained colours proved their value: the motif read clearly without shining like a patch from another banner, and the notes from her morning visit had been worth keeping.
+
+After the hanging check Claire packed the banner in the hall.",原文明确试挂检查后放下同一面旗帜包装带回。
+N0465,连续动作暂缓合并,连续动作,H068,Ruth,1,1、2,1,1、2,examined a damp-damaged volume → separated the loose gatherings,"Ruth, a bookbinder in Oxford in 1856, examined a damp-damaged volume in her bindery. Several leaves had loosened, and the old spine covering no longer supported the gatherings. She checked the paper before deciding how much intervention it could bear. The book was neither rare nor splendid, but the worn corners showed that it had been useful, and usefulness was reason enough to repair it carefully.
+
+On the bindery bench she separated the loose gatherings.",刚查看到书帖松脱就上台按顺序分离处理。
+N0466,连续动作暂缓合并,连续动作,H069,Otto,1,1、2,1,1、2,inspected the bicycle → patched the inner tube,"In my repair shop I inspected the bicycle, testing the tyre, checking the wheel and examining the brakes. The rim wandered slightly from side to side. A small hiss from the tyre made the first part of the trouble easier to identify.
+
+I patched the inner tube at the shop bench.",检查中听到漏气，随即在车行工作台补胎。
+N0467,连续动作暂缓合并,连续动作,H070,Ines,1,2、3,1,2、3,inspected the irrigation channel → cleared that section of channel,"At the upper grove she inspected the irrigation channel. Water reached the first bend and then spread into a shallow pool instead of following its proper course. She checked the bank and the narrow passage between two stones. The blockage was visible once she stood close enough: soil and plant matter had lodged against a displaced piece of the lining.
+
+Ines cleared that section of channel in the upper grove.",查出的堵点正是紧接着被清理的位置。
+N0468,连续动作暂缓合并,连续动作,H074,Jules,1,1、2,1,1、2,inspected the stone prepared for a page of elementary music → prepared a trial impression,"Jules, a lithographer in Paris in 1838, inspected the stone prepared for a page of elementary music. A faint mark near one line would become troublesome if the page were printed repeatedly. He checked the surface under the window light and compared the drawing with the supplied copy. The notation was simple enough to expose a mistake rather than conceal it among elaborate decoration.
+
+At the same printing workshop Jules prepared a trial impression.",对可疑印痕作试印验证，都是为同一页乐谱查错。
+N0469,连续动作暂缓合并,连续动作,H074,Jules,1,6、7,1,6、7,corrected the stone → printed the music sheets,"Back at the printing workshop Jules corrected the stone. He removed the unwanted mark and adjusted the disputed notation, checking both against the annotated trial. The repair required care because the surrounding work was sound. He finished with a surface ready for another impression, preserving the useful drawing rather than replacing the whole page simply to avoid a difficult local correction.
+
+He printed the music sheets at the workshop.",按试样清除瑕疵后直接用同一块石版印制乐谱。
+N0470,连续动作暂缓合并,连续动作,H080,Marta,1,2、3,1,2、3,treated the injured hand → discussed his care routine,"At his house Marta treated the injured hand, cleaning and covering the affected area with the materials brought for the visit. Jakob cooperated with the care and described where movement caused discomfort, giving her information without trying to prove himself ready for the bench.
+
+Marta and Jakob discussed his care routine at the same house.",清理包扎、听取症状、说明如何继续照护，均在这次上门护理内。
+N0471,连续动作暂缓合并,连续动作,H080,Jakob,2,2、3,2,2、3,cooperated with the care and described where movement caused discomfort → discussed his care routine,"Jakob cooperated with the care and described where movement caused discomfort, giving her information without trying to prove himself ready for the bench.
+
+Marta and Jakob discussed his care routine at the same house.",告知不适与商议可承担的家务属于同一次护理问答。
+N0472,连续动作暂缓合并,连续动作,H081,Saskia,1,6、7,1,6、7,revised the plate → printed the corrected maps,"Back at her workshop Saskia revised the plate. She corrected the shortened line and checked its relation to the adjoining streets, using the field note alongside the proof. A change at one point could make a neighbouring space look too narrow, so she examined the whole small area before taking another impression. The correction needed to fit the map, not merely announce that a mistake had been noticed.
+
+Saskia printed the corrected maps at the workshop.",校正后直接用改好的版印图，连续完成同一印件。
+N0473,连续动作暂缓合并,连续动作,H085,Ilona,1,7、8,1,7、8,inspected the rail → hung the curtain,"Ilona inspected the rail after bringing the curtain from her workroom. Its position matched the measurements she had used, and the finished support gave her a reliable line from which to hang the repaired fabric.
+
+Ilona hung the curtain in the hall, arranging its folds and checking the lower edge against the window.",现场核对导轨位置仅为挂上手中这幅窗帘作准备。
+N0474,连续动作暂缓合并,连续动作,H093,I,1,1、2、3,1,1、2、3,inspected a damaged sail → measured the damaged corner together → prepared the patch pattern,"I spread its corner flat, traced a split beyond the old stitching and marked the sound canvas with chalk. The patch needed room to take the strain; a tidy little repair would have failed almost as soon as it looked finished.
+
+Martha, a rope maker, joined me at the loft. We measured the damaged corner together, she holding the cord at the sound edge while I marked its reach. Whenever I say we in this account, I mean Martha and myself, unless I expressly say otherwise. There were only two of us at the sail, and both of us had reason to distrust an economical-looking patch.
+
+After the measurement, I prepared the patch pattern in the loft.",检查、测量与据粉笔线制样同属这次补片放样，第二步有他人协助。
+N0475,连续动作暂缓合并,连续动作,H095,Agnes,2,4、5,2,4、5,checked the old storage rack → measured the rack,"At the empty cooperage in another street, Agnes checked the old storage rack. She examined its supports and looked for damage where the feet met the floor. No cask stood beneath it. The stain on the wall suggested a fuller room, but she had come to judge what remained, and a remembered barrel could not fill an empty shelf.
+
+She next measured the rack at the cooperage, recording its height and the width between the uprights.",她要确定现场所余物件的实际情况，检查和测量同一只架子。
+N0476,连续动作暂缓合并,连续动作,H096,Elspeth Kerr,1,1、2、3,1,1、2、3,checking the copperplate → engraved the corrected bank → took a trial proof,"I compared the bend with the marked correction sent to me and found that I had followed a stain in the reference instead of the bank itself.
+
+I engraved the corrected bank on the plate, first removing the misleading mark and then restoring the small lines that gave the river its breadth. The work required restraint. It would have been easy to make the new curve look more decisive than the evidence allowed, particularly where the old stain had encouraged a handsome sweep through uncertain ground.
+
+I then took a trial proof in the engraving room.",比对纠误、修刻和试印连续完成同一处河岸的修版。
+N0477,连续动作暂缓合并,连续动作,H096,Elspeth Kerr,1,4、5,1,4、5,Compare trial proof with reference → measured the distance,"There I compared it with the reference map under the broader window. The river's position agreed, but the distance from its bend to a road junction remained doubtful. A narrow window can make a troublesome line look settled merely by concealing its neighbours.
+
+In that map room I measured the distance on the reference sheet with dividers.",对照发现路口距离有疑就当场量取，属于核对的具体步骤。
+N0478,连续动作暂缓合并,连续动作,H096,Elspeth Kerr,1,7、8,1,7、8,made the further correction to the plate → cleaned the plate,"Back at my engraving room, I made the further correction to the plate. This time it was the road junction that needed adjustment. I transferred the measured position, altered the short approach and checked its meeting with the existing road. The earlier river correction remained intact. It was not a second attempt to do the same work badly; the broader comparison had disclosed a different error.
+
+I cleaned the plate",清洁是修版后的收尾，原文指明所清的是该版余墨。
+N0479,连续动作暂缓合并,连续动作,H097,Livia,1,1、2,1,1、2,sorted willow → wove the basket,"Early that morning she sorted willow in her workshop, separating supple rods from those that had dried too far. The usable rods had already been soaked and were ready to work. She chose an even group for the basket's sides, keeping the heavier pieces for the rim. A slight difference in thickness would become conspicuous once repeated around the whole frame.
+
+She wove the basket at the same workshop bench.",按编篮部位选好柳条后就在同一张台上编制。
+N0480,连续动作暂缓合并,连续动作,H097,Paolo,2,4、5,2,4、5,prepared seed trays for a different bed → Water seed trays,"Paolo prepared seed trays for a different bed. He loosened the old surface, added fresh soil and levelled it beneath the edges. After finishing the trays he watered them lightly, keeping the stream gentle enough not to cut channels through the new surface.",整土后紧接着轻浇这几盘新土。
+N0481,连续动作暂缓合并,连续动作,H098,Judith,1,8、9,1,8、9,resumed today's cloth → inspected the new cloth,"Back in the weaving room, Judith resumed today's cloth. She checked the join between the earlier section and the new work, then continued at the same measured tension. The morning's brief defect had not left a gap. The trip had interrupted her work, however, and she preferred a cautious beginning to the false confidence that sometimes followed a hurried return to a familiar loom.
+
+When she stopped weaving, she inspected the new cloth in the weaving room.",停止织造后立即检查刚织的布边和缺针。
+N0482,连续动作暂缓合并,连续动作,H099,Helen,1,4、5,1,4、5,recounted the doubtful cases → labelled the cases with their corrected descriptions,"Helen and Ruth were back at the warehouse when they recounted the doubtful cases. The two women checked each chalk mark against the corrected invoice and agreed the total. George had not yet returned. The final number looked less impressive than the earlier one, but it was a number that could be attached to visible objects without requiring a case to exist in two places.
+
+At the warehouse Helen then labelled the cases with their corrected descriptions.",按更正的发票核准后随即给同一批货箱写新标签。
+N0483,待判保留,背景,lion_of_saint_mark_ch10_010,Francis,2,2,2,2,stay on shore,His stay on shore this time extended over a month,概述逗留岸上的月份，缺少一次具体停留的目的。
+N0484,待判保留,连续动作,little_novels_of_italy_ch06_002,the shepherd,3,1、2,3,1、2,fell to his knees and began to confess his sins → beat the drum of his breast as a signal before he fell flat on the floor,"what will become of us sinners?"" Here the shepherd beat the drum of his breast as a signal before he fell flat on the floor.",忏悔和捶胸连续发生，其间转向众人讲话，是否独立须考虑讲话意图。
+N0485,待判保留,出行,little_novels_of_italy_ch06_004,Can Grande,2,1,2,1,went unarmed about his own city,"as they had time to remember. Can Grande went unarmed about his own city, Bevilacqua unbarred his door, Giusti married his mistress, the bishop",概述城中不带武器外出，缺少独立任务。
+N0486,待判保留,连续动作,agnes_of_sorrento_ch09_011,Agnes,1,3、4、5,1,3、4、5,picked up a heart-shaped locket → read and seriously pondered the contents of the paper → examined the rich jewel,"she read it many times with pauses and intervals of deep thought, and then with a movement of natural and girlish curiosity examined the rich jewel which had enclosed it.",拾取、打开、阅读和端详是接续动作，但纸条另有值得独立阅读的内容。
+N0487,待判保留,出行,beatrice_deste_ch16_002,Philippe de Commines,5,1,5,1,came to Venice as ambassador from his most Christian Majesty,"Commines, when, a year and a half later, he came to Venice as ambassador from his most Christian Majesty. And on this occasion the welcome offered to the wife of the powerful",来城担任使节可以是任务，也可能只有抵达背景。
+N0488,待判保留,连续动作,beatrice_deste_ch17_007,BEATRICE SFORTIA VISCOMTIS,1,2、3,1,2、3,visit the Great Council → offered myself as a daughter to obey all the Doge's commands,"the Council began to vote by ballot for elections to two different offices. When this was over, my lady mother thanked the Prince for all the honours which had been paid us, and took her leave. When she had finished speaking, I did the same; then, following the instructions which you had given me in your letter, I offered myself as a daughter to obey all the Doge's commands.",表态是此次出席的告辞环节，但此前确有观选举的独立内容。
+N0489,待判保留,出行,honour_of_savelli_ch11_004,Signor Donati,1,4,1,4,find my way back,"therefore gave up the matter, and turned to find my way back. This was, however, easier said than done. I could not find the gallery",折返时迷路，找路可有具体搜寻目标。
+N0490,待判保留,出行,little_novels_of_italy_ch24_001,Amilcare Passavente,2,6,2,6,went proudly a-horseback,"to shout ""Duca! Duca!"" when his master went proudly a-horseback, or to scribble his effigy in great chalk circles on the city walls",骑马出行是他人欢呼的场景，未见明确骑游目的。
+N0491,待判保留,出行,little_novels_of_italy_ch26_003,Molly,3,2,3,2,Arrived for the reception,"distant as the Alps and quite as frosty. At dusk they reached Milan.
+
+Whatever Duke Ludovic (titular of Bari, actual of Milan) may have intended to ensue, he gave them a proper reception. Cardinal Ascanio himself came to the city gate",到达接待会和随后行礼属于同一接待过程的可能性较高。
+N0492,待判保留,背景,little_novels_of_italy_ch30_004,Grifone,2,4,2,4,died cursing the name of Borgia,"He was sooner dead than he dared to hope, and died cursing the name of Borgia",标签以死亡结果为中心，临终咒骂是否构成独立发言还需看其叙事作用。
+N0493,待判保留,出行,romola_ch04_005,Nello,1,2,1,2,leading the way into the inner room,"and not less in my shop,” said Nello, leading the way into the inner room, in which were some benches, a table, with one book in manuscript and",领路进入店里内室，可能是接待客人的组成部分。
+N0494,待判保留,连续动作,DNL_005,I,1,24、25,1,24、25,"see an altar-piece → gave 1 stiver for
+a tip to a man who let me see an altar-piece","I gave 1 stiver for
+a tip to a man who let me see an altar-piece",观赏祭坛画和给引导者小费在同一句中描述。给小费可能只是此次参观的收尾，但也有明确金额和交易对象。
+N0495,待判保留,连续动作,DNL_007,I,1,7、8,1,7、8,"gave the Margrave Hansen of
+Brussels the letter of recommendation → made him a present of a
+""Passion,"" engraved on copper for a remembrance","I gave the Margrave Hansen of
+Brussels the letter of recommendation which my lord of
+Bamberg wrote for me, and I made him a present of a
+""Passion,"" engraved on copper for a remembrance",同一次拜见中递交推荐信并赠画，没有另起场景，但两个对象的用途有差别。
+N0496,待判保留,连续动作,DNL_026,I,1,19、20,1,19、20,gave away a Philip's florin in leaving gifts → gave his maiden daughter a gold florin on leaving,"In Tomasin's
+kitchen I gave away a Philip's florin in leaving gifts, and
+I gave his maiden daughter a gold florin on leaving",同一次离别时向厨房众人、女儿分别送礼，是否以整次告别为粒度需要统一。
+N0497,待判保留,出行,DNL_027,the driver,13,1,13,1,"did not
+know the way and went wrong","Altenburg, taking six hours, because the driver did not
+know the way and went wrong; there we stayed for the night
+and spent 6 stivers. On Monday early",司机走错路使旅程耗时延长，需区分司机职业服务与乘客移动。
+N0498,待判保留,连续动作,lazarillo_tormes_ch02_003,Lazaro,1,4、5,1,4、5,"opened the chest as some consolation, and when I saw the bread I began to worship it, giving it a thousand kisses → began to crumble the bread over some not very valuable cloth, taking some and leaving some, and thus I got a meal","When the priest went out, I opened the chest as some consolation, and when I saw the bread I began to worship it, giving it a thousand kisses. But I did not pass that day so happily as the day before. As my hunger increased, so did my longing for more bread. At length God, who helps the afflicted, showed me a remedy. I said to myself: “This chest is old, and broken in some parts, though the holes are very small. The belief might be suggested that rats had got through these holes and had eaten some of the bread.” It would not do to eat wholesale, but I began to crumble the bread over some not very valuable cloth, taking some and leaving some, and thus I got a meal.",开箱亲吻面包到掰碎偷食对象一致，但中间有犹豫和等待。
+N0499,待判保留,出行,lazarillo_tormes_ch03_001,I,1,1,1,1,wandering about from door to door,"can I find one?” I said to myself.
+
+I was wandering about from door to door, without any settled purpose, when I came upon an esquire, who was",原文写漫无目的地挨户走动，可能为漫游活动。
+N0500,待判保留,连续动作,lazarillo_tormes_ch03_003,my master,2,2、3,2,2、3,began to collect with his hand a few crumbs → brought out a jug without a spout,"My master then began to collect with his hand a few crumbs which had remained on our breasts. Then he went into a small room and brought out a jug without a spout, and not very new. After he had had a drink he offered it to me.",收拾碎屑和取水均接在同一顿餐后，但主人移步取水兼有招待目的。
+N0501,待判保留,出行,lazarillo_tormes_ch03_010,the esquire,2,3,2,3,came to this city because I expected to find a good appointment,"silent, as it might touch my honour.
+
+“I came to this city because I expected to find a good appointment, but things have not turned out as I thought. Canons and other Churchmen",来城谋职写的是期望，没有对应已实施的求职动作。
+N0502,待判保留,出行,lazarillo_tormes_ch03_011,my master,1,1,1,1,came to this city because I expected to find a good appointment,"silent, as it might touch my honour.
+
+“I came to this city because I expected to find a good appointment, but things have not turned out as I thought. Canons and other Churchmen",来城谋职写的是期望，没有对应已实施的求职动作。
+N0503,待判保留,背景,lazarillo_tormes_ch07_001,Lazaro de Tormes,1,5、6,1,5、6,"have charge of the inspection of wine that is sold in this city → accompany those who are condemned for default, and to cry out their transgressions","My duty is to have charge of the inspection of wine that is sold in this city, as well at public sales as elsewhere, also to accompany those who are condemned for default, and to cry out their transgressions",段落列举任职后的两项职责，未写某次验酒、押送，也没有交代按此顺序执行。
+N0504,待判保留,出行,lucretia_borgia_ch22_001,the bridal escort,14,1,14,1,rode noisily forth upon their journey,"wedding cavalcade, led by a worldly cardinal, rode noisily forth upon their journey. In our time such an aggregation might easily be mistaken for a troop",婚礼队伍参与正式出行仪式，可概括为参加婚礼巡行。
+N0505,待判保留,出行,lucretia_borgia_ch22_005,Lucretia,7,3,7,3,left her palace,Lucretia to the Vatican. When Alfonso's bride left her palace she was accompanied by her entire court and fifty maids of honor. She,离宫发生于婚礼仪仗活动中，单独写离宫会掩盖仪式。
+N0506,待判保留,出行,lucretia_borgia_ch22_006,Lucretia,1,1,1,1,left her palace,Lucretia to the Vatican. When Alfonso's bride left her palace she was accompanied by her entire court and fifty maids of honor. She,离宫发生于婚礼仪仗活动中，单独写离宫会掩盖仪式。
+N0507,待判保留,背景,lucretia_borgia_ch23_001,Lucretia,1,1,1,1,decided to rest a day in Spoleto,the illustrious Duchess and her ladies were so fatigued that she decided to rest a day in Spoleto and another in Foligno.,语句报告休整决定，信中又回顾了已经过的站点，需要核实停留是否兑现。
+N0508,待判保留,出行,lucretia_borgia_ch24_001,Lucretia,1,5,1,5,"set out over the bridge, crossing the branch of the Po","daughter-in-law to the city. The cavalcade set out over the bridge, crossing the branch of the Po, to pass through the gate of Castle Tedaldo, a fortress no longer in",横过桥和波河分支属于正式入城行列的一段。
+N0509,待判保留,出行,lucretia_borgia_ch24_001,Ercole,3,6,3,5,"set out over the bridge, crossing the branch of the Po","daughter-in-law to the city. The cavalcade set out over the bridge, crossing the branch of the Po, to pass through the gate of Castle Tedaldo, a fortress no longer in",横过桥和波河分支属于正式入城行列的一段。
+N0510,待判保留,连续动作,romance_of_leonardo_ch146_001,Leonardo,3,7、8、9,3,7、8、9,employ himself by scientific study → drawing a caricature → Try reading,"He tried to employ himself by scientific study, by drawing a caricature, by reading; but everything fell from his hands.",同一时段列举了几种排遣方式，并且都未能坚持。现标前三项没有完整保留尝试的语气。
+N0511,待判保留,出行,mary_rowlandson_ch01_004,I,1,4,1,3,Rode behind a man holding my baby,"got up upon a horse, and they set me up behind him, with my poor sick babe in my lap. A very wearisome and tedious day I had of it; what with",叙述者被扶上马，怀里有生病孩子。单独列的是骑乘，需辨别照护。
+N0512,待判保留,背景,mary_rowlandson_ch01_004,I,1,6,1,5,remembered how careless I had been of God's holy time; how many Sabbaths I had lost and misspent,I then remembered how careless I had been of God's holy time; how many Sabbaths I had lost and misspent,写安息日想起往事的内心反省，未见这句话本身指向具体祈祷或交谈。
+N0513,待判保留,背景,mary_rowlandson_ch01_005,I,1,2,1,2,remembered how careless I had been of God's holy time; how many Sabbaths I had lost and misspent,I then remembered how careless I had been of God's holy time; how many Sabbaths I had lost and misspent,写安息日想起往事的内心反省，未见这句话本身指向具体祈祷或交谈。
+N0514,待判保留,背景,mary_rowlandson_ch01_009,I,1,4,1,4,thought to count the number of them,"I thought to count the number of them, but they were so many, and being somewhat in motion, it was beyond my skill.",只明确想到计数和难以完成，可能有过目测尝试。
+N0515,待判保留,出行,mary_rowlandson_ch01_009,the English army,5,1,5,1,following them,"was the English army, it being near and following them. For they went as if they had gone for their lives, for some considerable",军队跟随可能是追击任务，原句有推测色彩。
+N0516,待判保留,出行,mary_rowlandson_ch01_012,the travelling party,3,1,3,1,"ran one way, and some another","farther northward. Some of the Indians ran one way, and some another. The cause of this rout was, as I thought, their espying some English",四散奔跑可能是躲避侦察兵，叙述者明言原因是其揣测。
+N0517,待判保留,出行,mary_rowlandson_ch01_014,I,1,9,1,9,"lost myself, traveling over hills and through swamps, and could not find the way to him","bade me go, and away I went; but quickly lost myself, traveling over hills and through swamps, and could not find the way to him. And I cannot but admire at the wonderful power and goodness of God",意图寻找特定人物，迷路为行程中的情形。
+N0518,待判保留,出行,mary_rowlandson_ch01_019,John's master's daughter,9,2,9,2,Accompanied me to John,"and wicked men"" (2 Thessalonians 3.2). For her satisfaction I went along with her, and brought her to him; but before I got home again it was noised",她主动询问下落后被领去核实，同行有查找目的。
+N0519,待判保留,出行,mary_rowlandson_ch01_024,I,1,6,1,6,"went into another wigwam, where they were boiling corn and beans","that owned her would not suffer it. Then I went into another wigwam, where they were boiling corn and beans, which was a lovely sight to see, but I could not get a taste thereof. Then I went to",进另一间棚屋后实际看见煮玉米和豆子，当前只提他人的动作。
+N0520,待判保留,出行,mary_rowlandson_ch01_031,the English army,6,2,6,2,leave their pursuit and return homeward,"should want provision, and be forced to leave their pursuit and return homeward; and the very next week the enemy came upon our town, like bears bereft",停止追击可有军事意义，返程本身没有独立任务。
+N0521,待判保留,出行,mary_rowlandson_ch01_036,my husband,2,5,2,5,"removed from Mr. Shepard's, those cordial friends, and went to Boston","in Boston hired an house for us. Then we removed from Mr. Shepard's, those cordial friends, and went to Boston, where we continued about three-quarters of a year. Still the Lord",迁居伴随在波士顿居住约九个月，需与普通旅程区别。
+N0522,待判保留,出行,mary_rowlandson_ch01_036,Our son,3,2,3,2,"removed from Mr. Shepard's, those cordial friends, and went to Boston","in Boston hired an house for us. Then we removed from Mr. Shepard's, those cordial friends, and went to Boston, where we continued about three-quarters of a year. Still the Lord",迁居伴随在波士顿居住约九个月，需与普通旅程区别。
+N0523,待判保留,出行,mary_rowlandson_ch01_036,our daughter,8,7,8,6,"removed from Mr. Shepard's, those cordial friends, and went to Boston","in Boston hired an house for us. Then we removed from Mr. Shepard's, those cordial friends, and went to Boston, where we continued about three-quarters of a year. Still the Lord",迁居伴随在波士顿居住约九个月，需与普通旅程区别。
+N0524,待判保留,背景,mary_rowlandson_ch01_037,I,1,2,1,2,"remember in the night season, how the other day I was in the midst of thousands of enemies, and nothing but death before me","I remember in the night season, how the other day I was in the midst of thousands of enemies, and nothing but death before me.",夜间想起过去的危险，属于回忆内容，未见对外行为。
+N0525,待判保留,出行,SC_014,I,1,2,1,2,Stopped at the inn,"destroyed every other.
+
+It was intolerable, and entered with us into the inn, which was in other
+respects a charming retreat.
+
+Whilst supper was",旅店提供晚餐及停宿，停靠表述过于笼统。
+N0526,待判保留,出行,SC_069,I,1,3,1,3,Stopped at several inns,"the French.
+
+This was a comfortable inn, as were several others I stopped at; but the
+heavy sandy roads were very fatiguing, after the fine ones",概述多处旅店停留，未列各处任务。
+N0527,待判保留,出行,SC_071,I,1,4,1,4,Stopped while horses were harnessed or fed,"improvement of the
+world.
+
+The farmhouses, likewise, with the huge stables, into which we drove
+whilst the horses were putting to or baiting, were very clean and
+commodious. The rooms, with a door into this hall",车辆入马厩时马匹喂食或套车，乘客实际观察到场地状况。
+N0528,待判保留,出行,benjamin_franklin_ch01_003,Benjamin,4,2,4,2,came over to my father in Boston,"remember him well, for when I was a boy he came over to my father in Boston, and lived in the house with us some years. He lived to a great age",家庭迁居或返回创业，可区别于单纯转场。
+N0529,待判保留,出行,benjamin_franklin_ch01_003,Josiah,8,1,8,1,carried his wife with three children into New England,"Josiah, my father, married young, and carried his wife with three children into New England, about 1682. The conventicles having been forbidden by law, and frequently",家庭迁居或返回创业，可区别于单纯转场。
+N0530,待判保留,出行,benjamin_franklin_ch01_004,Josiah,3,1,3,1,carried his wife with three children into New England,"Josiah, my father, married young, and carried his wife with three children into New England, about 1682. The conventicles having been forbidden by law, and frequently",家庭迁居或返回创业，可区别于单纯转场。
+N0531,待判保留,出行,benjamin_franklin_ch02_001,James,2,1,2,1,returned from England with a press and letters to set up his business in Boston,"that profession. In 1717 my brother James returned from England with a press and letters to set up his business in Boston. I liked it much better than that of my father, but still had a hankering",家庭迁居或返回创业，可区别于单纯转场。
+N0532,待判保留,出行,benjamin_franklin_ch03_002,I,1,11,1,11,row'd all the way,"with several people in her. They took me in, and, as there was no wind, we row'd all the way; and about midnight, not having yet seen the city, some of the company",船因无风而划桨前行，有参加船只操纵与单纯行进两种可能。
+N0533,待判保留,出行,benjamin_franklin_ch03_003,I,1,3,1,3,row'd all the way,"with several people in her. They took me in, and, as there was no wind, we row'd all the way; and about midnight, not having yet seen the city, some of the company",船因无风而划桨前行，有参加船只操纵与单纯行进两种可能。
+N0534,待判保留,出行,benjamin_franklin_ch06_001,I,1,4,1,4,take up with a berth in the steerage,"cabin; so that Ralph and I were forced to take up with a berth in the steerage, and none on board knowing us, were considered as ordinary persons",船上被安排统舱铺位，有住宿分配和乘船位置两种解读。
+N0535,待判保留,出行,benjamin_franklin_ch06_001,Ralph,5,1,5,1,take up with a berth in the steerage,"cabin; so that Ralph and I were forced to take up with a berth in the steerage, and none on board knowing us, were considered as ordinary persons",船上被安排统舱铺位，有住宿分配和乘船位置两种解读。
+N0536,待判保留,连续动作,benjamin_franklin_ch06_003,I,1,7、8,1,7、8,wrote a little metaphysical piece → printed a small number,"to me well founded, I wrote a little metaphysical piece in which I made remarks on them. It was entitled ""A Dissertation on Liberty and Necessity, Pleasure and Pain."" I inscribed it to my friend Ralph; I printed a small number.",同一篇作品，未明示印制与写作是否紧接。
+N0537,待判保留,背景,benjamin_franklin_ch06_003,I,1,11,1,11,"take, read, and return any of his books","we agreed that, on certain reasonable terms, which I have now forgotten, I might take, read, and return any of his books. This I esteem'd a great advantage, and I made as much use of it as I could",第二个节点直接摘出借阅许可中的动作。后句只笼统说明常用这项便利，不能单凭许可断定一次具体借阅。
+N0538,待判保留,背景,benjamin_franklin_ch06_004,Franklin,1,3,1,3,"take, read, and return any of his books","we agreed that, on certain reasonable terms, which I have now forgotten, I might take, read, and return any of his books. This I esteem'd a great advantage, and I made as much use of it as I could",第二个节点直接摘出借阅许可中的动作。后句只笼统说明常用这项便利，不能单凭许可断定一次具体借阅。
+N0539,待判保留,背景,benjamin_franklin_ch07_002,George Webb,5,1、2、3,5,1、2、3,"performing his part, when they exhibited plays → written some pieces in prose and verse → Studied at Oxford","performing his part, when they exhibited plays; belong'd to the Witty Club there, and had written some pieces in prose and verse, which were printed in the Gloucester newspapers; thence he was sent to Oxford; where he continued about a year",这里概括青年时期演出、写作及牛津求学的履历，未给出某场戏、某篇作品或一堂课。
+N0540,待判保留,背景,benjamin_franklin_ch07_002,George Webb,5,7,5,7,a crimp's bill was put into his hand,"a crimp's bill was put into his hand, offering immediate entertainment and encouragement",本人是传单受领者，后续前去签约才有本人明确动作。
+N0541,待判保留,背景,benjamin_franklin_ch07_003,he,2,1,2,1,a crimp's bill was put into his hand,"a crimp's bill was put into his hand, offering immediate entertainment and encouragement",本人是传单受领者，后续前去签约才有本人明确动作。
+N0542,待判保留,背景,benjamin_franklin_ch07_005,Isaac Decow,3,1、2、3,3,1、2、3,wheeling clay for brick-makers → learned to write → carri'd the chain for surveyors,"he began for himself, when young, by wheeling clay for brick-makers, learned to write after he was of age, carri'd the chain for surveyors, who taught him surveying",引言概括数段生计与学习经历，工作动作虽具体，却未交代某次推土、测量的实际场景。
+N0543,待判保留,出行,benjamin_franklin_ch07_007,Thomas Godfrey,4,1,4,1,left us,"disturbance of all conversation. He soon left us.
+
+Nicholas Scull, a surveyor, afterwards surveyor-general, who lov",离开社团和离开地点语义有别。
+N0544,待判保留,背景,benjamin_franklin_ch08_007,my wife,2,5,2,5,thought _her_ husband deserv'd a silver spoon and China bowl,"for which she had no other excuse or apology to make, but that she thought _her_ husband deserv'd a silver spoon and China bowl",标签只截取了妻子觉得丈夫应得银匙瓷碗的想法，前文也可能是在转述她的解释。
+N0545,待判保留,背景,benjamin_franklin_ch10_006,I,1,4,1,4,sending him a few years to school,"This I accordingly perform'd, sending him a few years to school before I took him into the office",这里既可能指落实入学安排，也可能仅是对侄子求学数年的总结。
+N0546,待判保留,出行,benjamin_franklin_ch12_004,William Penn,7,1,7,1,retire into the cabin,"expect their assistance, and they might retire into the cabin, which they did, except James Logan, who chose to stay upon deck, and",转入船舱有回避战斗的背景。
+N0547,待判保留,背景,CE_001,I,1,1,1,1,spent about a month of fine days,"a pleasant highland valley
+fifteen miles from Le Puy, I spent about a month of fine days",开篇交代居住时段，未点明一次具体活动。
+N0548,待判保留,连续动作,CE_042,I,1,3、4,1,3、4,"replied with inarticulate but
+cheerful sounds → Answered the man's questions about sleeping outside, dinner and destination","They unintelligibly hailed me, and I replied with inarticulate but
+cheerful sounds, and hurried forward to get into my gaiters.
+
+The pair, who seemed to be father and son, came slowly up to the plateau,
+and stood close beside me for some time in silence.  The bed was open,
+and I saw with regret my revolver lying patently disclosed on the blue
+wool.  At last, after they had looked me all over, and the silence had
+grown laughably embarrassing, the man demanded in what seemed unfriendly
+tones:
+
+'You have slept here?'
+
+'Yes,' said I.",先隔空招呼再近前提问，仍是同一场相遇，但中间明写有沉默。
+N0549,待判保留,出行,CE_056,I,1,3,1,2,Made the previous day's march up St. Pierre,"be off by the diligence that afternoon.  Our yesterday's
+march, with the testimony of the driver who had pursued us up the long
+hill of St. Pierre, spread a favourable notion of my donkey",回忆前一日上坡行程，未说明有无独立登山目的。
+N0550,待判保留,连续动作,CE_056,I,1,6、7,1,5、6,"had an offer of twenty-five francs → sold her, saddle and all, for five-
+and-thirty","Before ten I had an offer of twenty-five francs; and before
+noon, after a desperate engagement, I sold her, saddle and all, for five-
+and-thirty.",先得报价后议价卖出同一头驴，但有多名潜在买家，未必是同一笔议价。
+N0551,待判保留,出行,DM_019,Daisy,1,6,1,6,"passing through it upon
+his arm","extremely pretty young foreign lady who was passing through it upon
+his arm; and he wondered what on earth had been in Daisy’s mind when
+she proposed",在旁观者视角下挽臂经过，未见另起任务。
+N0552,待判保留,出行,DM_028,Daisy Miller,4,2,4,2,gone out somewhere with Mr. Giovanelli,"receiving him in Daisy’s absence.
+
+“She’s gone out somewhere with Mr. Giovanelli,” said Mrs. Miller. “She’s
+always going round with Mr. Giovanelli.",同行外出地点未明，可能在叙述社交约会。
+N0553,待判保留,出行,IV_003,I,1,1,1,1,"met or overtook a long
+string of boats","was busy enough.  Every now and then we met or overtook a long
+string of boats, with great green tillers; high sterns with a window on
+either side",途经船队时有外观描写，可能为观察。
+N0554,待判保留,出行,IV_010,the driver of the hotel omnibus,2,1,2,1,drive to the station,"world before he went into
+the grave!  ‘Here I am,’ said he.  ‘I drive to the station.  Well.  And
+then I drive back again to the hotel.  And so on every",司机讲述每天酒店与车站间反复往返的职业常态。
+N0555,待判保留,出行,IV_010,the driver of the hotel omnibus,2,2,2,2,drive back again to the hotel,"I am,’ said he.  ‘I drive to the station.  Well.  And
+then I drive back again to the hotel.  And so on every day and all the
+week round.  My God, is that life",司机讲述每天酒店与车站间反复往返的职业常态。
+N0556,待判保留,出行,IV_012,a little girl,3,1,3,1,ran along beside us,"some children on the tow-path, with whom the _Cigarette_ fell into a
+chaffing talk as they ran along beside us.  It was in vain that I warned
+him.  In vain I told him, in English",孩子们边跑边与同行者交谈，是否能把这名女孩单独归入说话者需核实。
+N0557,待判保留,出行,IV_013,I,1,2,1,2,Returned to start out as the children asked for a sail,"deafening us
+for the last hundred yards with petitions for a sail; ay, and they
+deafened us to the same tune next morning when we came to start; but
+then, when the canoes were lying empty, there was no word of any",次日回来启程时孩子们请求搭船，行动主体有别。
+N0558,待判保留,出行,IV_025,I,1,2,1,1,launched from a little lawn opposite a mill,"the weather.  And when, at Vadencourt, we
+launched from a little lawn opposite a mill, the sun broke forth and set
+all the leaves shining in the valley of",launch 可指操作放船，也可仅是从此处出发。
+N0559,待判保留,出行,IV_025,my companion,2,2,2,1,launched from a little lawn opposite a mill,"the weather.  And when, at Vadencourt, we
+launched from a little lawn opposite a mill, the sun broke forth and set
+all the leaves shining in the valley of",launch 可指操作放船，也可仅是从此处出发。
+N0560,待判保留,背景,IV_032,Gaston Lafenestre,5,1,5,1,gathered mushrooms,where he gathered mushrooms in his hardy and penurious youth.,追忆逝者青年时在林边采蘑菇，这是一段生平回忆，也有明确劳动对象。
+N0561,待判保留,背景,IV_033,Henri,1,1,1,1,"worked himself in
+a factory during the day","not properly the landlord, since he worked himself in
+a factory during the day, and came to his own house at evening as a
+guest",用于解释他的职业和日常作息，只说白天在工厂工作，具体任务不明。
+N0562,待判保留,出行,IV_044,I,1,3,1,3,Paddled easily below the confluence with the Aisne,"idleness became the order of the
+day, and mere straightforward dipping of the paddle, now on this side,
+now on that, without intelligence or effort.  Truly we were coming into
+halcyon weather",顺水轻松划行既可能是游船活动，也可能只是分段路况。
+N0563,待判保留,出行,IV_044,the _Cigarette_,2,3,2,3,Paddled easily below the confluence with the Aisne,"idleness became the order of the
+day, and mere straightforward dipping of the paddle, now on this side,
+now on that, without intelligence or effort.  Truly we were coming into
+halcyon weather",顺水轻松划行既可能是游船活动，也可能只是分段路况。
+N0564,待判保留,出行,IV_047,I,1,4,1,4,paddling down the Oise,"never
+had it to the same degree as when paddling down the Oise.  It was the
+apotheosis of stupidity.
+
+We ceased reading entirely.",沿瓦兹河划船为全程背景，也可能是整项划船旅行。
+N0565,待判保留,出行,IV_047,the other canoeist,2,4,2,4,paddling down the Oise,"never
+had it to the same degree as when paddling down the Oise.  It was the
+apotheosis of stupidity.
+
+We ceased reading entirely.",沿瓦兹河划船为全程背景，也可能是整项划船旅行。
+N0566,待判保留,背景,RM_007,I,1,3,1,3,dreamt of bears,"I dreamt of bears so vividly that I woke with a furry death hug at my
+throat, but feeling quite refreshed.",梦中出现熊，确有睡眠和醒来的证据。
+N0567,待判保留,出行,RM_008,I,1,4,1,4,came upon the Donner Lake,"rising
+out of it.  I hurried along, and came upon the Donner Lake quite
+suddenly, to be completely smitten by its beauty.  It is only about
+three miles long by one and",摘录只写来到湖边，后文写到欣赏湖景。
+N0568,待判保留,出行,RM_010,I,1,4,1,4,"stopped twice at solitary, glaring frame houses","cloudless sky over solitary
+glaring plains, and stopped twice at solitary, glaring frame houses,
+where coarse, greasy meals, infested by lazy flies, were provided at a
+dollar per head.  By evening",两处房屋提供收费餐食，但未明确本人的用餐。
+N0569,待判保留,出行,RM_015,I. L. B.,1,1,1,1,"met three wagons with
+white tilts","Now and then horsemen passed us, and we met three wagons with
+white tilts.  Except where the prairie dogs have honeycombed the
+ground, you can",途中遇见三辆车，可能为观察，也可能仅为路况。
+N0570,待判保留,出行,RM_016,a profoundly melancholy young man,3,1,3,1,driving hither and thither for about twenty miles,"became more melancholy and lost his way,
+driving hither and thither for about twenty miles till we came upon an
+old trail which eventually brought us to a fertile",赶车人有载客职责，走错约二十英里只描述行程。
+N0571,待判保留,出行,RM_017,The driver,2,1,2,1,"driving for nine hours,
+and traveling at the least forty-five miles","solitude was becoming somber, when, after driving for nine hours,
+and traveling at the least forty-five miles, without any sign of
+fatigue on the part of the broncos, we came to a stream, by the",只写驾驶九小时、至少四十五英里，但此人为有载客任务的司机。
+N0572,待判保留,出行,RM_023,Mrs. C.,2,3,2,3,went home to the cows,"C. stayed an hour and a half, and then went home to the cows, when
+we launched upon a sea of congenial talk.  They said they had",回家与牛相关，原句没明确写喂养、挤奶等。
+N0573,待判保留,出行,RM_026,I,1,3,1,2,had an ascent of four hours through a ravine,"through
+which his toes protruded.
+
+We had an ascent of four hours through a ravine which gradually opened
+out upon this beautiful ""park,"" but we rode through it for some miles
+before the view burst upon us.  The vastness",四小时上坡在骑行抵达公园途中，可能是整段路程耗时。
+N0574,待判保留,出行,RM_026,Chalmers,2,3,2,2,had an ascent of four hours through a ravine,"through
+which his toes protruded.
+
+We had an ascent of four hours through a ravine which gradually opened
+out upon this beautiful ""park,"" but we rode through it for some miles
+before the view burst upon us.  The vastness",四小时上坡在骑行抵达公园途中，可能是整段路程耗时。
+N0575,待判保留,出行,RM_026,Chalmers' wife,3,2,3,1,had an ascent of four hours through a ravine,"through
+which his toes protruded.
+
+We had an ascent of four hours through a ravine which gradually opened
+out upon this beautiful ""park,"" but we rode through it for some miles
+before the view burst upon us.  The vastness",四小时上坡在骑行抵达公园途中，可能是整段路程耗时。
+N0576,待判保留,出行,RM_032,I,1,4,1,3,came upon dust-colored frame houses,"as uninviting as Fort Collins.
+We first came upon dust-colored frame houses set down at intervals on
+the dusty buff plain, each with its dusty wheat or barley field
+adjacent, the crop, not",既可指来到建筑前，也可视为观察沿途房屋。
+N0577,待判保留,出行,RM_032,Dr. H.,2,4,2,3,came upon dust-colored frame houses,"as uninviting as Fort Collins.
+We first came upon dust-colored frame houses set down at intervals on
+the dusty buff plain, each with its dusty wheat or barley field
+adjacent, the crop, not",既可指来到建筑前，也可视为观察沿途房屋。
+N0578,待判保留,出行,RM_035,a town-bred youth,2,1,2,1,Ascended with the narrator to the narrow rock passage,"sensation of loneliness more
+singular.  A tremendous ascent among rocks and pines to a height of
+9,000 feet brought us to a passage seven feet wide through",上升至九千英尺的岩口可能是骑游中途地标。
+N0579,待判保留,出行,RM_046,I,1,1,1,1,ride on a Mexican saddle,"mainly out of doors and on
+horseback, wear my half-threadbare Hawaiian dress, sleep sometimes
+under the stars on a bed of pine boughs, ride on a Mexican saddle, and
+hear once more the low music of my Mexican spurs.  ""There's a",座鞍类型和日常骑行方式背景，未确定一次具体骑游。
+N0580,待判保留,连续动作,RM_057,I,1,9、10,1,9、10,"got a herd of over a
+hundred out of a canyon by myself → gather them all on the other side","I got a herd of over a
+hundred out of a canyon by myself, and drove them down to the river
+with the aid of one badly-broken dog, which gave me more trouble than
+the cattle.  The getting over was most troublesome; a few took to the
+water readily and went across, but others smelt it, and then, doubling
+back, ran in various directions; while some attacked the dog as he was
+swimming, and others, after crossing, headed back in search of some
+favorite companions which had been left behind, and one specially
+vicious cow attacked my horse over and over again.  It took an hour and
+a half of time and much patience to gather them all on the other side.",赶到河边并在对岸重新聚拢是一次驱赶的连续阶段，但渡河困难且后段单列用时。
+N0581,待判保留,出行,RM_060,I,1,5,1,4,"finding Longmount
+in the dark","featureless prairies, when we had some trouble in finding Longmount
+in the dark.  A hospitable welcome awaited me at this inn, and an
+English friend",天黑找 Longmount 有寻路意味，但也可能仅为路况描述。
+N0582,待判保留,出行,RM_060,"the musical
+young French Canadian",2,5,2,4,"finding Longmount
+in the dark","featureless prairies, when we had some trouble in finding Longmount
+in the dark.  A hospitable welcome awaited me at this inn, and an
+English friend",天黑找 Longmount 有寻路意味，但也可能仅为路况描述。
+N0583,待判保留,出行,RM_063,the settler bound for Denver,8,1,8,1,Left his snowbound wagon,"his way to Denver, came in his wagon having been
+snow blocked two miles off, where he had been obliged to leave it and
+bring his horses on here.  The ""Grey Mare"" had a stentorian voice",车被雪困而弃置，随后带马继续走。
+N0584,待判保留,出行,RM_066,I,2,4,2,4,broke my own way for two miles,"boots, and I set
+out tolerably early, and broke my own way for two miles.  Then a single
+wagon had passed, making a legible track for thirty",雪中自行开路可能是专门开辟道路，也可能只指艰难赶路。
+N0585,待判保留,出行,RM_066,I,2,5,2,5,"made
+the long ascent of the Arkansas Divide","sky was absolutely cloudless, and as I made
+the long ascent of the Arkansas Divide, the mountains, gashed by deep
+canyons, came sweeping down to the valley",翻越分水岭可指骑行途中上坡，亦可能是登山。
+N0586,待判保留,出行,RM_067,I,1,12,1,10,"came upon
+what I knew must be Glen Eyrie","colors, and turning through a gate of rock, came upon
+what I knew must be Glen Eyrie, as wild and romantic a glen as
+imagination ever pictured.",既写辨认出 Glen Eyrie，也写到达此处。
+N0587,待判保留,出行,RM_068,the bereaved brother,5,1,5,1,"passed in and out
+occasionally, or leaned on the chimney piece","sick-looking young man much resembling him passed in and out
+occasionally, or leaned on the chimney piece in an attitude of extreme
+dejection.  Soon the door was half-closed",来回走动和倚靠壁炉描写人物在场状态。
+N0588,待判保留,出行,RM_068,children,10,1,9,1,running in and out,"of THAT room was open, and children were
+running in and out, and the landlady, who was sweeping there, called
+cheerily to me to",儿童在房间跑进跑出，没有说明是在玩耍还是路过。
+N0589,待判保留,出行,RM_070,I,1,1,1,1,"passed into the valley, called fantastically, Garden
+of the Gods","Then through a gate of
+huge red rocks, we passed into the valley, called fantastically, Garden
+of the Gods, in which, were I a divinity, I certainly would not choose
+to dwell",行至名胜山谷，有游览可能但活动名仅写进入。
+N0590,待判保留,出行,RM_070,I,1,2,1,2,left my friends with regret,"which the
+Fountain River rushed, and there I left my friends with regret, and
+rode into this chill and solemn gorge, from which the mountains",与友人分开可以是告别，也可能只为分道行走。
+N0591,待判保留,出行,RM_070,my friends,2,1,2,1,"passed into the valley, called fantastically, Garden
+of the Gods","Then through a gate of
+huge red rocks, we passed into the valley, called fantastically, Garden
+of the Gods, in which, were I a divinity, I certainly would not choose
+to dwell",行至名胜山谷，有游览可能但活动名仅写进入。
+N0592,待判保留,出行,RM_070,my friends,2,2,2,2,Parted from me,"passed into a ravine, down which the
+Fountain River rushed, and there I left my friends with regret, and
+rode into this chill and solemn gorge, from which the mountains,",与友人分开可以是告别，也可能只为分道行走。
+N0593,待判保留,出行,RM_071,I,1,2,1,2,Ascended the narrow canyon beside the roaring Fountain,"ever! the road being blasted out of the red rock which often
+overhung it, the canyon only from fifteen to twenty feet wide, the
+thunder of the Fountain, which is crossed eight times, nearly
+deafening.  Sometimes the",沿路在狭谷上行，没有直接写攀登目标。
+N0594,待判保留,出行,RM_072,I,1,4,1,4,came upon wild pine forests,"believed that I had lost the
+road, for I came upon wild pine forests, with huge masses of rock from
+100 to 700 feet high, cast here and",怀疑迷路时见到松林和巨石，既可能是地标也有观察成分。
+N0595,待判保留,出行,RM_073,I. L. B.,1,4,1,4,rode through lawnlike upland parks,"higher into the mountains.  That
+afternoon I rode through lawnlike upland parks, with the great snow
+mass of Pike's Peak behind, and in front mountains bathed in rich
+atmospheric coloring of blue and",骑马穿过高地，紧接沿途风光描写。
+N0596,待判保留,出行,RM_083,Evans,2,1,2,1,arrived from Estes Park with three elk,"about my safety, and Evans
+almost at once arrived from Estes Park with three elk, one grizzly, and
+one bighorn in his wagon.  Regarding a place and",带着猎物抵达，不能仅由车上物品推出狩猎或交付。
+N0597,待判保留,出行,RM_085,I,1,5,1,4,"took a superb team of
+six horses","the summer, but deserted now, where we took a superb team of
+six horses, with which we attained a height of 10,000 feet, and then a
+descent",途中换用六匹马的车队，未写乘客另做什么。
+N0598,待判保留,出行,RM_085,the other passengers,3,3,3,2,"took a superb team of
+six horses","the summer, but deserted now, where we took a superb team of
+six horses, with which we attained a height of 10,000 feet, and then a
+descent",途中换用六匹马的车队，未写乘客另做什么。
+N0599,待判保留,出行,RM_085,the driver,4,2,4,2,Changed to a team of six horses,"mountain
+resort in the summer, but deserted now, where we took a superb team of
+six horses, with which we attained a height of 10,000 feet, and then a
+descent",换用六马车队对司机可能为工作操作，亦可仅指乘车变化。
+N0600,待判保留,出行,RM_086,I,1,3,1,2,went up a steep track by Clear Creek,"awfulness and hugeness of the
+scenery.  I went up a steep track by Clear Creek, then a succession of
+frozen waterfalls in a widened and then narrowed",上坡沿途观景具有骑游性质，单独山路段不必另拆。
+N0601,待判保留,出行,RM_088,I,1,5,1,5,"struck across the prairie for it, and then found the
+Boulder track","was Bear Canyon, quite
+near Boulder, I struck across the prairie for it, and then found the
+Boulder track.  ""The best-laid schemes of men and mice gang aft agley,""
+and my exploits",以峡谷为参照辨路，可能保留寻路任务。
+N0602,待判保留,出行,RM_089,I,1,1,1,1,Rode the mountain route on a previous occasion,"then brilliant.  I had not realized the
+magnificence of that ride when I took it before, but the pony was
+tired, and I could not hurry her, and the distance",回忆之前一次骑马，未见该次活动的独立任务。
+N0603,待判保留,背景,RM_090,I,1,8,1,7,Stayed under the agreed arrangements,"Our
+arrangements, which we supposed would last only two or three days,
+extended over nearly a month",共住近一个月描述生活安排的跨度。三条人物链各追加了一条月度停留。
+N0604,待判保留,出行,RM_090,Jim's companion,4,1,4,1,Accompanied Jim and the fur-laden horse on the trail,"desperado was heartily glad to see me, and
+sending the man and fur-laden horse on to his cabin, he turned with me
+to Evans's; and as the cold was very severe, and",同行人受托带载毛皮的马去小屋，同行可能有运输任务。
+N0605,待判保留,背景,RM_090,Mr. Kavan,8,5,5,5,Shared the cabin with the visitor and Buchan,"Our
+arrangements, which we supposed would last only two or three days,
+extended over nearly a month",共住近一个月描述生活安排的跨度。三条人物链各追加了一条月度停留。
+N0606,待判保留,背景,RM_090,Mr. Buchan,9,5,6,5,Shared the cabin with the visitor and Kavan,"Our
+arrangements, which we supposed would last only two or three days,
+extended over nearly a month",共住近一个月描述生活安排的跨度。三条人物链各追加了一条月度停留。
+N0607,待判保留,出行,RM_096,I,1,4,1,4,"walked
+across the river on a very passable ice bridge","snow balled so badly that I went out and walked
+across the river on a very passable ice bridge, and got some new views
+of the unique grandeur of this place.
+
+Our evenings are social and pleasant",跨河是走法，紧接着明说看到了新的景色。
+N0608,待判保留,出行,RM_099,I,1,4,1,4,rode the seven miles to the scene of yesterday's disaster,"Lyman, and I, with the two wagon
+horses, rode the seven miles to the scene of yesterday's disaster in a
+perfect gale of wind.  I felt like a servant going out for a day",赴事故现场后可见货车遇险情况，需核对本人参与了哪些事项。
+N0609,待判保留,出行,RM_102,I,1,2,1,2,riding to the base of Long's Peak,"Yesterday I was
+alone all day, and after riding to the base of Long's Peak, made two
+roly-poly puddings for supper, having nothing else.  The",只写骑到山脚，可能是个人骑游。
+N0610,待判保留,出行,RM_107,Dr. Hughes,2,2,2,2,"rode the first
+two miles with me","start again till one, and the two gentlemen rode the first
+two miles with me.  On that track, the Little Thompson, there a full
+stream, has to be",同行两英里可能是正式送行，也可能只指同路。
+N0611,待判保留,出行,RM_107,a gentleman who was staying there,3,2,3,2,"rode the first
+two miles with me","start again till one, and the two gentlemen rode the first
+two miles with me.  On that track, the Little Thompson, there a full
+stream, has to be",同行两英里可能是正式送行，也可能只指同路。
+N0612,待判保留,出行,SS_002,I,1,3,1,3,mounted the hill along a wooden footway,"ungainly chorus.
+
+Early the next morning we mounted the hill along a wooden footway,
+bridging one marish spot after another.  Here and there, as we ascended,
+we passed a house embowered in white roses.  More of the bay became
+apparent, and soon the blue peak of Tamalpais",木栈道上坡有沿途观景内容，未必以爬山为目的。
+N0613,待判保留,出行,SS_005,Our driver,2,1,2,1,drove off from the Springs Hotel,"CHAPTER II—THE PETRIFIED FOREST
+
+
+WE drove off from the Springs Hotel about three in the afternoon.  The
+sun warmed me to the heart.  A broad",从旅馆驾车离开，司机的载客服务需要与出发动作区分。
+N0614,待判保留,背景,SS_009,Mr. Schram,4,2,4,2,"continued
+for long to tramp the valley with his razor","continued
+for long to tramp the valley with his razor.",概述长年走乡行理发的生计，未写一次具体服务。
+N0615,待判保留,出行,SS_011,the Scot from the hills,3,1,3,1,"come down a long way from the hills
+to market","my
+cottage.  It was a Scotchman who had come down a long way from the hills
+to market.  He had heard there was a countryman in Calistoga, and came
+round",从山地来赶集有目的，但没明确是否实际购物或销售。
+N0616,待判保留,出行,SS_028,my wife,6,2,6,2,go instead of him,"Something was
+once wanted from the crazy platform over the shaft, and he at once
+refused to venture there—“did not like,” as he said, “foolen’ round them
+kind o’ places,” and let my wife go instead of him, looking on with a
+grin.  Vanity, where it rules, is usually more heroic",原文是替人去危险平台取所需物品，具体是否执行有歧义。
+N0617,待判保留,出行,SS_031,I,1,3,1,3,"gone abroad in the early morning, coughing and sneezing","from below; at Calistoga I had risen
+and gone abroad in the early morning, coughing and sneezing, under
+fathoms on fathoms of gray sea vapour, like a cloudy sky—a dull",此前清早出门时咳嗽打喷嚏，用于说明天气。
+N0618,待判保留,出行,SS_040,Mr. Stevens,1,1,1,1,come to dwell in Silverado,"greatly shaken.  For it chanced
+that I had come to dwell in Silverado at a critical hour; great events in
+its history were about to happen",入住与单纯到达语义不同，但这里是故事时间背景。
+N0619,待判保留,背景,SS_042,I,3,3,2,3,"wished to know why
+Ronalds had come","I wished to know why
+Ronalds had come; how he had found his way without Rufe; and why, being
+on the spot, he had not refreshed his title.",只写想弄清的疑问，未表明这句话本身是实际发问。
+N0620,待判保留,连续动作,cranford_ch13_002,Miss Matty,1,2、3,1,2、3,Discuss the breakfast letters and shareholder meeting → Discuss when to go and see the fashions,"He objected very much to Deborah’s buying any, I believe. But she was quite the woman of business, and always judged for herself; and here, you see, they have paid eight per cent. all these years.”
+
+It was a very uncomfortable subject to me, with my half-knowledge; so I thought I would change the conversation, and I asked at what time she thought we had better go and see the fashions. “Well, my dear,” she said, “the thing is this: it is not etiquette to go till after twelve",明确是同一轮早餐谈话中更换话题，议事目标有变。
+N0621,待判保留,连续动作,cranford_ch13_002,I,2,2、3,2,2、3,Discuss the breakfast correspondence with Miss Matty → asked at what time she thought we had better go and see the fashions,"He objected very much to Deborah’s buying any, I believe. But she was quite the woman of business, and always judged for herself; and here, you see, they have paid eight per cent. all these years.”
+
+It was a very uncomfortable subject to me, with my half-knowledge; so I thought I would change the conversation, and I asked at what time she thought we had better go and see the fashions. “Well, my dear,” she said, “the thing is this: it is not etiquette to go till after twelve",谈话双方和场景延续，叙述者主动更换话题，议事目标有变。
+N0622,待判保留,出行,mary_barton_ch11_002,Mr. Carson,3,2,3,2,riding with one of his beautiful sisters,"c. And when she had seen him afterwards riding with one of his beautiful sisters, had he not evidently pointed her out as in some way or other an object",一起骑行可能为社交骑游，也可能只是旁人所见的路上情形。
+N0623,待判保留,出行,mary_barton_ch11_002,Mr Carson's sister,4,1,4,1,Ride with her brother,"c. And when she had seen him afterwards riding with one of his beautiful sisters, had he not evidently pointed her out as in some way or other an object",一起骑行可能为社交骑游，也可能只是旁人所见的路上情形。
+N0624,待判保留,背景,up_from_slavery_ch02_002,I,1,4,1,4,learned to recognize that figure,"I soon learned to recognize that figure wherever I saw it, and after a while got to the point where I could make that figure",句子描述逐渐具备识读和写数字的能力，未明写一次练习。
+N0625,待判保留,出行,up_from_slavery_ch03_003,I,1,5,1,5,walked the streets,"have. Knowing nothing else better to do, I walked the streets. In doing this I passed by many food-stands where fried chicken and",无钱投宿时沿街走，可能为没有固定目的的漫游或寻找住处。
+N0626,待判保留,背景,up_from_slavery_ch04_007,John,2,2,2,2,finished the course at Hampton,In three years my brother finished the course at Hampton,三年学业的完成结果，未叙述一次具体课程或毕业仪式。
+N0627,待判保留,出行,up_from_slavery_ch06_005,the sick student,3,2,3,2,Accompanied the narrator to the designated hotel,"authorities at Hampton to stop at a certain hotel in Washington with my charge, but when I went to this hotel the clerk stated that he would be glad to receive the Indian into the house, but said that he could not accommodate me.
+
+An illustration",学生随叙述者到旅馆涉及请求住宿，同行是否独立参与需核实。
+N0628,待判保留,背景,up_from_slavery_ch15_005,I,1,13、14,1,2、3,"speak in the morning to the ministers, teachers, and professional men → spoke to a large mass-meeting","The plan that we have followed has been for me to speak in the morning to the ministers, teachers, and professional men. In the afternoon Mrs. Washington would speak to the women alone, and in the evening I spoke to a large mass-meeting.",这段陈述实际沿用的例行日程，早午晚有次序，但没有具体日期。后文另举了一场晚会，存在把日程和例子各算一次的风险。
+N0629,待判保留,背景,up_from_slavery_ch15_005,Mrs. Washington,3,1,2,1,speak to the women alone,"The plan that we have followed has been for me to speak in the morning to the ministers, teachers, and professional men. In the afternoon Mrs. Washington would speak to the women alone, and in the evening I spoke to a large mass-meeting.",这段陈述实际沿用的例行日程，早午晚有次序，但没有具体日期。后文另举了一场晚会，存在把日程和例子各算一次的风险。
+N0630,待判保留,背景,up_from_slavery_ch15_006,Booker T.,1,1、2,1,1、2,"speak in the morning to the ministers, teachers, and professional men → spoke to a large mass-meeting","The plan that we have followed has been for me to speak in the morning to the ministers, teachers, and professional men. In the afternoon Mrs. Washington would speak to the women alone, and in the evening I spoke to a large mass-meeting.",这段陈述实际沿用的例行日程，早午晚有次序，但没有具体日期。后文另举了一场晚会，存在把日程和例子各算一次的风险。
+N0631,待判保留,背景,up_from_slavery_ch15_006,Mrs. Washington,2,1,2,1,speak to the women alone,"The plan that we have followed has been for me to speak in the morning to the ministers, teachers, and professional men. In the afternoon Mrs. Washington would speak to the women alone, and in the evening I spoke to a large mass-meeting.",这段陈述实际沿用的例行日程，早午晚有次序，但没有具体日期。后文另举了一场晚会，存在把日程和例子各算一次的风险。
+N0632,待判保留,背景,up_from_slavery_ch16_001,Portia,3,1、2,3,1、2,learned dressmaking → begun to teach there,"Portia, the oldest of my three children, has learned dressmaking. She has unusual ability in instrumental music. Aside from her studies at Tuskegee, she has already begun to teach there.",交代已具备裁衣技能和已开始任教的近况，未给出具体学做衣物或某次教学行为。
+N0633,待判保留,出行,lions_mane_ch01_011,Stackhurst,2,5,2,5,Followed Holmes around the pool and onto the rocks,"unconscious man in the charge of my housekeeper, we all three went down to the deadly lagoon. On the shingle there was piled a little heap of towels and clothes, left by the stricken",三人同往现场调查，但沿石行走及搜寻动作由叙述者明确实施。
+N0634,待判保留,出行,lions_mane_ch01_011,The Inspector,4,2,4,2,Followed Holmes around the pool and onto the rocks,"unconscious man in the charge of my housekeeper, we all three went down to the deadly lagoon. On the shingle there was piled a little heap of towels and clothes, left by the stricken",三人同往现场调查，但沿石行走及搜寻动作由叙述者明确实施。
+N0635,待判保留,出行,lions_mane_ch01_012,Stackhurst,2,1,2,1,Followed Holmes to the sighting,"above it at the base of the cliff, and along this I led the way, peering eagerly into the depths beneath me. I had reached the deepest and stillest pool when my eyes caught",引路和发现是 Holmes 的动作，跟随者另有推巨石的任务。
+N0636,待判保留,出行,lions_mane_ch01_012,Murdoch,4,1,4,1,reach the bank,"occurred to him, save that terrific pangs had suddenly shot through him, and that it had taken all his fortitude to reach the bank.
+
+""Here is a book,"" I said, taking up the little volume, ""which first",到岸发生在受袭脱险过程中，有主动自救意味。
+N0637,待判保留,出行,lions_mane_ch01_013,Ian Murdoch,3,4,3,4,passed out together with their arms linked in friendly fashion,"he. ""Forgive what is past, Murdoch. We shall understand each other better in the future."" They passed out together with their arms linked in friendly fashion. The Inspector remained, staring at me in silence with his ox-like",挽臂离开具有和解的交际意义，也可能仅是离场姿态。
+N0638,待判保留,出行,lions_mane_ch01_013,Stackhurst,4,1,4,1,passed out together with their arms linked in friendly fashion,"he. ""Forgive what is past, Murdoch. We shall understand each other better in the future."" They passed out together with their arms linked in friendly fashion. The Inspector remained, staring at me in silence with his ox-like",挽臂离开具有和解的交际意义，也可能仅是离场姿态。
+N0639,待判保留,出行,lions_mane_ch01_014,Murdoch,1,4,1,4,passed out together with their arms linked in friendly fashion,"he. ""Forgive what is past, Murdoch. We shall understand each other better in the future."" They passed out together with their arms linked in friendly fashion. The Inspector remained, staring at me in silence with his ox-like",挽臂离开具有和解的交际意义，也可能仅是离场姿态。
+N0640,待判保留,出行,lions_mane_ch01_014,Stackhurst,2,1,2,1,passed out together with their arms linked in friendly fashion,"he. ""Forgive what is past, Murdoch. We shall understand each other better in the future."" They passed out together with their arms linked in friendly fashion. The Inspector remained, staring at me in silence with his ox-like",挽臂离开具有和解的交际意义，也可能仅是离场姿态。
+N0641,待判保留,出行,stetson_san_francisco_ch01_007,Mrs. Winslow,3,1,3,1,leave the city,"valises or trunks.
+
+We concluded that it was best for Mrs. Winslow and the children to leave the city; so my son with his automobile took them to Burlingame. He had but",离城在灾情下可能有撤离避险含义。
+N0642,待判保留,连续动作,stetson_san_francisco_ch01_010,I,1,1、2,1,1、2,"watched from my front window, the fire approach Van Ness between Washington and Jackson → watched the situation for an hour","At 8:15 the whole front as here described was blazing and at its full height. My windows were so hot that I could not bear my hand on them. I opened one and felt the woodwork, which was equally hot. I had buckets of water in the front and rear rooms, with an improvised swab, made by tying up a feather duster, ready to put out any small fire which would be within my reach. I watched the situation for an hour",一直在家中各窗观察同一火场，其间备灭火工具，后段的一小时不可扩给整个监看。
+N0643,待判保留,出行,ch03_006,a Polish gentleman,1,1,1,1,was walking,"gentleman in 1595 had a lucky scrape. He was walking, he reported, when:
+
+after the sun had sunk into the bushes before Spaccafurno … some robbers emerged.",走路是被劫场景的时间背景，未说明是独立散步。
+N0644,待判保留,连续动作,ch08_003,His helpers,1,1、2,1,1、2,"erected the scaffold → mixed plaster and paints, applied coatings to the walls, and affixed the paper cartone outlines","His helpers, often very practiced, erected the scaffold, mixed plaster and paints, applied coatings to the walls, and affixed the paper cartone outlines that showed the master where to apply his brush.",助手为同一壁画施工连续列举工序，但另须判断是否属长期分工概述。
+N0645,待判保留,背景,ch11_011,Giovanni de’ Medici,3,1,3,1,Practiced spelling as a child,Giovanni de’ Medici’s spelling at the same age—in spirit these seem to have been less earnest preparation than easy play.,把学龄前拼字作为习得技能的例子，未交代一次练习，是否作为具体日常可商榷。
+N0646,待判保留,连续动作,sol_05_05_00,Alice Vale,1,1、2,1,1、2,wash the linen → spread the linen upon the grass,"I rinsed them in successive waters, watching each cloudy surface settle before pouring it away. The last water was almost clear. That pleased me more than any promise of fine weather, for a bright morning could deceive, but clean water in a tub could not.
+
+At eight I carried the basket and walked through the back door into my garden; the passage took a minute, though I had to turn sideways beneath the lintel. There I spread the linen upon the grass. I spent half an hour drawing out the corners, smoothing folds with my palms, and weighting the edges with clean stones.",同一批洗净后直接经后门移至花园摊晒，但两处单列了用时，采酸模后收衣则明显另起。
+N0647,待判保留,连续动作,cancel30_1_10_0,Matteo,1,2、3,1,2、3,washing my linen → spreading and securing the washing,"By the time I twisted out the last cloth, my fingers were ridged and pale.
+
+I carried the basket on foot up to the roof terrace, taking two minutes because I stopped twice to shift its weight. From there the brown curve of the Tiber showed between tiled roofs. The river looked almost motionless, although a twig below was making steady progress toward the bridge.
+
+Later that morning I spent half an hour spreading and securing the washing on the roof terrace. I shook each piece open before laying it across the line and fastened the corners with forked wooden pegs.",同一批衣物洗好随即上屋顶晾晒，院子和露台分别有时间信息。
+N0648,待判保留,连续动作,split40_1_9_0,Matteo,1,1、2,1,1、2,fitting a leather cover → finishing the leather binding,"Back at the bench, Matteo had begun finishing the leather binding at midmorning, immediately after Lucia's departure.",同一人在原台继续处理同一装订件，合作者离开后另计一段时长。
+N0649,待判保留,连续动作,H023,Benedetta,1,7,1,7,put the purchased salt in its household container,Benedetta ate her midday meal at home and put the purchased salt in its household container.,午餐旁的一次顺手收盐被单列。收盐与进餐目的不同，仍可能是之前购物的收尾。
+N0650,待判保留,连续动作,H059,Nino,4,4,4,4,turned the wheel,Giulia came to inspect the repair. He turned the wheel while she watched its movement and tested the cart under a modest weight. She paid him after the test.,验收者到场后转动车轮是演示修理结果的一步。只写 turned the wheel 隐去了演示对象和交易情境。
+N0651,待判保留,连续动作,H065,Josef,1,7、8,1,7、8,fitted the replacement felt to the worn dampers → resumed the tuning,"Back in the music room, Josef fitted the replacement felt to the worn dampers. He cut and shaped the pieces, secured them and checked their contact with the strings. A small adjustment changed the response noticeably. The work was less audible than tuning, yet it removed the lingering sound that had made the cleanest intervals seem muddled in the morning.
+
+He resumed the tuning in the music room, completing the remaining register and checking the whole instrument.",在同次维修中相接，但换毡和其余音区调音的直接目的有别。
+N0652,待判保留,连续动作,H073,Luca,2,6、7,2,6、7,repaired the tub → checked the seam,"In the workshop Luca repaired the tub after bringing it from the garden. He adjusted the damaged joint, fitted the replacement hoop and checked the vessel with water. A narrow seep at first revealed where further attention was needed. He corrected it during the same repair session, unwilling to return a tub that merely leaked more slowly than it had that morning.
+
+Rosa inspected the repaired tub with Luca at his workshop. They checked the seam and watched the water remain above the line that had exposed the earlier fault.",修复后检漏重复检查同一接缝，但有客户共同验收这一变化。
+N0653,待判保留,连续动作,H077,Manuel,2,6、7,2,6、7,repaired the storage box → checked the strap and the supported hinge,"At the bindery Manuel repaired the storage box. He reinforced the hinge, fitted the new strap and checked how the lid opened and closed under ordinary handling. The measurements from the archive kept the added material within the available space. He left the sound boards intact. A modest repair suited the object better than a handsome new fitting that would prevent it from returning to its proper shelf.
+
+Teresa reviewed the repaired box with Manuel at the bindery. They checked the strap and the supported hinge, then compared the finished dimensions with the shelf measurements.",受修部件原地再检，但与客户共同验收也有独立目的。
+N0654,待判保留,连续动作,H078,Anne,2,6、7,2,6、7,baked loaves → cleaned the bread trays,"Anne baked loaves at the bakery, shaping the prepared dough and attending to the oven through the bake. When that batch was finished, she cleaned the bread trays for later work.",清盘紧随烤制，可以视为收尾，但原文另提为下次使用准备。

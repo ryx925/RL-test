@@ -1,0 +1,305 @@
+{"id":"lion_of_saint_mark_ch10_010","old_chain":3,"new_chain":3,"person":"Pisani","new_to_old":[1,2],"removed":[]}
+{"id":"little_novels_of_italy_ch02_002","old_chain":3,"new_chain":null,"person":"Baldassare","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch02_002","old_chain":4,"new_chain":3,"person":"Fra Battista","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch02_003","old_chain":1,"new_chain":1,"person":"Fra Battista","new_to_old":[2,3,4,5,6,7,8],"removed":[1]}
+{"id":"little_novels_of_italy_ch04_001","old_chain":1,"new_chain":null,"person":"Baldassare","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch04_001","old_chain":3,"new_chain":2,"person":"Vanna","new_to_old":[1,2,3,5],"removed":[4]}
+{"id":"little_novels_of_italy_ch08_005","old_chain":3,"new_chain":3,"person":"Fra Battista","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch09_001","old_chain":1,"new_chain":null,"person":"Fra Battista","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch32_001","old_chain":1,"new_chain":1,"person":"Cino","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch32_001","old_chain":2,"new_chain":2,"person":"Selvaggia di Filippo Vergiolesi","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch32_001","old_chain":3,"new_chain":3,"person":"Guglielmotta Aspramonte","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch32_001","old_chain":4,"new_chain":4,"person":"Nicoletta della Torre","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch32_003","old_chain":6,"new_chain":null,"person":"Gianbattista","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch32_003","old_chain":7,"new_chain":null,"person":"their father","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch32_004","old_chain":1,"new_chain":1,"person":"Selvaggia","new_to_old":[1,2],"removed":[3]}
+{"id":"little_novels_of_italy_ch32_004","old_chain":3,"new_chain":null,"person":"Gianbattista","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch32_004","old_chain":4,"new_chain":null,"person":"their father","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch32_004","old_chain":7,"new_chain":5,"person":"Nicoletta","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch33_001","old_chain":4,"new_chain":4,"person":"Ridolfo Vergiolesi","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch33_001","old_chain":5,"new_chain":5,"person":"Ugolino Vergiolesi","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch33_002","old_chain":1,"new_chain":1,"person":"Ridolfo","new_to_old":[2,3,4],"removed":[1]}
+{"id":"little_novels_of_italy_ch33_002","old_chain":2,"new_chain":2,"person":"Ugolino","new_to_old":[2,3,4],"removed":[1]}
+{"id":"beatrice_deste_ch16_004","old_chain":2,"new_chain":2,"person":"Beatrice","new_to_old":[1,2,3,4,6,7],"removed":[5]}
+{"id":"beatrice_deste_ch16_004","old_chain":5,"new_chain":null,"person":"My most illustrious mother","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch16_004","old_chain":6,"new_chain":null,"person":"Don Alfonso","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch16_004","old_chain":7,"new_chain":null,"person":"Madonna Anna","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch16_004","old_chain":8,"new_chain":null,"person":"Signor Girolamo","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch16_004","old_chain":9,"new_chain":null,"person":"Messer Visconti","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch16_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3],"removed":[2]}
+{"id":"beatrice_deste_ch16_005","old_chain":2,"new_chain":2,"person":"my mother","new_to_old":[1,3],"removed":[2]}
+{"id":"beatrice_deste_ch16_006","old_chain":2,"new_chain":2,"person":"my mother","new_to_old":[1,2,3],"removed":[]}
+{"id":"beatrice_deste_ch16_007","old_chain":2,"new_chain":null,"person":"her mother","new_to_old":[],"removed":[1]}
+{"id":"beatrice_deste_ch17_001","old_chain":7,"new_chain":null,"person":"the four Milanese ambassadors","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch21_001","old_chain":1,"new_chain":null,"person":"Molly Lovel","new_to_old":[],"removed":[1]}
+{"id":"little_novels_of_italy_ch22_002","old_chain":3,"new_chain":3,"person":"Molly","new_to_old":[1,3],"removed":[2]}
+{"id":"little_novels_of_italy_ch24_003","old_chain":1,"new_chain":1,"person":"Bentivoglio","new_to_old":[1,3],"removed":[2]}
+{"id":"little_novels_of_italy_ch26_001","old_chain":5,"new_chain":5,"person":"Molly","new_to_old":[1,2,3],"removed":[4]}
+{"id":"little_novels_of_italy_ch26_001","old_chain":6,"new_chain":6,"person":"the Duke of Nona","new_to_old":[1],"removed":[2]}
+{"id":"little_novels_of_italy_ch27_005","old_chain":2,"new_chain":2,"person":"Molly","new_to_old":[1,3],"removed":[2]}
+{"id":"little_novels_of_italy_ch29_001","old_chain":2,"new_chain":2,"person":"Cesare Borgia","new_to_old":[2,3],"removed":[1]}
+{"id":"little_novels_of_italy_ch30_002","old_chain":2,"new_chain":2,"person":"Molly","new_to_old":[3],"removed":[1,2]}
+{"id":"romola_ch05_001","old_chain":5,"new_chain":null,"person":"Bernardo Cennini","new_to_old":[],"removed":[1]}
+{"id":"shame_of_motley_ch12_001","old_chain":1,"new_chain":1,"person":"Lazzaro","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"DNL_010","old_chain":2,"new_chain":2,"person":"Tommaso of Bologna","new_to_old":[2,3],"removed":[1]}
+{"id":"lazarillo_tormes_ch01_001","old_chain":4,"new_chain":4,"person":"Zayde","new_to_old":[2,3,4,5,6],"removed":[1]}
+{"id":"lazarillo_tormes_ch01_002","old_chain":4,"new_chain":4,"person":"Lazaro","new_to_old":[1,2,3,4,5,7],"removed":[6]}
+{"id":"lazarillo_tormes_ch01_005","old_chain":1,"new_chain":1,"person":"Lazaro","new_to_old":[1,2,3,4,5],"removed":[6]}
+{"id":"lazarillo_tormes_ch01_006","old_chain":1,"new_chain":1,"person":"Lazaro","new_to_old":[1,3,4,5,6,7],"removed":[2]}
+{"id":"lazarillo_tormes_ch02_005","old_chain":2,"new_chain":2,"person":"my master","new_to_old":[1,2,3,4,5,7],"removed":[6]}
+{"id":"lazarillo_tormes_ch03_007","old_chain":2,"new_chain":2,"person":"the sad esquire","new_to_old":[1,2,3],"removed":[4]}
+{"id":"lazarillo_tormes_ch03_009","old_chain":3,"new_chain":3,"person":"the esquire","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"lazarillo_tormes_ch03_011","old_chain":3,"new_chain":3,"person":"The man","new_to_old":[1,2,3],"removed":[]}
+{"id":"lazarillo_tormes_ch03_011","old_chain":4,"new_chain":4,"person":"the old woman","new_to_old":[1,2,3],"removed":[]}
+{"id":"lazarillo_tormes_ch03_012","old_chain":3,"new_chain":3,"person":"the man","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"lazarillo_tormes_ch03_012","old_chain":4,"new_chain":4,"person":"the old woman","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"lazarillo_tormes_ch04_001","old_chain":2,"new_chain":2,"person":"The friar","new_to_old":[1],"removed":[2]}
+{"id":"lazarillo_tormes_ch07_001","old_chain":2,"new_chain":null,"person":"the constable","new_to_old":[],"removed":[1]}
+{"id":"lucretia_borgia_ch22_001","old_chain":5,"new_chain":5,"person":"Cardinal Ippolito","new_to_old":[1],"removed":[2]}
+{"id":"lucretia_borgia_ch22_003","old_chain":2,"new_chain":2,"person":"Cardinal Ippolito","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"lucretia_borgia_ch22_010","old_chain":7,"new_chain":null,"person":"Angela Borgia","new_to_old":[],"removed":[1]}
+{"id":"lucretia_borgia_ch22_010","old_chain":16,"new_chain":null,"person":"the retinue","new_to_old":[],"removed":[1]}
+{"id":"lucretia_borgia_ch22_011","old_chain":2,"new_chain":2,"person":"Lucretia de Borgia","new_to_old":[1,2,4],"removed":[3]}
+{"id":"lucretia_borgia_ch22_011","old_chain":9,"new_chain":null,"person":"the retinue","new_to_old":[],"removed":[1]}
+{"id":"lucretia_borgia_ch23_002","old_chain":3,"new_chain":3,"person":"Lucretia","new_to_old":[1,2,3,4,6],"removed":[5]}
+{"id":"lucretia_borgia_ch23_003","old_chain":3,"new_chain":3,"person":"Lucretia","new_to_old":[1,3,4,5,6],"removed":[2]}
+{"id":"lucretia_borgia_ch23_003","old_chain":4,"new_chain":4,"person":"Elisabetta","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"lucretia_borgia_ch24_001","old_chain":3,"new_chain":3,"person":"Ercole","new_to_old":[1,2,3,5,6],"removed":[4]}
+{"id":"lucretia_borgia_ch24_003","old_chain":1,"new_chain":1,"person":"Lucretia","new_to_old":[1,2],"removed":[3]}
+{"id":"lucretia_borgia_ch24_003","old_chain":2,"new_chain":2,"person":"the duke","new_to_old":[1,2],"removed":[3]}
+{"id":"lucretia_borgia_ch24_004","old_chain":1,"new_chain":1,"person":"Lucretia, Alfonso's wife","new_to_old":[1,2],"removed":[]}
+{"id":"lucretia_borgia_ch24_005","old_chain":1,"new_chain":1,"person":"Lucretia","new_to_old":[1],"removed":[2]}
+{"id":"romance_of_leonardo_ch142_003","old_chain":2,"new_chain":2,"person":"Leonardo","new_to_old":[2,3,4,5,6],"removed":[1]}
+{"id":"mary_rowlandson_ch01_004","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7],"removed":[2]}
+{"id":"mary_rowlandson_ch01_004","old_chain":4,"new_chain":4,"person":"the travelling party","new_to_old":[1,3],"removed":[2]}
+{"id":"mary_rowlandson_ch01_004","old_chain":5,"new_chain":null,"person":"the rider with me","new_to_old":[],"removed":[1]}
+{"id":"mary_rowlandson_ch01_010","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,6],"removed":[4]}
+{"id":"mary_rowlandson_ch01_010","old_chain":2,"new_chain":2,"person":"the travelling party","new_to_old":[1,2,3,5],"removed":[4]}
+{"id":"mary_rowlandson_ch01_011","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5,6,7,8,9,11,12],"removed":[3,10]}
+{"id":"mary_rowlandson_ch01_012","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,8],"removed":[1]}
+{"id":"mary_rowlandson_ch01_015","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,11,12],"removed":[10]}
+{"id":"mary_rowlandson_ch01_015","old_chain":4,"new_chain":4,"person":"the smaller party","new_to_old":[1],"removed":[2]}
+{"id":"mary_rowlandson_ch01_016","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,7,8,9,10,11],"removed":[6]}
+{"id":"mary_rowlandson_ch01_018","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7,8],"removed":[2]}
+{"id":"mary_rowlandson_ch01_019","old_chain":7,"new_chain":7,"person":"John Gilbert","new_to_old":[1,2],"removed":[3]}
+{"id":"mary_rowlandson_ch01_020","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10,11,12,13],"removed":[]}
+{"id":"mary_rowlandson_ch01_020","old_chain":6,"new_chain":6,"person":"my son","new_to_old":[1,2,3],"removed":[4]}
+{"id":"mary_rowlandson_ch01_022","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9],"removed":[10]}
+{"id":"mary_rowlandson_ch01_022","old_chain":2,"new_chain":2,"person":"the travelling party","new_to_old":[1,2,3,4,5,6],"removed":[7]}
+{"id":"mary_rowlandson_ch01_023","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,8,9,10],"removed":[1]}
+{"id":"mary_rowlandson_ch01_023","old_chain":3,"new_chain":null,"person":"the mounted visitors","new_to_old":[],"removed":[1]}
+{"id":"mary_rowlandson_ch01_023","old_chain":4,"new_chain":3,"person":"the travelling party","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"mary_rowlandson_ch01_024","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10,12,13],"removed":[11]}
+{"id":"mary_rowlandson_ch01_025","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,6,7,8,9,10,11],"removed":[5]}
+{"id":"mary_rowlandson_ch01_030","old_chain":3,"new_chain":3,"person":"my master","new_to_old":[1,2,3,4,5,6],"removed":[7]}
+{"id":"mary_rowlandson_ch01_031","old_chain":2,"new_chain":2,"person":"the drunken man","new_to_old":[1,2],"removed":[3]}
+{"id":"mary_rowlandson_ch01_035","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"mary_rowlandson_ch01_036","old_chain":8,"new_chain":8,"person":"our daughter","new_to_old":[2,3,4,5,6,7],"removed":[1]}
+{"id":"SC_041","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4],"removed":[2]}
+{"id":"SC_052","old_chain":2,"new_chain":2,"person":"the pilot","new_to_old":[1,3],"removed":[2]}
+{"id":"benjamin_franklin_ch01_005","old_chain":2,"new_chain":2,"person":"my father","new_to_old":[2,3,4],"removed":[1]}
+{"id":"benjamin_franklin_ch02_006","old_chain":2,"new_chain":2,"person":"my brother","new_to_old":[1,2,3],"removed":[4]}
+{"id":"benjamin_franklin_ch02_007","old_chain":2,"new_chain":2,"person":"James Franklin","new_to_old":[1,3,4,5,6],"removed":[2]}
+{"id":"benjamin_franklin_ch03_001","old_chain":3,"new_chain":3,"person":"a drunken Dutchman","new_to_old":[2,3],"removed":[1]}
+{"id":"benjamin_franklin_ch04_001","old_chain":4,"new_chain":4,"person":"Colonel French","new_to_old":[1,2],"removed":[]}
+{"id":"benjamin_franklin_ch04_001","old_chain":5,"new_chain":5,"person":"Keimer","new_to_old":[1],"removed":[2]}
+{"id":"benjamin_franklin_ch04_005","old_chain":2,"new_chain":2,"person":"my indebted companion","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"benjamin_franklin_ch06_001","old_chain":5,"new_chain":5,"person":"Ralph","new_to_old":[1,3],"removed":[2]}
+{"id":"benjamin_franklin_ch06_003","old_chain":7,"new_chain":7,"person":"Lyons","new_to_old":[1,2],"removed":[]}
+{"id":"benjamin_franklin_ch06_008","old_chain":2,"new_chain":2,"person":"Wygate","new_to_old":[1,2,3,4],"removed":[]}
+{"id":"benjamin_franklin_ch06_008","old_chain":3,"new_chain":3,"person":"a friend of his","new_to_old":[1,2],"removed":[]}
+{"id":"benjamin_franklin_ch07_001","old_chain":2,"new_chain":null,"person":"Keith","new_to_old":[],"removed":[1]}
+{"id":"benjamin_franklin_ch10_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,8,9],"removed":[1]}
+{"id":"benjamin_franklin_ch17_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5],"removed":[6]}
+{"id":"CE_016","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10],"removed":[11]}
+{"id":"CE_020","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,4],"removed":[2,3]}
+{"id":"CE_030","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"CE_034","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,4,5,6],"removed":[2,3]}
+{"id":"CE_036","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3],"removed":[2]}
+{"id":"CE_044","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4],"removed":[1]}
+{"id":"CE_051","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4],"removed":[3]}
+{"id":"CE_056","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7,8,9],"removed":[2]}
+{"id":"DF_002","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10,11,12,13],"removed":[]}
+{"id":"DM_001","old_chain":1,"new_chain":1,"person":"Winterbourne","new_to_old":[3],"removed":[1,2]}
+{"id":"DM_010","old_chain":4,"new_chain":null,"person":"her mother","new_to_old":[],"removed":[1]}
+{"id":"DM_013","old_chain":2,"new_chain":2,"person":"Daisy","new_to_old":[1,2,3],"removed":[4]}
+{"id":"DM_015","old_chain":1,"new_chain":1,"person":"Winterbourne","new_to_old":[1,2,4],"removed":[3]}
+{"id":"DM_019","old_chain":2,"new_chain":2,"person":"Winterbourne","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"DM_021","old_chain":2,"new_chain":2,"person":"Winterbourne","new_to_old":[1,2,3,4,5,6],"removed":[]}
+{"id":"DM_022","old_chain":2,"new_chain":2,"person":"Winterbourne","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"DM_023","old_chain":4,"new_chain":4,"person":"Daisy Miller","new_to_old":[2,3,4],"removed":[1]}
+{"id":"DM_023","old_chain":5,"new_chain":5,"person":"Giovanelli","new_to_old":[2,3],"removed":[1]}
+{"id":"DM_024","old_chain":4,"new_chain":4,"person":"Daisy","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"DM_027","old_chain":4,"new_chain":null,"person":"her accomplice","new_to_old":[],"removed":[1]}
+{"id":"DM_029","old_chain":2,"new_chain":2,"person":"Daisy","new_to_old":[1],"removed":[2]}
+{"id":"DM_029","old_chain":3,"new_chain":3,"person":"Giovanelli","new_to_old":[1],"removed":[2]}
+{"id":"DM_031","old_chain":2,"new_chain":2,"person":"Daisy Miller","new_to_old":[1,2,3],"removed":[4,5]}
+{"id":"IV_008","old_chain":2,"new_chain":2,"person":"the _Cigarette_","new_to_old":[2,3,4,5,6],"removed":[1]}
+{"id":"IV_014","old_chain":2,"new_chain":2,"person":"THE _Cigarette_","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"IV_017","old_chain":3,"new_chain":3,"person":"Madame Gilliard","new_to_old":[2,3,4],"removed":[1]}
+{"id":"IV_017","old_chain":4,"new_chain":4,"person":"Master Gilliard","new_to_old":[2,3],"removed":[1]}
+{"id":"IV_019","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"IV_019","old_chain":2,"new_chain":2,"person":"my companion","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"IV_022","old_chain":1,"new_chain":1,"person":"the\n_Arethusa_","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"IV_022","old_chain":2,"new_chain":2,"person":"the _Cigarette_","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"IV_023","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4],"removed":[2]}
+{"id":"IV_023","old_chain":2,"new_chain":2,"person":"the _Cigarette_","new_to_old":[1,3],"removed":[2]}
+{"id":"IV_025","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3],"removed":[1]}
+{"id":"IV_025","old_chain":2,"new_chain":2,"person":"my companion","new_to_old":[2,3],"removed":[1]}
+{"id":"IV_032","old_chain":5,"new_chain":5,"person":"Gaston Lafenestre","new_to_old":[1],"removed":[2,3]}
+{"id":"IV_034","old_chain":2,"new_chain":2,"person":"The sad Northman","new_to_old":[2,3,4],"removed":[1]}
+{"id":"IV_040","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"IV_040","old_chain":2,"new_chain":2,"person":"the\n_Cigarette_","new_to_old":[1,2,3,4,5],"removed":[]}
+{"id":"IV_040","old_chain":3,"new_chain":3,"person":"Bazin","new_to_old":[3,4,5],"removed":[1,2]}
+{"id":"IV_044","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3],"removed":[4]}
+{"id":"IV_044","old_chain":2,"new_chain":2,"person":"the _Cigarette_","new_to_old":[1,2,3],"removed":[4]}
+{"id":"IV_046","old_chain":2,"new_chain":2,"person":"the _Cigarette_","new_to_old":[1,2,3,4,6],"removed":[5]}
+{"id":"IV_050","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3],"removed":[1]}
+{"id":"IV_055","old_chain":2,"new_chain":2,"person":"My companion","new_to_old":[2],"removed":[1]}
+{"id":"RM_001","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,8],"removed":[2,7]}
+{"id":"RM_002","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5],"removed":[4,6]}
+{"id":"RM_004","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4],"removed":[5,6]}
+{"id":"RM_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6],"removed":[7]}
+{"id":"RM_006","old_chain":2,"new_chain":2,"person":"the young teamster","new_to_old":[1,2,3,4],"removed":[]}
+{"id":"RM_007","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10,12],"removed":[11]}
+{"id":"RM_009","old_chain":1,"new_chain":1,"person":"I. L. B.","new_to_old":[1,2,3],"removed":[4]}
+{"id":"RM_010","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6],"removed":[7,8]}
+{"id":"RM_012","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10],"removed":[11]}
+{"id":"RM_013","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"RM_013","old_chain":2,"new_chain":2,"person":"two of\nmy fellow passengers","new_to_old":[2],"removed":[1]}
+{"id":"RM_014","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,10,11],"removed":[9]}
+{"id":"RM_014","old_chain":3,"new_chain":3,"person":"a Vermont settler","new_to_old":[1,2,3],"removed":[4]}
+{"id":"RM_015","old_chain":1,"new_chain":1,"person":"I. L. B.","new_to_old":[1,3,4,5,6],"removed":[2]}
+{"id":"RM_016","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,6,8],"removed":[5,7,9,10]}
+{"id":"RM_016","old_chain":3,"new_chain":3,"person":"a profoundly melancholy young man","new_to_old":[1,6],"removed":[2,3,4,5]}
+{"id":"RM_017","old_chain":1,"new_chain":1,"person":"I","new_to_old":[3,4,5,6],"removed":[1,2]}
+{"id":"RM_017","old_chain":2,"new_chain":2,"person":"The driver","new_to_old":[1,4,5],"removed":[2,3]}
+{"id":"RM_019","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6],"removed":[7]}
+{"id":"RM_020","old_chain":2,"new_chain":2,"person":"Chalmers","new_to_old":[2,3],"removed":[1,4]}
+{"id":"RM_023","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5],"removed":[6]}
+{"id":"RM_024","old_chain":4,"new_chain":4,"person":"Mrs. Chalmers","new_to_old":[1],"removed":[2]}
+{"id":"RM_025","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3],"removed":[1]}
+{"id":"RM_025","old_chain":2,"new_chain":null,"person":"Chalmers","new_to_old":[],"removed":[1]}
+{"id":"RM_025","old_chain":3,"new_chain":2,"person":"Mrs. C.","new_to_old":[1],"removed":[2]}
+{"id":"RM_026","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,6],"removed":[1,5]}
+{"id":"RM_026","old_chain":2,"new_chain":2,"person":"Chalmers","new_to_old":[2,3,4,5,6],"removed":[1]}
+{"id":"RM_026","old_chain":3,"new_chain":3,"person":"Chalmers' wife","new_to_old":[2,3,4],"removed":[1]}
+{"id":"RM_027","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,6,7,8,9,10,11,12,13,14,15],"removed":[3,5]}
+{"id":"RM_027","old_chain":2,"new_chain":2,"person":"Chalmers","new_to_old":[1,2,3,4,5,8,9,10,11,12],"removed":[6,7]}
+{"id":"RM_027","old_chain":3,"new_chain":3,"person":"Mrs. C.","new_to_old":[1,3,5,6,7,8,9],"removed":[2,4]}
+{"id":"RM_029","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"RM_029","old_chain":3,"new_chain":3,"person":"Dr. H.","new_to_old":[2,3],"removed":[1]}
+{"id":"RM_029","old_chain":4,"new_chain":4,"person":"Mrs.\nHughes","new_to_old":[2,3],"removed":[1]}
+{"id":"RM_032","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7,8,9,10],"removed":[2]}
+{"id":"RM_032","old_chain":2,"new_chain":2,"person":"Dr. H.","new_to_old":[1,3,4,5,6,7,8],"removed":[2]}
+{"id":"RM_033","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,8,9,10],"removed":[1,7]}
+{"id":"RM_034","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5,6],"removed":[3,7,8]}
+{"id":"RM_035","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,5],"removed":[1,3,4]}
+{"id":"RM_035","old_chain":2,"new_chain":2,"person":"a town-bred youth","new_to_old":[1],"removed":[2,3,4]}
+{"id":"RM_035","old_chain":3,"new_chain":null,"person":"the other companion","new_to_old":[],"removed":[1]}
+{"id":"RM_038","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7],"removed":[1]}
+{"id":"RM_039","old_chain":2,"new_chain":2,"person":"Jim","new_to_old":[1,2,3],"removed":[4]}
+{"id":"RM_044","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,7,8],"removed":[6]}
+{"id":"RM_051","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,11,12],"removed":[10]}
+{"id":"RM_052","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,10,11,13,14,15,16],"removed":[12]}
+{"id":"RM_059","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,9,10,11],"removed":[8]}
+{"id":"RM_060","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,6,7,8,10,11,12,13,14],"removed":[4,9]}
+{"id":"RM_060","old_chain":2,"new_chain":2,"person":"the musical\nyoung French Canadian","new_to_old":[1,2,3,5],"removed":[4]}
+{"id":"RM_062","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,8,9,10],"removed":[6,7]}
+{"id":"RM_063","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,9],"removed":[8]}
+{"id":"RM_064","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,9,11],"removed":[10]}
+{"id":"RM_065","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2],"removed":[1]}
+{"id":"RM_065","old_chain":2,"new_chain":null,"person":"my riding companion","new_to_old":[],"removed":[1]}
+{"id":"RM_067","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7,8,9,11,12,13,14],"removed":[2,10]}
+{"id":"RM_068","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,8,9],"removed":[1]}
+{"id":"RM_068","old_chain":8,"new_chain":null,"person":"a man with a bundle","new_to_old":[],"removed":[1]}
+{"id":"RM_069","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,9,10,11],"removed":[1,8]}
+{"id":"RM_069","old_chain":2,"new_chain":2,"person":"The -----s","new_to_old":[1,3],"removed":[2]}
+{"id":"RM_074","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6],"removed":[2]}
+{"id":"RM_074","old_chain":2,"new_chain":null,"person":"a man riding a mile ahead","new_to_old":[],"removed":[1]}
+{"id":"RM_075","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,6,7,8],"removed":[4,5]}
+{"id":"RM_077","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,4,5],"removed":[1,3]}
+{"id":"RM_078","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,6,7,8],"removed":[5,9]}
+{"id":"RM_079","old_chain":1,"new_chain":1,"person":"I. L. B.","new_to_old":[1,3,4,5,6,7,8,9,10],"removed":[2]}
+{"id":"RM_079","old_chain":4,"new_chain":4,"person":"Bob Craik","new_to_old":[1,2],"removed":[3]}
+{"id":"RM_079","old_chain":5,"new_chain":5,"person":"the young Englishman","new_to_old":[1,2,3,4],"removed":[5]}
+{"id":"RM_082","old_chain":1,"new_chain":1,"person":"I. L. B.","new_to_old":[1,2,3,4,5,6,8],"removed":[7]}
+{"id":"RM_084","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5,6,7,9,10],"removed":[1,8]}
+{"id":"RM_085","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,6,7],"removed":[4]}
+{"id":"RM_085","old_chain":3,"new_chain":3,"person":"the other passengers","new_to_old":[1,3],"removed":[2]}
+{"id":"RM_086","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7],"removed":[2]}
+{"id":"RM_087","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5,6,8,9,10,11],"removed":[3,7,12]}
+{"id":"RM_087","old_chain":3,"new_chain":null,"person":"the other passengers","new_to_old":[],"removed":[1,2]}
+{"id":"RM_089","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7,8,10,11],"removed":[9]}
+{"id":"RM_090","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,6,7,8],"removed":[4]}
+{"id":"RM_090","old_chain":3,"new_chain":3,"person":"Mountain Jim","new_to_old":[1,3],"removed":[2]}
+{"id":"RM_090","old_chain":5,"new_chain":null,"person":"the Edwardses","new_to_old":[],"removed":[1]}
+{"id":"RM_090","old_chain":6,"new_chain":null,"person":"The other settler","new_to_old":[],"removed":[1]}
+{"id":"RM_090","old_chain":7,"new_chain":null,"person":"his wife","new_to_old":[],"removed":[1]}
+{"id":"RM_093","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4,5],"removed":[3]}
+{"id":"RM_105","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6],"removed":[]}
+{"id":"RM_107","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5],"removed":[6]}
+{"id":"RM_109","old_chain":3,"new_chain":3,"person":"Evans","new_to_old":[1,2],"removed":[]}
+{"id":"SS_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2],"removed":[3]}
+{"id":"SS_005","old_chain":2,"new_chain":2,"person":"Our driver","new_to_old":[1,2],"removed":[3]}
+{"id":"SS_005","old_chain":3,"new_chain":3,"person":"C. Evans","new_to_old":[2,3],"removed":[1]}
+{"id":"SS_006","old_chain":3,"new_chain":3,"person":"Mr. Evans","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"SS_009","old_chain":5,"new_chain":5,"person":"Mrs. Schram","new_to_old":[2],"removed":[1]}
+{"id":"SS_009","old_chain":6,"new_chain":6,"person":"Fanny","new_to_old":[1],"removed":[2]}
+{"id":"SS_012","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3],"removed":[2]}
+{"id":"SS_016","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3],"removed":[4]}
+{"id":"SS_017","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5],"removed":[2]}
+{"id":"SS_019","old_chain":2,"new_chain":2,"person":"Kelmar","new_to_old":[1,2,4],"removed":[3]}
+{"id":"SS_020","old_chain":10,"new_chain":10,"person":"one of the\nkettle-holders","new_to_old":[1],"removed":[]}
+{"id":"SS_034","old_chain":3,"new_chain":3,"person":"the\nschool-ma’am","new_to_old":[1,2],"removed":[3]}
+{"id":"SS_037","old_chain":6,"new_chain":6,"person":"Joe Strong","new_to_old":[2],"removed":[1]}
+{"id":"SS_038","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3,4,5,6,7],"removed":[2]}
+{"id":"SS_038","old_chain":3,"new_chain":3,"person":"Strong","new_to_old":[2,3],"removed":[1]}
+{"id":"SS_042","old_chain":2,"new_chain":null,"person":"Ronalds","new_to_old":[],"removed":[1]}
+{"id":"mary_prince_ch01_004","old_chain":6,"new_chain":6,"person":"Moll","new_to_old":[1],"removed":[]}
+{"id":"up_from_slavery_ch01_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,4],"removed":[3]}
+{"id":"up_from_slavery_ch02_003","old_chain":3,"new_chain":3,"person":"a young coloured boy","new_to_old":[2],"removed":[1]}
+{"id":"up_from_slavery_ch04_002","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,7,8],"removed":[4,6]}
+{"id":"up_from_slavery_ch04_007","old_chain":3,"new_chain":null,"person":"James","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch09_005","old_chain":6,"new_chain":6,"person":"two Boston ladies","new_to_old":[1,2],"removed":[3]}
+{"id":"up_from_slavery_ch09_006","old_chain":1,"new_chain":1,"person":"Washington","new_to_old":[1,2,4],"removed":[3]}
+{"id":"up_from_slavery_ch09_007","old_chain":5,"new_chain":5,"person":"Fannie N. Smith","new_to_old":[2,3],"removed":[1]}
+{"id":"up_from_slavery_ch11_002","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,3],"removed":[2]}
+{"id":"up_from_slavery_ch11_003","old_chain":1,"new_chain":1,"person":"I","new_to_old":[2,3,4,5],"removed":[1]}
+{"id":"up_from_slavery_ch12_002","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1],"removed":[2,3,4,5,6,7]}
+{"id":"up_from_slavery_ch12_002","old_chain":2,"new_chain":2,"person":"General Armstrong","new_to_old":[1],"removed":[2,3,4,5,6]}
+{"id":"up_from_slavery_ch12_003","old_chain":3,"new_chain":3,"person":"two ladies in New York","new_to_old":[2],"removed":[1]}
+{"id":"up_from_slavery_ch12_006","old_chain":2,"new_chain":2,"person":"Collis P. Huntington","new_to_old":[1,3,4],"removed":[2]}
+{"id":"up_from_slavery_ch12_006","old_chain":3,"new_chain":null,"person":"Mrs. Huntington","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch12_008","old_chain":3,"new_chain":null,"person":"Tuskegee graduates","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch15_004","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2],"removed":[3]}
+{"id":"up_from_slavery_ch15_005","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,13,14,15],"removed":[2,3,4,5,6,7,8,9,10,11,12]}
+{"id":"up_from_slavery_ch15_005","old_chain":2,"new_chain":null,"person":"listeners after addresses","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch16_001","old_chain":2,"new_chain":2,"person":"Margaret James Murray","new_to_old":[3,4,5,6],"removed":[1,2]}
+{"id":"up_from_slavery_ch16_001","old_chain":5,"new_chain":null,"person":"Ernest Davidson Washington","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch16_002","old_chain":2,"new_chain":null,"person":"he","new_to_old":[],"removed":[1]}
+{"id":"up_from_slavery_ch17_010","old_chain":1,"new_chain":null,"person":"I","new_to_old":[],"removed":[1]}
+{"id":"creeping_man_ch01_008","old_chain":4,"new_chain":4,"person":"Mr. Bennett","new_to_old":[1,2],"removed":[3]}
+{"id":"lions_mane_ch01_003","old_chain":5,"new_chain":null,"person":"those distant figures","new_to_old":[],"removed":[1]}
+{"id":"lions_mane_ch01_004","old_chain":3,"new_chain":3,"person":"Ian Murdoch","new_to_old":[1,2],"removed":[3]}
+{"id":"lions_mane_ch01_007","old_chain":2,"new_chain":2,"person":"Maud Bellamy","new_to_old":[2,3,4,5,6],"removed":[1]}
+{"id":"lions_mane_ch01_007","old_chain":3,"new_chain":3,"person":"Fitzroy McPherson","new_to_old":[2],"removed":[1]}
+{"id":"lions_mane_ch01_009","old_chain":3,"new_chain":3,"person":"Ian Murdoch","new_to_old":[1],"removed":[2]}
+{"id":"lions_mane_ch01_010","old_chain":4,"new_chain":4,"person":"Ian Murdoch","new_to_old":[2],"removed":[1]}
+{"id":"stetson_san_francisco_ch01_004","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,5,6,7,8,9,10,11],"removed":[4]}
+{"id":"stetson_san_francisco_ch01_006","old_chain":4,"new_chain":null,"person":"Mr. Wilcox, with his mother and sister","new_to_old":[],"removed":[1]}
+{"id":"stetson_san_francisco_ch01_006","old_chain":5,"new_chain":null,"person":"Mrs. Hicks and daughter","new_to_old":[],"removed":[1]}
+{"id":"stetson_san_francisco_ch01_010","old_chain":5,"new_chain":5,"person":"a fireman","new_to_old":[2],"removed":[1]}
+{"id":"stetson_san_francisco_ch01_011","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7],"removed":[]}
+{"id":"stetson_san_francisco_ch01_011","old_chain":2,"new_chain":2,"person":"a fireman","new_to_old":[2],"removed":[1]}
+{"id":"stetson_san_francisco_ch01_012","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4],"removed":[]}
+{"id":"stetson_san_francisco_ch01_016","old_chain":5,"new_chain":5,"person":"Mrs. Oxnard","new_to_old":[1,2,3,4],"removed":[]}
+{"id":"stetson_san_francisco_ch01_016","old_chain":6,"new_chain":6,"person":"her husband","new_to_old":[1,2,3,4],"removed":[]}
+{"id":"stetson_san_francisco_ch01_018","old_chain":1,"new_chain":1,"person":"I","new_to_old":[1,2,3,4,5,6,7],"removed":[]}
+{"id":"stetson_san_francisco_ch01_018","old_chain":6,"new_chain":6,"person":"the other four boys","new_to_old":[1,2,3],"removed":[]}
+{"id":"ch06_008","old_chain":9,"new_chain":null,"person":"Bernardina","new_to_old":[],"removed":[1]}
+{"id":"ch08_004","old_chain":1,"new_chain":null,"person":"His helpers","new_to_old":[],"removed":[1,2]}
+{"id":"ch15_015","old_chain":1,"new_chain":1,"person":"Andrea","new_to_old":[1,2,3,4,5,6,7,8,9],"removed":[]}
+{"id":"ch15_016","old_chain":1,"new_chain":1,"person":"Andrea","new_to_old":[1,2,3,4,5,6,7,8],"removed":[]}
+{"id":"ch16_010","old_chain":1,"new_chain":1,"person":"The witness","new_to_old":[2],"removed":[1]}
+{"id":"ch16_010","old_chain":2,"new_chain":null,"person":"the suspect","new_to_old":[],"removed":[1]}

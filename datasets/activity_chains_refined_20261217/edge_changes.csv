@@ -1,0 +1,359 @@
+﻿切块,人物,原链号,新链号,处理,旧边,新边,起点活动,终点活动,引文,说明
+little_novels_of_italy_ch04_001,Vanna,3,2,重接,3→4  — / — | 4→5  — / —,3→4  — / —,"shawled her head and her baby in her sea-blue cloak, locked the shop-door",held him out proudly in her arms,"prayed, as he slippered up the court.
+
+Vanna, blank and smiling, La Testolina with wandering, fearful eyes, followed.
+
+They found the prior sitting well back in his ebony chair and in",进门随人穿过庭院，未说明独立出行方式。
+beatrice_deste_ch16_004,Beatrice,2,2,重接,4→5  — / — | 5→6  gondola / —,4→5  gondola / —,breakfasted,were honourably seated in the prow,"while I entered another gondola with Signor Girolamo, Messer Visconti, and a few others, so as to lighten the small bucentaur and travel more comfortably, as we were assured. So we set out and reached the port of Chioggia",早餐后本人乘贡多拉至换船处。登上驳船就座是下一节点。
+beatrice_deste_ch16_005,I,1,1,重接,1→2  barge / — | 2→3  — / —,1→2  barge / —,express my feelings by courteous gestures,shook hands with all the ladies,"decorated barges, one of which we entered",母女同乘驳船前往接待地点。抵岸后被引入帐篷不另计交通方式。
+beatrice_deste_ch16_005,my mother,2,2,重接,1→2  barge / — | 2→3  — / —,1→2  barge / —,saying a few words,shook hands with all the ladies,"decorated barges, one of which we entered",母女同乘驳船前往接待地点。抵岸后被引入帐篷不另计交通方式。
+little_novels_of_italy_ch22_002,Molly,3,3,重接,1→2  — / — | 2→3  riding / —,1→2  riding / —,Slept,"""Ah, love, love, love, let us run away! I like not this empty place,"" whimpered the girl","He had her in the saddle and all the baggage-mules away an hour after the sun.
+
+Arrived at Foligno",骑乘赴修道院。日出后一小时指启程时点。
+little_novels_of_italy_ch24_003,Bentivoglio,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,"blockaded the place, and in due time summoned it to surrender",Regrouped his forces,"Bentivoglio, of course, not expecting them, was scattered over the maize fields, and never collected his force again until his own territory was reached.",溃散后在己方领地重整队伍，未说明交通方式。
+little_novels_of_italy_ch27_005,Molly,2,2,重接,1→2  — / — | 2→3  — / —,1→2  — / —,Watched Grifone from her throne and at table,lay with a young maid of hers that night and never had a wink,"not--but go!""
+
+It was she that went, that hurried from him, stumbling in her haste, like a hunted thing. He could see no more of her that night, so with",匆忙避开对方与夜间就寝之间没有可归属的行程信息。
+lazarillo_tormes_ch01_002,Lazaro,4,4,重接,5→6  — / — | 6→7  — / —,5→6  — / —,went to see my mother,Put his ear to the stone bull and suffered his master's trick,"with a good master. Farewell!” And so I went away to my master who was waiting for me.
+
+We went out of Salamanca and came to the bridge. There is, at the",与主人会合后出城来到桥边，未交代交通方式。
+lazarillo_tormes_ch01_006,Lazaro,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,"led him by the worst ways, seeking to do him harm, taking him over stony places and into mud",began to take three at a time,"gives more than the penniless man.” We took the road by the best places, where we were well received. It happened that we came to a place called",只写沿途选路，前一项还是对引路行为的概述。
+lazarillo_tormes_ch02_005,my master,2,2,重接,5→6  — / — | 6→7  — / —,5→6  — / —,Asked the boy about the search,Heard the whistling sound,"I did not get up or go to the chest at night, but waited until my master was in church.",在教堂只是他人行动的时间参照，无法判定两端间的路程。
+lucretia_borgia_ch22_011,Lucretia de Borgia,2,2,重接,2→3  white jennet / — | 3→4  — / —,2→3  — / —,remained with the Pope some time,"was honored with triumphal arches, illuminations, and processions","her retinue were lost to sight.
+
+Lucretia set forth from Rome at three o'clock in the afternoon. All the cardinals, ambassadors,",白马只对应离开罗马的场景，后一项概述多城迎接，无法对应某一程。
+lucretia_borgia_ch23_002,Lucretia,3,3,重接,4→5  — / — | 5→6  — / —,4→5  — / —,Met Elisabetta,occupied the comfortable sedan-chair,"the Duchess Elisabetta met Lucretia and accompanied her to the city palace. After this the two remained constantly in each other's company, for",会面后去王宫所用方式不详，轿子在离开 Gubbio 时才出现。
+lucretia_borgia_ch23_003,Lucretia,3,3,重接,1→2  — / — | 2→3  sedan-chair / —,1→2  sedan-chair / —,Met Elisabetta,was greeted by Duke Guidobaldo,"the two ladies occupied the comfortable sedan-chair which Alexander had presented his daughter. January 18th, when the cavalcade was near Urbino",前往 Urbino 的行程写明两人同乘轿子。
+lucretia_borgia_ch24_001,Ercole,3,3,重接,3→4  decorated float / — | 4→5  — / —,3→4  — / —,saluted her on the cheek,betook themselves to Alberto's villa to fetch his daughter-in-law to the city,"cavalcade proceeded to the Borgo S. Luca, where they all descended. Lucretia took up her residence in the palace of Alberto d'Este, Ercole",彩车把人送到 Borgo S. Luca。次日下午另行赴别墅迎人，交通方式未交代。
+mary_rowlandson_ch01_004,I,1,1,重接,1→2  horse / — | 2→3  — / —,1→2  horse / —,"took it off the horse, and carried it in my arms till my strength failed","sit all this cold winter night upon the cold snowy ground, with my sick child in my arms","Then they set me upon a horse with my wounded child in my lap, and there being no furniture upon the horse's back, as we were going down a steep hill we both fell over the horse",被扶上马后下坡，摔落不取消该段骑乘。
+mary_rowlandson_ch01_004,the travelling party,4,4,重接,1→2  — / — | 2→3  — / —,1→2  — / —,set me upon a horse with my wounded child in my lap,"set me up behind him, with my poor sick babe in my lap","began to snow, and when night came on, they stopped, and now down I must sit in the snow, by a little fire, and a few boughs",文本写同行者将她扶上马，不能据此认定群体的出行方式。
+mary_rowlandson_ch01_010,I,1,1,重接,3→4  — / — | 4→5  — / —,3→4  on foot / —,"desired them to let me rest, and told them I would do as much more tomorrow",Surveyed the company from the hill,"others went till they came to a beaver dam, and I amongst them, where through the good providence of God, I did not wet my foot",从本人随众绕往河坝过溪及脚未沾水可判断在步行。
+mary_rowlandson_ch01_010,the travelling party,2,2,重接,3→4  — / — | 4→5  — / —,3→4  on foot / —,set their wigwams on fire,took up our lodging,"some waded through it, up to the knees and higher, but others went till they came to a beaver dam, and I amongst them, where through the good providence of God, I did not wet my foot",队伍有涉水及经河坝者，不把所有人都标为直接涉水。
+mary_rowlandson_ch01_011,I,1,1,重接,2→3  on foot / — | 3→4  — / —,2→3  on foot / —,Lodged beside the swamp,saw a place where English cattle had been,"Before I got to the top of the hill, I thought my heart and legs, and all would have broken",过夜后攀上陡坡，原文写到步行上坡时双腿不支。
+mary_rowlandson_ch01_011,I,1,1,重接,9→10  — / — | 10→11  — / —,8→9  — / —,had a mess of wheat for our supper,"sat amongst them, musing of things past","But as my foot was upon the canoe to step in there was a sudden outcry among them, and I must step back, and instead of going over the river, I must go four or five miles up",未能登舟。沿河继续前行只写路程，没有明确方式和在途耗时。
+mary_rowlandson_ch01_015,I,1,1,重接,9→10  on foot / — | 10→11  on foot / —,9→10  on foot / —,found venison roasting,"creep up upon my knees, and to hold by the twigs and bushes","I took my load at my back, and quickly we came to wade over the river; and passed over tiresome and wearisome hills",负物涉水过山，未说明从宿营到陡坡的总耗时。
+mary_rowlandson_ch01_016,I,1,1,重接,5→6  — / — | 6→7  — / —,5→6  — / —,complained it was too heavy,took my Bible to read,"declare the trouble that I was in about it; but yet back again I must go. As soon as I had the opportunity, I took my Bible to read, and that",负物折返但未写具体方式，三日后相见也不代表耗时。
+mary_rowlandson_ch01_018,I,1,1,重接,1→2  on foot / — | 2→3  — / —,1→2  — / —,"sitting in their wigwams, and musing on things past",asked them to let me go out and pick up some sticks,"musing on things past, I should suddenly leap up and run out, as if I had been at home, forgetting where I was, and what my condition",突然跑出去是多次往事，不能移为后来请求拾柴的方式。
+mary_rowlandson_ch01_024,I,1,1,重接,10→11  on foot / — | 11→12  on foot / —,10→11  on foot / —,saw Wachusett hills,"asked him, if he spake true","after many weary steps, I saw Wachusett hills, but many miles off. Then we came to a great swamp, through which we traveled, up to the knees in mud and water",步行穿过泥水及膝的沼泽，之后 Philip 上来与她说话。
+mary_rowlandson_ch01_025,I,1,1,重接,4→5  — / — | 5→6  — / —,4→5  — / —,Discussed returning for food and lodging with the old woman,quickly came again and lodged there,"should lie there in her wigwam. Then I went with the maid, and quickly came again and lodged there. The squaw laid a mat under",与女仆同行后又回来住宿，未写具体出行方式。
+SC_041,I,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,Paused to look across the green meadows,Observed the scenery and cottages,"meads had never till then regaled them.
+
+I rose early to pursue my journey to Tonsberg. The country still wore a
+face of joy--and my soul was alive to its",仅能确认在陆上，不能从前一日的水上行程推定本段方式或时长。
+SC_052,the pilot,2,2,重接,1→2  boat / — | 2→3  — / —,1→2  boat / —,Explained his limited knowledge and searched for the bay,Rowed with the extra man,"With some difficulty the pilot got on shore, not distinguishing the
+landing-place; and I remained in the boat",领航员随船靠岸求助后加人划船。
+benjamin_franklin_ch02_007,James Franklin,2,2,重接,1→2  — / — | 2→3  — / —,1→2  — / —,had often beaten me,consultation held in our printing-house among his friends,"He was taken up, censur'd, and imprison'd for a month",殴打、被捕与商议分属不同时间，监禁一个月不是在途时间。
+benjamin_franklin_ch04_005,my indebted companion,2,2,重接,2→3  — / — | 3→4  — / —,2→3  — / —,struck at me,Arranged passage with a captain,"her out of his reach; and ever when he drew near the boat, we ask'd if he would row, striking a few strokes to slide her away",曾游近船只，但又被救起回家。后来的安排船期与该游泳动作无关。
+benjamin_franklin_ch06_001,Ralph,5,5,重接,1→2  ship / — | 2→3  — / —,1→2  — / —,take up with a berth in the steerage,had a sociable company in the cabin,"come into the cabin, there being now room. Accordingly, we remov'd thither.
+
+Understanding that Colonel French had brought on board the governor",仅在同船换舱，船只本身是活动环境。
+CE_020,I,1,1,重接,1→2  — / — | 2→3  on foot / — | 3→4  on foot / —,1→2  — / —,study the Hermits of Marco Sadeler,"Discussed nationality, literary work and possible admission with the friar","out and growing bolder with every step, a white
+statue of the Virgin at the corner of a young plantation directed the
+traveller to Our Lady of the Snows.  Here, then, I struck leftward, and
+pursued my",童年看图与多年后遇见修士之间没有同一趟出行。
+CE_034,I,1,1,重接,1→2  — / — | 2→3  — / — | 3→4  on foot / —,1→2  — / —,have spoken with people,"tied my
+jacket on the pack","out, and I
+continued to follow over a bald turf ascent a row of stone pillars, such
+as had conducted me across the Goulet.  It was already warm.  I tied my
+jacket on the pack, and walked in",与人谈论山顶所见没有确定发生时间，无法与后文整理衣物衔接。
+CE_036,I,1,1,重接,1→2  on foot / — | 2→3  on foot / —,1→2  on foot / —,paused to look before me,"saw a
+little urchin sitting in a meadow","I had scarcely left the summit ere the valley had closed round my path,
+and the sun beat upon me, walking in a stagnant lowland atmosphere.  The
+track became a road, and went up and down in easy undulations.  I passed
+cabin after cabin",从山顶下来后继续步行经过木屋。
+CE_051,I,1,1,重接,2→3  — / — | 3→4  on foot / —,2→3  on foot / —,Received directions to the road for St. Germain de Calberte,"told him sternly, 'Nothing.'","leaving Modestine once
+more, retraced my steps",留下驴并原路步行折返，随后应答。
+CE_056,I,1,1,重接,1→2  on foot / — | 2→3  — / —,1→2  — / —,Bought Modestine from Father Adam,Made the previous day's march up St. Pierre,"The difference to me!'
+
+For twelve days we had been fast companions; we had travelled upwards of
+a hundred and twenty miles, crossed several respectable ridges, and
+jogged along with our six legs by many a rocky and many a boggy",十二天与一百二十多英里都是多日旅途总述，未限定购驴到前一日行军这一段。
+DM_015,Winterbourne,1,1,重接,2→3  — / — | 3→4  carriage / —,2→3  carriage / —,"Discussed tutoring Randolph, the return to Geneva and a promised winter visit to Rome with Daisy","mentioned to Mrs. Costello that he had spent
+the afternoon at Chillon with Miss Daisy Miller","Winterbourne took a carriage, and they drove back to Vevey",谈话后乘马车回 Vevey，再于当晚与亲属说话。
+DM_019,Winterbourne,2,2,重接,2→3  — / — | 3→4  on foot / —,2→3  on foot / —,Called on Mrs. Walker,Escorted Daisy through the crowds and discussed his calls and her life in Rome,"offer to walk with
+me!”
+
+Winterbourne’s politeness hastened to affirm itself, and the young girl
+gave him gracious leave to accompany her. They passed downstairs",应邀同行，明确说要步行出门。
+IV_019,I,1,1,重接,2→3  on foot / — | 3→4  canoe / —,2→3  on foot then canoe / —,"left our
+bags at the inn",called there for the bags,"We left our
+bags at the inn, and walked to our canoes through the wet orchards
+unencumbered.  Some of the children were there to see us off, but we were
+no longer the mysterious beings of the night before.  A departure is much
+less romantic than an unexplained arrival in the golden evening.
+Although we might be greatly taken at a ghost’s first appearance, we
+should behold him vanish with comparative equanimity.
+
+The good folk of the inn at Pont, when we called there for the bags, were
+overcome with marvelling.  At sight of these two dainty little boats",两人先走到独木舟旁，再乘舟回旅店取包。十分钟是陆路对比值。
+IV_019,my companion,2,2,重接,2→3  on foot / — | 3→4  canoe / —,2→3  on foot then canoe / —,"left our
+bags at the inn",called there for the bags,"We left our
+bags at the inn, and walked to our canoes through the wet orchards
+unencumbered.  Some of the children were there to see us off, but we were
+no longer the mysterious beings of the night before.  A departure is much
+less romantic than an unexplained arrival in the golden evening.
+Although we might be greatly taken at a ghost’s first appearance, we
+should behold him vanish with comparative equanimity.
+
+The good folk of the inn at Pont, when we called there for the bags, were
+overcome with marvelling.  At sight of these two dainty little boats",两人先走到独木舟旁，再乘舟回旅店取包。十分钟是陆路对比值。
+IV_023,I,1,1,重接,1→2  — / — | 2→3  canoe / —,1→2  — / —,projected an old age on the canals of Europe,Watched life on the moored barges and heard the Cigarette's comparison,"AND OISE CANAL: CANAL BOATS
+
+
+NEXT day we made a late start in the rain.  The Judge politely escorted
+us to the end of the lock under an umbrella",以往的养老设想没有具体时地。次日划船时看驳船的方式不能回填两端。
+IV_023,the _Cigarette_,2,2,重接,1→2  — / — | 2→3  canoe / —,1→2  — / —,projected an old age on the canals of Europe,"It was like visiting a menagerie,
+the _Cigarette_ remarked","AND OISE CANAL: CANAL BOATS
+
+
+NEXT day we made a late start in the rain.  The Judge politely escorted
+us to the end of the lock under an umbrella",以往的养老设想没有具体时地。次日划船时看驳船的方式不能回填两端。
+IV_046,the _Cigarette_,2,2,重接,4→5  — / — | 5→6  — / —,4→5  — / —,"paid in a civilised
+manner to an uninterested clerk, and went out of that hotel, with the
+india-rubber bags",Saw the washerwomen and heard their farewell,"of professional responsibility.  _Kling_
+went they on the bells for the half-past six as we went by.  I took it
+kind of them to make me this parting compliment; they never",退房后经过市政厅到河边，未明示交通方式。
+RM_001,I,1,1,重接,1→2  driving to the Oakland ferry / — | 2→3  train / —,"1→2  driving, ferry and train / —",Viewed produce and sacks of flour on the streets,"Watched the Pacific recede and surveyed farms, vineyards and orchards","driving to the Oakland ferry through streets with side-walks heaped
+with thousands of cantaloupe and water-melons, tomatoes, cucumbers,
+squashes, pears, grapes, peaches, apricots--all of startling size as
+compared with any I ever saw before.  Other streets were piled with
+sacks of flour, left out all night, owing to the security from rain at
+this season.  I pass hastily over the early part of the journey, the
+crossing the bay in a fog as chill as November, the number of ""lunch
+baskets,"" which gave the car the look of conveying a great picnic
+party, the last view of the Pacific",沿街乘车前往渡口，渡湾后转火车，未注明总耗时。
+RM_001,I,1,1,重接,6→7  — / — | 7→8  — / —,5→6  — / —,Admired the lake and surrounding mountains and heard an axe,Heard from returning friends about changes in the West,"take this opportunity of stating that
+I traveled in Colorado in the autumn and early winter of 1873, on my
+way to England from the",脚注跨年回顾，不能当作通往听朋友介绍近况的路程。
+RM_002,I,1,1,重接,3→4  train / — | 4→5  train / —,3→4  train / —,looking down directly into a wild gulch,had several grand views of a pine forest on fire,the length of the train.  First came two great,同一铁路旅程，经过雪棚后从车上看到林火。
+RM_006,the young teamster,2,2,更正属性,3→4  on foot / —,3→4  — / —,"brought me some water to wash the
+dust from my face, and re-saddled the horse","walked for
+some distance by me to see that I was ""all right.""","nervous and scared way, that the teamster walked for
+some distance by me to see that I was ""all right.""  He said that the
+woods in the neighborhood of Tahoe had been full of brown and grizzly
+bears for some days, but that no one was in any danger from them.  I
+took a",陪护时步行属于该活动，不能据此填入此前的转场。
+RM_007,I,1,1,重接,10→11  horseback / — | 11→12  — / —,10→11  horseback / —,Tried to drink water brought by a lumberer and admired mountain pinks,Saw the roan and asked its owner about evening safety,"My horse was so excitable that I avoided the center of Truckee, and
+skulked through a collection of Chinamen's shanties to the stable",骑马绕开镇中心到马厩。
+RM_013,I,1,1,重接,2→3  train / — | 3→4  on foot / —,2→3  train then on foot / —,Viewed five mountain ranges from the railway car,were put up for the night,"the cars drew up, and two of
+my fellow passengers and I got out and carried our own luggage through
+the deep dust to a small, rough, Western tavern",先乘列车，再下车提行李穿过尘土步行到旅店。
+RM_014,I,1,1,重接,8→9  — / — | 9→10  wagon / —,8→9  wagon / —,threw a few things together,staying an hour for food,"offered
+me a seat in his wagon to Fort Collins, twenty-five miles nearer the
+Mountains, I threw a few things together and came here with him.  We
+left Greeley at 10, and arrived here at 4:30, staying an hour for food",搭乘同行者的马车。途中一小时用于吃饭，不能作为耗时。
+RM_015,I. L. B.,1,1,重接,1→2  wagon / — | 2→3  wagon / hour after hour,1→2  wagon / —,"met three wagons with
+white tilts",Admired the cottonwoods at the second river crossing,"The three in the wagon talked
+politics the whole time",同段旅行中另有本车三人交谈的说明。反复数小时仅描述途中一段。
+RM_016,I,1,1,重接,4→5  buggy / — | 5→6  buggy / —,4→5  buggy / —,Discussed mountain lodgings with a local contact and obtained a note of introduction,Found both recommended houses unavailable for boarding,"I left in a buggy drawn by light broncos and
+driven by a profoundly melancholy young man",乘轻便马车与车夫同行，二十英里只是距离。
+RM_016,I,1,1,重接,6→7  buggy / — | 7→8  buggy / an hour from the entrance,5→6  buggy / —,Found both recommended houses unavailable for boarding,Entered a passage through the hills and saw the ranges beyond,"I left in a buggy drawn by light broncos and
+driven by a profoundly melancholy young man",同一轻便马车持续行进。进山口后的一小时只限其中一段。
+RM_016,a profoundly melancholy young man,3,3,重接,1→2  buggy / — | 2→3  buggy / — | 3→4  buggy / an hour from the entrance | 4→5  buggy / — | 5→6  buggy / —,1→2  buggy / —,driving hither and thither for about twenty miles,Came to an impassable canyon and expressed concern for the horses,"I left in a buggy drawn by light broncos and
+driven by a profoundly melancholy young man",同一轻便马车持续行进。进山口后的一小时只限其中一段。
+RM_017,The driver,2,2,重接,1→2  driving with broncos / — | 2→3  driving with broncos / — | 3→4  — / —,1→2  driving with broncos / —,"driving for nine hours,
+and traveling at the least forty-five miles","went for further directions to
+the log cabin","without any sign of
+fatigue on the part of the broncos, we came to a stream, by the side of
+which we drove along a definite track",司机继续驾车越过桥去问路。九小时属于到达小溪以前的行驶。
+RM_026,I,1,1,重接,4→5  — / — | 5→6  horseback / —,3→4  horseback / —,"lighted a fire,
+made some tea, and fried some bacon","searched
+hither and thither along every indentation of the ground","after a good meal mounted
+again and started for Estes Park",餐后重新上马。四小时属于实际搜索过程。
+RM_027,I,1,1,重接,2→3  horseback / — | 3→4  on foot / —,2→3  horseback then on foot / —,Heard Chalmers report finding a trail,Found that the bear trail ended at a precipice,"he led us into a steep,
+deep, rough ravine, where we had to dismount, for trees were lying
+across it everywhere, and there was almost no footing",小组先骑马，进入溪谷后下马步行寻找路径。
+RM_027,I,1,1,重接,4→5  on foot / — | 5→6  on foot / an hour,3→4  on foot / —,Found that the bear trail ended at a precipice,Corrected the direction after the party lost its way,"It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could hardly get
+mine up at all, though I helped him as much as I could",下马后艰难爬出沟谷。一小时仅指随后走错方向的时间。
+RM_027,Chalmers,2,2,重接,5→6  on foot / — | 6→7  — / an hour | 7→8  — / —,5→6  on foot / —,Found that the bear trail ended at a precipice,made a fire,"It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could hardly get
+mine up at all, though I helped him as much as I could",下马后艰难爬出沟谷。一小时仅指随后走错方向的时间。
+RM_027,Mrs. C.,3,3,重接,1→2  horseback / — | 2→3  on foot / —,1→2  horseback then on foot / —,watering the horses,Found that the bear trail ended at a precipice,"he led us into a steep,
+deep, rough ravine, where we had to dismount, for trees were lying
+across it everywhere, and there was almost no footing",小组先骑马，进入溪谷后下马步行寻找路径。
+RM_027,Mrs. C.,3,3,重接,3→4  on foot / — | 4→5  — / an hour,2→3  on foot / —,Found that the bear trail ended at a precipice,Searched for the route with the party,"It was getting dusk as we had to struggle up the rough gulch we had so
+fatuously descended.  The horses fell several times; I could hardly get
+mine up at all, though I helped him as much as I could",下马后艰难爬出沟谷。一小时仅指随后走错方向的时间。
+RM_029,I,1,1,重接,2→3  — / — | 3→4  — / —,2→3  — / —,"came over here on
+her to try her",Heard witnesses recount the fall,"while she jumped I fell over her tail from a good height upon
+the hard gravel",落马是试骑过程的结果，无法确定听证人讲述之前另有行程。
+RM_032,I,1,1,重接,1→2  wagon / — | 2→3  wagon / —,1→2  wagon / —,"borrowed
+a wagon","fell asleep
+under the imperfect shade of a cotton-wood tree","We had borrowed
+a wagon, but Dr. H.'s strong but lazy horse and a feeble hired one made
+a poor span",共同乘借来的马车出发。八个半小时指完整行程，不对应中途营地。
+RM_032,Dr. H.,2,2,重接,1→2  wagon / — | 2→3  wagon / —,1→2  wagon / —,"borrowed
+a wagon",camped at a river,"We had borrowed
+a wagon, but Dr. H.'s strong but lazy horse and a feeble hired one made
+a poor span",共同乘借来的马车出发。八个半小时指完整行程，不对应中途营地。
+RM_033,I,1,1,重接,6→7  — / — | 7→8  horseback / —,5→6  horseback / —,Heard reassurance from Dr. and Mrs. H. about my riding clothes,Reached Estes Park and settled into a lakeside log cabin,"My pack, as on Hawaii, was
+strapped behind the Mexican saddle",本块交代在 Longmount 备马并骑行到 Estes Park。十小时紧连写信叙述，未明确界定这两个端点。
+RM_034,I,1,1,重接,2→3  — / — | 3→4  — / —,2→3  — / —,Made a previous ride to Mauna Kea,"cantered across
+six miles of prairie","frolic.  So gentle he was,
+that when I got off and walked he followed me without being led, and
+without needing any one to hold him he allowed me to mount",回想夏威夷旧游与当下骑行不属同一旅程，不能附上本次下马步行方式。
+RM_035,I,1,1,重接,2→3  horseback / — | 3→4  horseback / — | 4→5  — / —,1→2  horseback / —,"Reached a narrow rock passage at 9,000 feet and looked back at the red ridge","Turned off the trail with the remaining companion and examined a cabin, pelts and the owner who emerged",we had to ride in the beds of the streams,入谷前后均在同一段骑行中。
+RM_044,I,1,1,重接,5→6  climbing down / — | 6→7  climbing / —,5→6  climbing / —,Parted from the young men,"drew myself up
+on hands and knees","a descent
+over boulders for 2,000 feet, and then a tremendous ascent to the
+""Notch.""",与同伴分开后先下后上，在岩石间攀爬。登顶的一小时属于更早的段落。
+RM_051,I,1,1,重接,9→10  — / — | 10→11  — / —,9→10  — / —,Stayed outside to escape the smell of a passing skunk,Spent time alone with a Bible and Prayer-book,"we are nearly choked with
+the odor from the spot where it fell.",臭味造成的不适不提供其后阅读前的交通信息。
+RM_052,I,1,1,重接,11→12  — / — | 12→13  — / —,11→12  — / —,"settle down to write to you, or mend my clothes",wash our own clothes,"songs are sung, and about half-past eight I cross
+the crisp grass to my cabin, always expecting to find something in it.
+We all wash our own clothes",走回小屋与概述日常洗衣没有明确的一次行程对应。
+RM_059,I,1,1,重接,7→8  — / — | 8→9  — / —,7→8  on foot / —,Collected my writing things and other supplies,"sat in great cloaks and coats,
+and kept up an enormous fire","Returning
+from my cabin after breakfast, loaded with occupations for the day, I
+was lifted off my feet",负物从小屋回来时被风吹得双脚离地，原文明确当时在地面行走。
+RM_060,I,1,1,重接,3→4  horseback / — | 4→5  horseback / —,3→4  horseback / —,"lunched
+above the Foot Hills at a cabin","finding Longmount
+in the dark","the musical
+young French Canadian and myself.  I have a bay Indian pony, ""Birdie,""
+a little beauty, with legs of iron, fast, enduring, gentle, and wise;
+and with luggage for some weeks, including a black silk dress, behind
+my saddle, I am tolerably independent.  It was a most glorious ride",两人同行，午餐前后是同一趟骑行，经过河坝没有另写换乘。
+RM_060,I,1,1,重接,8→9  horseback / — | 9→10  horseback / —,7→8  horseback / —,"was introduced to a man who had been a colonel in
+the rebel army",Watched the approaching storm over the mountains,"I got rid of my
+escort and set out upon the prairie alone.  It is a dreary ride",前军官骑马领路，分别后叙述者继续在平原骑行。
+RM_060,"the musical
+young French Canadian",2,2,重接,3→4  horseback / — | 4→5  horseback / —,3→4  horseback / —,"lunched
+above the Foot Hills at a cabin","finding Longmount
+in the dark","the musical
+young French Canadian and myself.  I have a bay Indian pony, ""Birdie,""
+a little beauty, with legs of iron, fast, enduring, gentle, and wise;
+and with luggage for some weeks, including a black silk dress, behind
+my saddle, I am tolerably independent.  It was a most glorious ride",两人同行，午餐前后是同一趟骑行，经过河坝没有另写换乘。
+RM_062,I,1,1,重接,"5→6  horseback, sidesaddle / — | 6→7  horseback / — | 7→8  horseback / —",5→6  horseback / —,Received Birdie and heard how she had unseated the rider,"picked up a muff containing a
+purse with 500 dollars in it","I rode sidewise till I was well through the town, long enough
+to produce a severe pain in my spine, which was not relieved for some
+time even after I had changed my position",出镇侧坐后改变姿势，整段可确认骑马。
+RM_063,I,1,1,重接,7→8  horseback / — | 8→9  horseback / —,7→8  horseback / —,saddled Birdie,Found shelter and watched livestock gather outside,"I saddled Birdie,
+and rode four more miles, crossing a frozen creek, the ice of which
+broke and let the pony through",上鞍后骑小马越溪，四英里是距离。
+RM_064,I,1,1,更正属性,5→6  on foot / another hour before turning off,5→6  on foot / —,Followed animal tracks and tried to clear the snow from Birdie's feet,Visited the people who offered cream and coffee,"Turning off the road to ask for a chisel, I came upon the
+cabin of the people whose muff I had picked up a few days before, and
+they received me very warmly, gave me a tumbler of cream, and made some
+strong coffee.  They were ""old Country folk,"" and I stayed too long
+with them.  After leaving them I rode twelve miles, but it was ""bad
+traveling,"" from the balling of the snow and the difficulty of finding
+the track.  There was a fearful loneliness about it.  The track was
+untrodden, and I saw neither",another hour 仅指转向小屋前的一段步行，未写明到小屋的完整耗时。
+RM_064,I,1,1,重接,9→10  horseback / — | 10→11  — / —,9→10  — / —,Dined on venison and other dishes,Wrote about my riding tour,"of access.
+It did look very grand as we entered it by a narrow pass guarded by two
+buttes, or isolated upright masses of rock, bright red, and about 300
+feet",餐后游览 Pleasant Park 是本次游览途程，不能把它延长至后来写信时的 Colorado Springs。
+RM_067,I,1,1,重接,1→2  — / — | 2→3  horseback / —,1→2  horseback / —,Saddled the pony and adjusted the girth,"got a feed for us both and
+further directions","we forded the river there; but as it was deep enough to
+come up to her body, and was icy cold to my feet",人马一起蹚水过河，水深至骑者脚部。
+RM_067,I,1,1,重接,9→10  horseback / — | 10→11  horseback / —,8→9  horseback / —,"was
+directed to leave the main road and diverge through Monument Park",Explored gorges with multicoloured rock formations,"on remounting was
+directed to leave the main road and diverge through Monument Park, a
+ride of twelve miles among fantastic rocks, but I lost my way, and came
+to an end of all tracks in a wild canyon.  Returning about six miles, I
+took another track, and rode about eight miles",重新上马按指引出发，走错后骑行探路。
+RM_069,I,1,1,重接,7→8  horseback / — | 8→9  horseback / —,6→7  horseback / —,Had lunch,"were entertained at General Palmer's ""baronial
+mansion,""","After lunch, the
+-----s in a buggy, and I on Birdie, left Colorado Springs, crossing the
+Mesa",一同出发，叙述者明确骑 Birdie。
+RM_069,The -----s,2,2,重接,1→2  — / — | 2→3  buggy / —,1→2  buggy / —,"talked most of
+that day","were entertained at General Palmer's ""baronial
+mansion,""","After lunch, the
+-----s in a buggy, and I on Birdie, left Colorado Springs, crossing the
+Mesa",同游各有交通方式，这一组乘轻便马车。
+RM_074,I,1,1,重接,1→2  horseback / — | 2→3  horseback / —,1→2  horseback / —,Waited for less slippery conditions,Navigated the winding trail while observing the mountain scenery,"I rode on
+and overtook him, and we rode eight miles together, which was
+convenient to me, as without him I should several times have lost the
+trail altogether.  Then his fine American horse, on which he had only
+ridden two days, broke down, while my ""mad, bad bronco,""",骑马赶上另一骑者后同行，八英里是距离。
+RM_075,I,1,1,重接,3→4  horseback / — | 4→5  horseback / — | 5→6  horseback / —,3→4  horseback / —,"saw behind, as
+if in the glory of an eternal sunset, those flaming and fantastic
+peaks",Forded the river twice and searched for the lost trail,"we crossed a deepish stream
+on the ice, which gave way, and the fearful cold of the water stiffened
+my limbs for the rest of the ride",冰面过湖过溪时仍属本次骑行。
+RM_077,I,1,1,重接,2→3  horseback / — | 3→4  horseback / —,1→2  horseback / —,"beheld, with some sadness, the goal of my
+journey, ""The Great Divide,"" the Snowy Range",Joined a horseman and obtained a fresh horse,"I cantered across the narrow end of it, delighted to have got
+through the snow; and when I struck the ""Denver stage road"" I supposed
+that all the difficulties of mountain travel were at an end, but this
+has not turned out to be exactly the case.
+
+A horseman shortly joined me and rode with me",骑行穿过草原，随后遇到另一骑者。
+RM_078,I,1,1,重接,4→5  horseback / — | 5→6  horseback / —,4→5  horseback / —,spoke to the woman at whose cabin I had dined,"looked my last at the lonely, uplifted
+prairie sea","I remounted Birdie to ride six miles farther, to a house which had been
+mentioned to me as a stopping place.  The road ascended to a height of
+11,000 feet, and from thence I looked my last",再次骑上 Birdie，沿上坡路远眺。
+RM_079,I. L. B.,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,"gave an unwary promise that I would not
+travel alone in Colorado unarmed",Visited shops while travelling,"Colorado unarmed, and that in consequence I left Estes
+Park with a Sharp's revolver loaded with ball cartridge in my pocket,
+which has been the plague of my life.  Its bright ominous barrel peeped",随身携枪与曾进入商店分散叙述，未说明相邻活动间的行程。
+RM_082,I. L. B.,1,1,重接,6→7  — / — | 7→8  — / —,6→7  — / —,Dismounted for a passing wagon and looked over the plains toward Denver,copying this letter,"and cool with snow.  I left
+the track and took a short cut over the prairie to Denver, passing
+through an encampment of the Ute Indians about 500 strong, a disorderly
+and dirty huddle of lodges, ponies, men, squaws, children, skins",取捷径只到 Denver，后项是几年后在 San Francisco 复制信件。
+RM_084,I,1,1,重接,7→8  — / — | 8→9  — / —,6→7  — / —,Surveyed the uneven streets and houses,Heard swearing at the depot,"is the elixir of life.  At Golden City I
+parted for a time from my faithful pony, as Clear Creek Canyon, which
+leads from it to Idaho, is entirely monopolized by a narrow-gauge
+railroad, and is inaccessible for horses or mules",告别坐骑与听见车站咒骂之间未说明移动方式，铁路属于后续行程。
+RM_085,I,1,1,重接,3→4  railroad baggage car / — | 4→5  Concord coach / —,3→4  train then Concord coach / —,Viewed the canyon from the baggage car door,"took a superb team of
+six horses","After two hours of
+this, the track came to an end, and the canyon widened sufficiently for
+a road, all stones, holes, and sidings.  There a great ""Concord coach",先乘火车再转四轮公共马车。两小时仅为轨道终点以前的车程。
+RM_085,the other passengers,3,3,重接,1→2  train / two hours | 2→3  Concord coach / —,1→2  train then Concord coach / —,paid full fare,"took a superb team of
+six horses","After two hours of
+this, the track came to an end, and the canyon widened sufficiently for
+a road, all stones, holes, and sidings.  There a great ""Concord coach",先乘火车再转四轮公共马车。两小时仅为轨道终点以前的车程。
+RM_086,I,1,1,重接,1→2  — / — | 2→3  horseback / —,1→2  horseback / —,Discussed my identity and the reported Tarryall Creek crossing with the landlord,went up a steep track by Clear Creek,"the
+horse was at the door, with a clumsy two-horned side-saddle, and I
+started at once for the upper regions.  It was an exciting ride",旅馆门口备马，随即开始骑行。
+RM_087,I,1,1,重接,2→3  — / — | 3→4  Idaho stage / four hours,2→3  Idaho stage / four hours,Noticed lights from the silver workings while descending past icy precipices,Transferred to the baggage car and accepted the conductor's chair,"I left Georgetown at eight the next morning on the Idaho stage, in
+glorious cold.  In this dry air it is quite warm if there are only a
+few degrees of frost.  The sun does not rise in Georgetown till eleven
+now; I doubt if it rises there at all in the winter!  After four hours'
+fearful bouncing, the baggage car again received us",次晨至转乘点明确坐 Idaho 驿车颠簸四小时，不计入前夜下山或过夜。
+RM_087,I,1,1,重接,6→7  — / — | 7→8  horseback / —,5→6  horseback / —,"dined in a
+restaurant",met a man who told me I was all wrong,"I dined in a
+restaurant in Golden City, and at three remounted my trusty Birdie",饭后骑上 Birdie 继续赶路。
+RM_089,I,1,1,重接,8→9  horseback / — | 9→10  horseback / —,8→9  horseback / —,"opened the mail-bag, and was delighted to find an
+accumulation of letters from you","saw the last sunlight fade from the
+brows of precipices","twenty miles to ride, which could hardly be done
+in less than six hours.  It was then brilliant.  I had not realized the
+magnificence of that ride when I took it before, but the pony was
+tired, and I could not hurry her, and the distance seemed interminable,
+as after every range I crossed another range",饭后骑小马翻山，六小时是预估值。
+RM_090,I,1,1,重接,3→4  on foot / — | 4→5  on foot / —,3→4  on foot / —,"calling ""Ring"" at a venture","walked in and took
+them by surprise",we dismounted and walked the remaining three miles,两人在相遇处下马，剩下三英里一同走完。
+RM_090,Mountain Jim,3,3,重接,1→2  on foot / — | 2→3  on foot / —,1→2  on foot / —,struck a light to show me the valuable furs,Shared the young men's meal,we dismounted and walked the remaining three miles,两人在相遇处下马，剩下三英里一同走完。
+RM_093,I,1,1,重接,2→3  — / — | 3→4  — / —,2→3  horseback / —,Promised to keep his confidences,Checked the empty cabin,"How dare you ride with
+me?  You won't speak to me again, will you?""  He made me promise",对话中明确两人同行骑马，返程未记换乘。
+SS_012,I,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,Ate tinned mulligatawny while sheltering from a storm,Consulted Kelmar about finding suitable quarters near fresh food supplies,"an eye on one of these deserted places, Pine Flat, on the
+Geysers road, that we had come first to Calistoga.  There is something
+singularly",此前到镇上的目的并不表明从用餐处赴会的出行方式。
+SS_017,I,1,1,重接,1→2  on foot / — | 2→3  — / —,1→2  on foot / —,"looked forth into a great realm of air, and down upon
+treetops and hilltops","cut away that poison
+oak","we looked forth into a great realm of air, and down upon
+treetops and hilltops, and far and near on wild and varied country.  The
+place still stood as on the day it was deserted: a line of iron rails
+with a bifurcation; a truck in working order; a world of lumber, old
+wood, old iron; a blacksmith’s forge on one side, half buried in the
+leaves of dwarf madronas; and on the other, an old brown wooden house.
+
+Fanny and I dashed at the house",人在平台上向房子跑去。
+SS_019,Kelmar,2,2,重接,2→3  — / — | 3→4  driving / —,2→3  — / —,returned to pick us up,"drove off, merely to drive back again and renew interrupted
+conversations about nothing","time—it was not
+worth while; and Kelmar disappeared into the bar, leaving them under a
+tree on the other side of the road.  I had to",去酒吧未交代独立出行方式，后续反复驾车折返已写在目标活动中。
+SS_038,I,1,1,重接,1→2  wagon / — | 2→3  on foot / —,1→2  wagon then on foot / —,"beheld a strange, misshapen, waning moon","lit a candle, and began to review our
+improvements, homely in either sense, and count our stores","The
+waggon turned and drove away, the noise gently dying in the woods, and we
+clambered up the rough path",先乘马车，车离开后步行攀上小路。
+up_from_slavery_ch01_005,I,1,1,重接,2→3  — / — | 3→4  — / —,2→3  — / —,saw two of my young mistresses and some lady visitors eating ginger-cakes,Put on a coarse flax shirt,"were wooden ones. They had rough leather on the top, but the bottoms, which were about an inch thick, were of wood. When I walked they made a fearful noise, and besides this they were very inconvenient, since there was no yielding",木鞋走路是衣物回忆，未构成目睹场景与穿衣之间的行程。
+up_from_slavery_ch04_002,I,1,1,重接,3→4  — / — | 4→5  — / —,3→4  — / —,Explained my debt to Marshall and secured readmission,Studied fine livestock and poultry,During the second year I continued to work as a janitor.,在校工作与学习跨学年叙述，无明确移动信息。
+up_from_slavery_ch04_002,I,1,1,重接,5→6  — / — | 6→7  — / —,4→5  — / —,Studied fine livestock and poultry,Took private speaking lessons from Miss Lord,"Before this I had never cared a great deal about it, but now I learned to love to read the Bible",仅回顾不同的求学经历，无可定位出行。
+up_from_slavery_ch09_006,Washington,1,1,重接,2→3  — / — | 3→4  — / —,2→3  — / —,Heard Campbell's advice about credit,applied to the white men of Tuskegee for small loans,"During the first years at Tuskegee I recall that night after night I would roll and toss on my bed, without sleep, because of the anxiety and uncertainty which we were in regarding money",分属不同的工作及回忆场景，未写明出行方式。
+up_from_slavery_ch11_002,I,1,1,重接,1→2  — / — | 2→3  — / —,1→2  — / —,rented a number of cabins near the school,found some of them sitting huddled around a fire,During the coldest nights I was so troubled about the discomfort of the students that I could not sleep myself.,租小屋和夜间探视之间没有明确的交通方式或用时。
+up_from_slavery_ch12_006,Collis P. Huntington,2,2,重接,1→2  — / — | 2→3  — / —,1→2  — / —,gave me two dollars for our school,"advise me, as a father would a son, about the general conduct of the school",Between these two gifts there were others of generous proportions which came every year from both Mr. and Mrs. Huntington,多年多次捐款间的回顾，未见一次确定的行程。
+up_from_slavery_ch15_005,I,1,1,重接,1→2  — / — | 2→3  — / — | 3→4  — / — | 4→5  — / — | 5→6  — / — | 6→7  — / — | 7→8  — / — | 8→9  — / — | 9→10  — / — | 10→11  — / — | 11→12  — / — | 12→13  — / —,1→2  — / —,Spread molasses across a tin plate,"speak in the morning to the ministers, teachers, and professional men","It has been my privilege to deliver addresses at many of our leading colleges including Harvard, Yale, Williams, Amherst, Fisk University, the University of Pennsylvania, Wellesley, the University of Michigan, Trinity College in North Carolina, and many others.",童年吃糖浆与成年习惯性演说无可归属的行程。
+stetson_san_francisco_ch01_004,I,1,1,重接,3→4  — / — | 4→5  — / —,3→4  — / —,Helped Harry collect hospital supplies,Surveyed the fires,"dome had fallen. On one of our trips we went out to the Park Emergency Hospital, and at 11 o'clock I found myself in the Pacific Union Club and was",汽车用于此前与儿子采购。医院为其中一次出行的回述，离队去看火情的交通方式未交代。
+ch15_015,Andrea,1,1,更正属性,4→5  — / fifteen minutes,4→5  — / —,fetches his mallet and balls,a bout of palla maglia,"He returns home, fetches his mallet and balls, and heads to the Colosseum—fifteen minutes away—for a bout of palla maglia , robust croquet.",fifteen minutes away 是路程估计，不能代替实际耗时。
+ch15_016,Andrea,1,1,更正属性,1→2  — / fifteen minutes,1→2  — / —,fetches his mallet and balls,a bout of palla maglia,"He returns home, fetches his mallet and balls, and heads to the Colosseum—fifteen minutes away—for a bout of palla maglia , robust croquet.",fifteen minutes away 是路程估计，不能代替实际耗时。

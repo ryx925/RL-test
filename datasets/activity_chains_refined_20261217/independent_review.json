@@ -1,0 +1,303 @@
+{
+  "sha256": "f8d4beacb0c42920568a4207ba31c3c7affce8aeb0645381ee44131c6f41bb62",
+  "source_sha256": "4ef6ebff8dc1370731fbeadc9a5161e6f636425c0c0a1ef2fa3235691c3a982f",
+  "review_sha256": "ec9b134ce1b32623c68a4a8068dbba9e2ae8766a4ff6ff264856a4c89ea3188a",
+  "structural_result": "PASS",
+  "errors": 0,
+  "skill": {
+    "structure": "PASS",
+    "source_checked": true,
+    "samples": 1677,
+    "chains": 6198,
+    "nodes": 16275,
+    "edges": 10077,
+    "empty_samples": 160,
+    "nonadjacent": 0,
+    "rows_flagged_for_semantic_review": 1384
+  },
+  "scope": "单独读取原文优先版、逐项复核决定与待交付数据，按旧链号和序号重建允许变动的集合。核验所有切块、分区次序、角色及属性、未授权节点、边的端点和数量。未以修改程序或修改日志作为判断依据。",
+  "splits": {
+    "all": {
+      "samples": 1677,
+      "changed": 219,
+      "chains": 6198,
+      "nodes": 16275,
+      "edges": 10077,
+      "empty": 160,
+      "sha256": "f8d4beacb0c42920568a4207ba31c3c7affce8aeb0645381ee44131c6f41bb62"
+    },
+    "train": {
+      "samples": 1167,
+      "changed": 161,
+      "chains": 4103,
+      "nodes": 10961,
+      "edges": 6858,
+      "empty": 112,
+      "sha256": "1587f5f16dec4685957f6c664c58cdf669c6794d7e05acdc512abfd5c9d0a2b0"
+    },
+    "validation": {
+      "samples": 249,
+      "changed": 43,
+      "chains": 1054,
+      "nodes": 2629,
+      "edges": 1575,
+      "empty": 24,
+      "sha256": "36860d2d230b286b94943e402c704d11af887ba2a7378a22d84010a2c925dc88"
+    },
+    "test": {
+      "samples": 261,
+      "changed": 15,
+      "chains": 1041,
+      "nodes": 2685,
+      "edges": 1644,
+      "empty": 24,
+      "sha256": "2eedef7e9ea524c0efb0aa107c213226baddda1cfdd6b754b7791353eb310c7b"
+    }
+  },
+  "index_metadata_checked": true,
+  "prompt_preserved": true,
+  "ids_order_text_preserved": true,
+  "all_splits_match": true,
+  "review_decisions": {
+    "groups": 359,
+    "nodes": 380,
+    "removed_from_original_list": 336,
+    "rewritten": 44,
+    "extras": [
+      {
+        "id": "up_from_slavery_ch11_002",
+        "chain": 1,
+        "sequence": 2,
+        "ref": "S0001",
+        "same_quote_as": "N0356"
+      },
+      {
+        "id": "mary_rowlandson_ch01_011",
+        "chain": 1,
+        "sequence": 10,
+        "ref": "S0002",
+        "same_quote_as": "N0113"
+      }
+    ]
+  },
+  "changed_blocks": 219,
+  "generated_unchanged": 371,
+  "removed_nodes": 338,
+  "removed_chains": 48,
+  "newly_empty": [
+    "ch08_004"
+  ],
+  "kept_nodes": 16231,
+  "protected_groups": {
+    "continuous_明确": 250,
+    "continuous_保留": 74,
+    "positive_examples": 196,
+    "uncertain": 206,
+    "continuous_待判": 52
+  },
+  "continuous_actions_preserved": {
+    "confirmed_groups": 119,
+    "confirmed_nodes": 250,
+    "all_reviewed_nodes": 376
+  },
+  "rewritten_fields": {
+    "activity_name": 44,
+    "activity_place": 11,
+    "activity_start_time": 4
+  },
+  "new_adjacencies": 107,
+  "unchanged_adjacencies": 9966,
+  "new_adjacencies_with_mode": 64,
+  "new_adjacencies_with_duration": [
+    {
+      "id": "RM_087",
+      "old_chain": 1,
+      "old_from": 2,
+      "old_to": 4,
+      "travel_mode": "Idaho stage",
+      "travel_duration": "four hours"
+    }
+  ],
+  "retained_endpoints_changed": [
+    {
+      "id": "RM_006",
+      "old_chain": 2,
+      "old_from": 3,
+      "old_to": 4,
+      "travel_mode": null,
+      "travel_duration": null
+    },
+    {
+      "id": "RM_064",
+      "old_chain": 1,
+      "old_from": 5,
+      "old_to": 6,
+      "travel_mode": "on foot",
+      "travel_duration": null
+    },
+    {
+      "id": "ch15_015",
+      "old_chain": 1,
+      "old_from": 4,
+      "old_to": 5,
+      "travel_mode": null,
+      "travel_duration": null
+    },
+    {
+      "id": "ch15_016",
+      "old_chain": 1,
+      "old_from": 1,
+      "old_to": 2,
+      "travel_mode": null,
+      "travel_duration": null
+    }
+  ],
+  "semantic_review": {
+    "scope": "比对了44项重写的原文摘录，回看64组撤下或并入的原文及两处同证据补充项。逐项检查新连接的节点及前后方式、用时，对跨方式、显式时长、重复段落等样本再读对应原文。语义抽查未覆盖全书所有段落。",
+    "rewritten": [
+      "N0020",
+      "N0056",
+      "N0086",
+      "N0087",
+      "N0088",
+      "N0089",
+      "N0093",
+      "N0104",
+      "N0119",
+      "N0140",
+      "N0144",
+      "N0013",
+      "N0145",
+      "N0162",
+      "N0170",
+      "N0171",
+      "N0174",
+      "N0193",
+      "N0194",
+      "N0200",
+      "N0204",
+      "N0210",
+      "N0213",
+      "N0280",
+      "N0305",
+      "N0309",
+      "N0312",
+      "N0316",
+      "N0318",
+      "N0326",
+      "N0328",
+      "N0339",
+      "N0347",
+      "N0355",
+      "N0357",
+      "N0400",
+      "N0406",
+      "N0408",
+      "N0409",
+      "N0410",
+      "N0411",
+      "N0412",
+      "N0006",
+      "N0415"
+    ],
+    "reviewed_removals": [
+      "N0001",
+      "N0002",
+      "N0005",
+      "N0009",
+      "N0011",
+      "N0014",
+      "N0015",
+      "N0021",
+      "N0025",
+      "N0032",
+      "N0035",
+      "N0038",
+      "N0043",
+      "N0044",
+      "N0048",
+      "N0054",
+      "N0057",
+      "N0061",
+      "N0073",
+      "N0074",
+      "N0075",
+      "N0077",
+      "N0080",
+      "N0084",
+      "N0085",
+      "N0090",
+      "N0092",
+      "N0094",
+      "N0095",
+      "N0096",
+      "N0098",
+      "N0099",
+      "N0102",
+      "N0106",
+      "N0110",
+      "N0113",
+      "N0117",
+      "N0125",
+      "N0127",
+      "N0133",
+      "N0139",
+      "N0143",
+      "N0155",
+      "N0160",
+      "N0167",
+      "N0184",
+      "N0187",
+      "N0202",
+      "N0223",
+      "N0247",
+      "N0258",
+      "N0264",
+      "N0277",
+      "N0289",
+      "N0306",
+      "N0310",
+      "N0319",
+      "N0348",
+      "N0356",
+      "N0366",
+      "N0369",
+      "N0396",
+      "N0405",
+      "N0414"
+    ],
+    "supplemental_removals": [
+      "S0001",
+      "S0002"
+    ],
+    "selected_join_blocks": [
+      "RM_087",
+      "RM_085",
+      "IV_019",
+      "RM_001",
+      "RM_059",
+      "RM_093",
+      "RM_044",
+      "beatrice_deste_ch16_005",
+      "RM_027",
+      "mary_rowlandson_ch01_010",
+      "lucretia_borgia_ch23_002",
+      "lucretia_borgia_ch23_003",
+      "up_from_slavery_ch15_005",
+      "IV_023",
+      "mary_rowlandson_ch01_011",
+      "up_from_slavery_ch11_002",
+      "RM_090"
+    ],
+    "selected_join_count": 30,
+    "findings": [
+      "未发现本次重写与抽查删除有须退回的明确错误。N0144 原文在 Dr. 后中断，保留本块证实的介绍行为，不移植下一块的姓名。",
+      "RM_087 的四小时对应原文 After four hours’ fearful bouncing。两处打球片段的 fifteen minutes away 是距离表达，去掉实际行程时长有据。",
+      "补充两项均有同一句原文。学生受寒引发担忧失眠和尝试登独木舟未实际渡河，均不单独成点。"
+    ],
+    "limits": [
+      "ch08_003 与 ch08_004 同句存在不同处置。前者属于暂缓修改的连续动作 N0644，后者按明确背景 N0414 去掉两项，成为空链。该差异待用户确定处理优先级。",
+      "清单外遗留待判。lucretia_borgia_ch23_002 第3链旧序位6仅提乘轿，后文止于此。ch23_003 有下一接待活动，能把乘轿当作两活动间的方式。本轮未增加对该项的操作。"
+    ]
+  }
+}

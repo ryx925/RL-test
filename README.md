@@ -1,5 +1,10 @@
 # SFTRL 轻量迁移版
 
+## 背景与出行修订版活动链数据
+
+[2026-12-17 背景与出行修订版](datasets/activity_chains_refined_20261217/README.md) 包含 1,677 个切块和 10,077 条边。其中训练集 1,167 条，验证集 249 条，测试集 261 条。提供[本版提示词](datasets/activity_chains_refined_20261217/system_prompt.txt)、修订对照和独立复核记录。
+
+
 ## 相邻有向边版活动链数据
 
 [2026-12-16 相邻有向边版](datasets/activity_chains_adjacent_20261216/README.md) 包含 1,677 个切块和 10,396 条边。每个人的活动按 `sequence` 顺序逐个相连，同地活动也连边。训练时请使用[本版提示词](datasets/activity_chains_adjacent_20261216/system_prompt.txt)。

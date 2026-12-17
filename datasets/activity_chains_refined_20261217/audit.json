@@ -1,0 +1,142 @@
+{
+ "source": "activity_chains_literal_20261217",
+ "source_sha256": "4ef6ebff8dc1370731fbeadc9a5161e6f636425c0c0a1ef2fa3235691c3a982f",
+ "version": "activity_chains_refined_20261217",
+ "sha256": "f8d4beacb0c42920568a4207ba31c3c7affce8aeb0645381ee44131c6f41bb62",
+ "before": {
+  "train": {
+   "real": 894,
+   "generated": 273,
+   "samples": 1167,
+   "empty": 111,
+   "chains": 4141,
+   "nodes": 11242,
+   "edges": 7101,
+   "sequence_only": 5728
+  },
+  "validation": {
+   "real": 203,
+   "generated": 46,
+   "samples": 249,
+   "empty": 24,
+   "chains": 1062,
+   "nodes": 2675,
+   "edges": 1613,
+   "sequence_only": 1370
+  },
+  "test": {
+   "real": 209,
+   "generated": 52,
+   "samples": 261,
+   "empty": 24,
+   "chains": 1043,
+   "nodes": 2696,
+   "edges": 1653,
+   "sequence_only": 1363
+  },
+  "all": {
+   "real": 1306,
+   "generated": 371,
+   "samples": 1677,
+   "empty": 159,
+   "chains": 6246,
+   "nodes": 16613,
+   "edges": 10367,
+   "sequence_only": 8461
+  }
+ },
+ "after": {
+  "train": {
+   "real": 894,
+   "generated": 273,
+   "samples": 1167,
+   "empty": 112,
+   "chains": 4103,
+   "nodes": 10961,
+   "edges": 6858,
+   "sequence_only": 5583
+  },
+  "validation": {
+   "real": 203,
+   "generated": 46,
+   "samples": 249,
+   "empty": 24,
+   "chains": 1054,
+   "nodes": 2629,
+   "edges": 1575,
+   "sequence_only": 1343
+  },
+  "test": {
+   "real": 209,
+   "generated": 52,
+   "samples": 261,
+   "empty": 24,
+   "chains": 1041,
+   "nodes": 2685,
+   "edges": 1644,
+   "sequence_only": 1357
+  },
+  "all": {
+   "real": 1306,
+   "generated": 371,
+   "samples": 1677,
+   "empty": 160,
+   "chains": 6198,
+   "nodes": 16275,
+   "edges": 10077,
+   "sequence_only": 8283
+  }
+ },
+ "changed_blocks": {
+  "all": 219,
+  "train": 161,
+  "validation": 43,
+  "test": 15
+ },
+ "original_groups": 359,
+ "supplemental_groups": 2,
+ "operations_by_node": {
+  "撤下": 297,
+  "重写": 44,
+  "并入": 41
+ },
+ "by_category": {
+  "背景": {
+   "撤下": 85,
+   "重写": 3
+  },
+  "出行": {
+   "撤下": 212,
+   "重写": 41,
+   "并入": 41
+  }
+ },
+ "rewrite_lexical_hits": 14,
+ "protected": {
+  "confirmed_groups": 119,
+  "confirmed_nodes": 250,
+  "all_reviewed_nodes": 376
+ },
+ "pending_groups": 172,
+ "additional_flags": 12,
+ "new_edge_count": 107,
+ "corrected_edge_count": 4,
+ "checker": {
+  "structure": "PASS",
+  "source_checked": true,
+  "samples": 1677,
+  "chains": 6198,
+  "nodes": 16275,
+  "edges": 10077,
+  "empty_samples": 160,
+  "nonadjacent": 0,
+  "rows_flagged_for_semantic_review": 1384
+ },
+ "independent_review": "independent_review.json",
+ "index_tokenizer": {
+  "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+ },
+ "length_above_4096": 22,
+ "max_tokens": 6018,
+ "max_target_tokens": 4409
+}
